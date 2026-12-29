@@ -20,7 +20,9 @@ Give a new session this instruction.
 
 | Investigation | What to check next |
 | --- | --- |
-| [Two engines from one fire](FINDINGS.md) | Track the French hulls and the fate of the modern prototype independently. |
+| [The air conditioner that stopped before testing](lanes/cooling/report.md) | Compare the two salt separation processes and test whether the diluted solution could be useful. |
+| [The alliance that outlived its proposal](lanes/alliance/report.md) | Separate the fate of the charter from that of the shared data services. |
+| [Two engines from one fire](FINDINGS.md) | Check the [payback arithmetic](lanes/payback/report.md) and track the French hulls and the fate of the modern prototype independently. |
 | [Internet vouchers that could expire](lanes/standards/report.md) | Check [actual funding arrangements](lanes/challenge/report.md) against the 1990 proposals. |
 | [A TV hidden by a missing syllable](lanes/design/report.md) | Inspect the drawings and manufacturing records behind the catalog entries. |
 

@@ -44,3 +44,17 @@ python tools/audit.py
 ```
 
 Read lane reports for full query families, controls and exceptions. Rebuilding indexes replaces derived tables. Avoid running writers concurrently on the same database. A passing audit guards structure, arithmetic and snapshot invariants. It cannot establish historical truth.
+
+## Second cycle
+
+After building raw/award.db and retaining raw/nsf.tar.gz, run the following from the repository root.
+
+```sh
+python tools/sponsor.py
+python lanes/payback/check.py
+python lanes/alliance/probe.py
+python lanes/cooling/probe.py
+python tools/test_skill.py
+```
+
+The sponsor scan checks all JSON fields for spelling and equipment variants, including fields outside the original text index. The output records only matched terms and field names. The cooling probe downloads four pinned JSON files once to verify the metadata and compares investigator IDs without exporting them.

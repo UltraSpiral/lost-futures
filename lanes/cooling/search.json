@@ -1,0 +1,104 @@
+{
+  "revision": "eae892b6fa615e80842f6383742b3920517db4af",
+  "queries": {
+    "setbacks": "outcome:(\"stalled\" OR \"shelved\" OR \"not commercially viable\" OR \"discontinued\" OR \"not to pursue\" OR \"halted\" OR \"not to commercialize\" OR \"no longer pursuing\" OR \"ceased operations\" OR \"terminated\") AND (title:(SBIR OR STTR OR \"I Corps\") OR aim:(prototype OR pilot))",
+    "membranes": "\"liquid desiccant\" AND (membrane* OR fiber* OR fibre*)",
+    "broad": "\"Liebold\" OR \"zephyr innovations\" OR \"liquid desiccant\""
+  },
+  "hits": {
+    "setbacks": [
+      "1510329",
+      "1521068",
+      "1534668",
+      "1534697",
+      "1535501",
+      "1540068",
+      "1549602",
+      "1622890",
+      "1639142",
+      "1652312",
+      "1713552",
+      "1722037",
+      "1723506",
+      "1743428",
+      "1747210",
+      "1747293",
+      "1756252",
+      "1763452",
+      "1801106",
+      "1830955",
+      "1831244",
+      "1843054",
+      "1926881",
+      "1929557",
+      "1935300",
+      "1936888",
+      "1937914",
+      "1940212",
+      "1940349",
+      "1947750",
+      "2001078",
+      "2003572",
+      "2026035",
+      "2033314",
+      "2033413",
+      "2033921",
+      "2037902",
+      "2052049",
+      "2110446",
+      "2111941",
+      "2114933",
+      "2131706",
+      "2136860",
+      "2151454",
+      "2218830",
+      "2317579",
+      "2324893",
+      "2327142",
+      "2329977",
+      "2331925"
+    ],
+    "membranes": [
+      "2151454",
+      "2301488",
+      "2335500"
+    ],
+    "broad": [
+      "2151454",
+      "2301488",
+      "2325126",
+      "2335500"
+    ]
+  },
+  "records": {
+    "2151454": {
+      "path": "2023/2151454.json",
+      "sha256": "cf92dc21bbb417c2ef6cf8691c77d4e3d442ed6287d75ec449b52f01c8dc90a6",
+      "institution": "ZEPHYR INNOVATIONS, INC.",
+      "effective": "2023-05-15"
+    },
+    "2301488": {
+      "path": "2023/2301488.json",
+      "sha256": "dea67fbc98e9bae3dcd45cfb03b11b7177720fa12c7d90db86cad8af163170de",
+      "institution": "Oakland University",
+      "effective": "2023-09-01"
+    },
+    "2325126": {
+      "path": "2023/2325126.json",
+      "sha256": "610acd9dd8f07532f2b4713fc933ec0bcfc305bf044c745efe56b96ff92e27ab",
+      "institution": "HELIX EARTH TECHNOLOGIES INC",
+      "effective": "2023-09-15"
+    },
+    "2335500": {
+      "path": "2024/2335500.json",
+      "sha256": "ce797554f3d5ce9b796d57522156cbae2ac92e4730fd8bfbf7a97a19f5a5f243",
+      "institution": "LIEBOLD TECHNOLOGIES LLC",
+      "effective": "2024-01-15"
+    }
+  },
+  "listed_id_counts": [
+    1,
+    1
+  ],
+  "shared_listed_ids": 0
+}

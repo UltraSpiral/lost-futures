@@ -1,0 +1,41 @@
+[
+  {
+    "path": "2016/1534668.json",
+    "sha256": "1e3e621665c6c9436bbfc737811c29eddd7be994dabad01362dab001014485c7",
+    "title": "SBIR Phase II:  Compact Torus-Shaped Organic Ranking Cycle for Distributed Solar Thermal Power Generation",
+    "matches": {
+      "awd_titl_txt": [
+        "Torus-Shaped Organic"
+      ],
+      "awd_abstract_narration": [
+        "Organic Rankine"
+      ],
+      "pi": [
+        "airsquared"
+      ],
+      "inst": [
+        "AIR SQUARED",
+        "Air Squared"
+      ],
+      "perf_inst": [
+        "Air Squared"
+      ],
+      "por": [
+        "Air Squared",
+        "Organic Rankine",
+        "Scroll Expander",
+        "scroll expander"
+      ]
+    }
+  },
+  {
+    "path": "2017/1722127.json",
+    "sha256": "1771e8c7aa22e6913e13bcfac4679ed9cf13721f8ed9a81d12fbf216554b4f85",
+    "title": "SBIR Phase I:  Integrated Thermoelectric Heat Exchanger (iTEG-HX) for Carbon Neutral Electricity Production through Recovery of Cold Energy from Regasification of LNG",
+    "matches": {
+      "por": [
+        "organic Rankine"
+      ]
+    }
+  }
+]

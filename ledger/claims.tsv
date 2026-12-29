@@ -20,3 +20,12 @@ N4	verified	Present balances alone cannot uniquely recover a grant in the stated
 D1	probable	Doyle's specific concept was unproduced	CH-Doyle	lanes/design/report.md D2	-	Derivative products not excluded
 D2	probable	Hoyt studied molded television housings	CH-Hoyt	lanes/design/report.md D3	-	Inscription transcription only
 D3	unresolved	Shared tooling method between TV proposals	CH-Doyle+CH-Hoyt	lanes/design/report.md D1-D4	D1,D2	Molding does not imply injection molding
+P1	verified	At assumed 2.5 kW continuous output 10 cents per kWh cannot recover $2800 in one year on electricity alone	model	lanes/payback/check.py	-	Idealized 365 days
+P2	contradicted	The two payback estimates concern identical solar installations	AS-1534668	lanes/payback/report.md	-	Different applications and heat-source costs
+I1	probable	The collaboration released a discovery prototype in 2018	IEDA-1540945	lanes/alliance/report.md A2	-	Continued availability unknown
+I2	contradicted	Abandoning the model ended all IEDA work	IEDA-1636653	lanes/alliance/report.md A3	-	Same reporter as 1541022
+C1	probable	Zephyr reported ceasing operations in September 2023	Zephyr-2151454	lanes/cooling/report.md C1	-	Company report only
+C1b	contradicted	Zephyr demonstrated the proposed two-thirds saving under this award	Zephyr-2151454	lanes/cooling/report.md C1	-	Stopped during modeling and experiment design
+C2	probable	Liebold reported impractical membrane stage count	Liebold-2335500	lanes/cooling/report.md C2	-	Simulations informed by experiments
+C3	unresolved	The two projects used equivalent separation processes	Zephyr-2151454+Liebold-2335500	lanes/cooling/report.md C3	-	Geometry alone does not identify function
+C4	possible	A useful outlet for diluted solution could reduce regeneration demand	Oakland-2301488	lanes/cooling/report.md C4	-	Requires coinciding demands
