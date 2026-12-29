@@ -1,0 +1,902 @@
+[
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-275-April-9-1881_8195",
+    "id": "8195",
+    "branch": "master",
+    "revision": "af8b7ae11ea02306755d2d9ffab4bd8ec0355e38",
+    "path": "8195-8.txt",
+    "blob": "521372d3729093668dbc360e50a4c84e9764988c",
+    "sha256": "a7d1b78a4b2f7d3a771465ec4d1494f66e69dbd1215a599d01d30abba10211e7",
+    "bytes": 300712
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-303-October-22-1881_8296",
+    "id": "8296",
+    "branch": "master",
+    "revision": "a1248f6f418451a2adaeb122ffc8018384b94947",
+    "path": "8296-8.txt",
+    "blob": "b86b535afc863bf3c8523516daa95f18332aae1d",
+    "sha256": "aa03ca8333eede5a7d32e2cc44de548fdb8ff3e06c4b9a0fae2f5b61e6211c6b",
+    "bytes": 257563
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-286-June-25-1881_8297",
+    "id": "8297",
+    "branch": "master",
+    "revision": "7fdfc5ad528e300c5fb316dc7547c7c2e3f6f2fe",
+    "path": "8297-8.txt",
+    "blob": "c6e0f202174e7866deb441231b21cc45c94a25d2",
+    "sha256": "64a1f012f5e2edc68d1c37d438fcf546a15a3affade077a489cbf6cbf186e793",
+    "bytes": 207028
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-288-July-9-1881_8391",
+    "id": "8391",
+    "branch": "master",
+    "revision": "456db09829a6fc88c719804082c9962866fb0d20",
+    "path": "8391-8.txt",
+    "blob": "bbb240e4b950e8ab2a01ea002f4611a6d5d2d49f",
+    "sha256": "fafcb2247deaeade8cf3d944c29490d03c4b956752a4aba036b7a6373eeca511",
+    "bytes": 287692
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-299-September-24-1881_8408",
+    "id": "8408",
+    "branch": "master",
+    "revision": "2b1e27f261fbb29230e4ecae89c9e9a8cce627d1",
+    "path": "8408-8.txt",
+    "blob": "9df0a1f572f586dda07b55cfcc8a5904b28bedd6",
+    "sha256": "7b22481accce6cbc53b9266fd9d993b18411b9e6334138952c95617bff4aaf86",
+    "bytes": 267815
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-363-December-16-1882_8452",
+    "id": "8452",
+    "branch": "master",
+    "revision": "f170678645d9a0bc9066afa1843f7685b9cb19ec",
+    "path": "8452-8.txt",
+    "blob": "f097d68f47f0bb678c437c2362c735e375d97b63",
+    "sha256": "ef3c3b2c413e0b1ac0082c8bc2b4c07d7775a15b1fa3621295a4b03d1eea6822",
+    "bytes": 254981
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-324-March-18-1882_8483",
+    "id": "8483",
+    "branch": "master",
+    "revision": "403edba18b331449fe0b5b82d705a63481dbac33",
+    "path": "8483-8.txt",
+    "blob": "90566abec1a668a45bdf1c942f8d221c6346fd1a",
+    "sha256": "4cf1bdfa208ef7c6befa40b19d2e57e755555bd6043580e8f1a67900b8f7e6b6",
+    "bytes": 265712
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-430-March-29-1884_8484",
+    "id": "8484",
+    "branch": "master",
+    "revision": "1c888ba39efc5661326c833ed2ac76739e302364",
+    "path": "8484-8.txt",
+    "blob": "2616edbbbf917728e8a8cfb0682adb441cbb6e05",
+    "sha256": "dc09b4e1134fa5088e7aab4ae66d7ffa76ab9fb7440981b2718a0a097b0976f8",
+    "bytes": 241126
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-358-November-11-1882_8504",
+    "id": "8504",
+    "branch": "master",
+    "revision": "6cbc1d7b9872770a7482f382df99408edec8b031",
+    "path": "8504-8.txt",
+    "blob": "9fb237396b9ab0f4c55fbf3ec90471c3246ebc9d",
+    "sha256": "4cc811c5cf22eeed6eb8f41ad324b115e6a56f89a103f126a1ba32b66557e27b",
+    "bytes": 254687
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-360-November-25-1882_8559",
+    "id": "8559",
+    "branch": "master",
+    "revision": "67e3e29474c4fdb1234246bf30d84312aec9e936",
+    "path": "8559-8.txt",
+    "blob": "c89ac60cb4014af51440cb4559fd61b735f25e4e",
+    "sha256": "f0ff640d57d88b4c07ec0528d78aed644fd669eb991c91e64f5c5df808fd4a26",
+    "bytes": 255912
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-362-December-9-1882_8687",
+    "id": "8687",
+    "branch": "master",
+    "revision": "333e2b7cd64367fec86120181bb9ca9376f7ac16",
+    "path": "8687-8.txt",
+    "blob": "69606eae3ad1de2b785f56dac30760ae98af656e",
+    "sha256": "538a5deb2646f6af37f8f50242f687923cbbcfaa15e56bfcc5e3d5733a5d3718",
+    "bytes": 256787
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-344-August-5-1882_8717",
+    "id": "8717",
+    "branch": "master",
+    "revision": "2db642dbf410794d4c1841d503f811490224e3a1",
+    "path": "8717-8.txt",
+    "blob": "1bc9dcbdffd7233ba3b0b73324e2091bcc897bcd",
+    "sha256": "3e35aab5844475e1372cc831f3ce60349557d818efde4db493dd2817a9b6a70a",
+    "bytes": 273985
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-401-September-8-1883_8718",
+    "id": "8718",
+    "branch": "master",
+    "revision": "aab13357788f9bdd405fe15f2e0e2cd8ec50c3fe",
+    "path": "8718-8.txt",
+    "blob": "7d0072c54f3753637ac6ec907009934c394df193",
+    "sha256": "6b78a148b2f1f73d918612e3ff62204b21976438848711e500b45373dbe251be",
+    "bytes": 246110
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-392-July-7-1883_8742",
+    "id": "8742",
+    "branch": "master",
+    "revision": "89284e0be3549e84a2523f078991443fa13cd452",
+    "path": "8742-8.txt",
+    "blob": "4931a68b23ace2d0c10f5f471946396b7047d132",
+    "sha256": "ee1dda27b0acbd266c312d1f62307e229c5a7d36ed80f8f5598bc4f329e9be90",
+    "bytes": 262699
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-384-May-12-1883_8862",
+    "id": "8862",
+    "branch": "master",
+    "revision": "1520ef05c6b6ca43a270d774ac3e1b21bd6e121c",
+    "path": "8862-8.txt",
+    "blob": "abbcad998e45933e5cd56c82b97d10b828241562",
+    "sha256": "a843a9c7de7e562e2e9b41aa8f7d1c7572e30ab53d0e53c20459f513e1f321b4",
+    "bytes": 247155
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-385-May-19-1883_8950",
+    "id": "8950",
+    "branch": "master",
+    "revision": "d4c1c2f2104ae61d7ecdb79ca86fe34ff0968384",
+    "path": "8950-8.txt",
+    "blob": "eed12a8ab97f5bb698fe4842551a5f7d3c1ca3cd",
+    "sha256": "4641261c0ed3fb9bb312fbb576b6e8292ab7b1d006eee5cec202c046ab5a3b3c",
+    "bytes": 234757
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Volume-17-No.-26-December-28-1867--13-A-Weekly-Journal-of-Practical-Inform__8951",
+    "id": "8951",
+    "branch": "master",
+    "revision": "3276cefc16f5e6e270680b26b1228033e3b2bfaa",
+    "path": "8951-8.txt",
+    "blob": "c0d684472a96105f100a684dc263190c1ce4b32b",
+    "sha256": "bac9caaa9ff869e094bed0c3b27122473537d323914f0938516d2225fe51d407",
+    "bytes": 280582
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Volume-22-No.-1-January-1-1870--13-A-Weekly-Journal-of-Practical-Informati__8952",
+    "id": "8952",
+    "branch": "master",
+    "revision": "c4eb23d79ec4e214fc3386359bd8d09817169c2b",
+    "path": "8952-8.txt",
+    "blob": "0b40746221bc807ec68de2657638b598e1cfd07f",
+    "sha256": "bef3ba23707e1955f81b428acdf833a66742f67f72a1a00dfa800b48fbe74ff7",
+    "bytes": 435035
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-433-April-19-1884_9076",
+    "id": "9076",
+    "branch": "master",
+    "revision": "a59dcad7ce82791ccb591b0a66dd1d97f1bdf153",
+    "path": "9076-8.txt",
+    "blob": "4dde95d737d76113eda39e54b2561b2f42468102",
+    "sha256": "d242bab44f289f557afe58fd27f2a1d41671e06c192da39b99e712287bc0601a",
+    "bytes": 234857
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-417-December-29-1883_9163",
+    "id": "9163",
+    "branch": "master",
+    "revision": "05787d8077db6bcd9afcc6b18a6789ae3663c69a",
+    "path": "9163-8.txt",
+    "blob": "4c97c2fee3b4233351626d6ab1a253154f86d77e",
+    "sha256": "739a4429e09022b555abfdb5fc331d2d513f360925de239ead9f8c6cf6928ab8",
+    "bytes": 191271
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-447-July-26-1884_9266",
+    "id": "9266",
+    "branch": "master",
+    "revision": "bd0d87fdac06c01edcc514b5ff6cc9f553071db6",
+    "path": "9266-8.txt",
+    "blob": "810e762c88445a957896404fb6e2a71307a55e36",
+    "sha256": "753b70b32c3e72717d014cab3161d34841bc6fc4ea0a2d24823954211fea7ef2",
+    "bytes": 256390
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-497-July-11-1885_9666",
+    "id": "9666",
+    "branch": "master",
+    "revision": "351e7d4b7b63d9cf3042d75cbdba5cb263da1885",
+    "path": "9666-8.txt",
+    "blob": "b3035128a804ebd43ca524e889811eb653e4b1b0",
+    "sha256": "3a74882460b693ebb26c5536b54a4980fcc2ceb485e61293899a6947ad9eed05",
+    "bytes": 239511
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-415-December-15-1883_11344",
+    "id": "11344",
+    "branch": "master",
+    "revision": "cb46360fe02cdc435ee8744642f608501fc76a62",
+    "path": "11344-8.txt",
+    "blob": "788c614828c763cc8e3bd3a4103e09122a22a021",
+    "sha256": "f0e06e041c64876361c2d9b7b2a163e4b8f1e590732c489478b0e24aaa1a166b",
+    "bytes": 231021
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-531-March-6-1886_11383",
+    "id": "11383",
+    "branch": "master",
+    "revision": "2870d43f79bc137fbbfffef815ff7537fbf45389",
+    "path": "11383-8.txt",
+    "blob": "f1a043f124a663b29a89413e83ae2a199fd4183c",
+    "sha256": "a770c269058ceccafb17cb0fbcee418a35ad26f76bc8629c35c3c6d70761cb41",
+    "bytes": 256976
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-446-July-19-1884_11385",
+    "id": "11385",
+    "branch": "master",
+    "revision": "bfc34557454166479968708da5127c7ac88fe6d5",
+    "path": "11385-8.txt",
+    "blob": "1117e5b04a81b4863c77580b4a58b51c3aa87fb2",
+    "sha256": "5612a7d8c32747e90b0c30cc5c0df59ef202053a0a1c62ee2fe6cffca3564840",
+    "bytes": 258552
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-601-July-9-1887_11498",
+    "id": "11498",
+    "branch": "master",
+    "revision": "d06bd43113201780198eb846952984bf3aefa769",
+    "path": "11498-8.txt",
+    "blob": "1df4bd77012399c7bb90d7cd00d894bee8e66326",
+    "sha256": "2fdab2bbccebc4324995e9def76d907aa5781743872aa334386ca21573ed0e79",
+    "bytes": 240521
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-458-October-11-1884_11647",
+    "id": "11647",
+    "branch": "master",
+    "revision": "79e9aca33d835d88aae74191831e462e18ff05fe",
+    "path": "11647-8.txt",
+    "blob": "f691084020aa80056468403c5b0ea4cde3801351",
+    "sha256": "7fba595f524644269b001e32775eca86c54748f6d6dd33556eb6d28e3960f5ec",
+    "bytes": 284781
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-595-May-28-1887_11648",
+    "id": "11648",
+    "branch": "master",
+    "revision": "19b3801cb1d40e94c88a92a0114f381e9eed9819",
+    "path": "11648-8.txt",
+    "blob": "4ff03f47140d9f8aed2101fc8149e576bf773a34",
+    "sha256": "6e1e9ffe9f29c4099752eace64c11acd0d2453a0c560599f720ba679448e6ab3",
+    "bytes": 251216
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-799-April-25-1891_11649",
+    "id": "11649",
+    "branch": "master",
+    "revision": "3534671afb5285c04b777c353833b5fe859abf16",
+    "path": "11649-8.txt",
+    "blob": "42b316742a70630701f161e5e33e95212fe3954b",
+    "sha256": "2f322068b7221429456040d8e24e286e624e77284495881ecba688651cdc76d5",
+    "bytes": 222688
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-598-June-18-1887_11662",
+    "id": "11662",
+    "branch": "master",
+    "revision": "56b0596186826d54b6ffb5e4adfc332d31b5fe38",
+    "path": "11662-8.txt",
+    "blob": "9eb1c0179a16102ca300becab0f86c9ea73f3a93",
+    "sha256": "b6d7d69653596b5ccb86b6e5566a09295a028371ac0627ae596c55c082b6df34",
+    "bytes": 233779
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-460-October-25-1884_11734",
+    "id": "11734",
+    "branch": "master",
+    "revision": "5b72de68de0557b10403c6deb97962610e42e731",
+    "path": "11734-8.txt",
+    "blob": "50cd77593ad9484a9b6390134a1ff57d765ecde4",
+    "sha256": "990fe728cbddeaf7c313aa5fed81f7042a5cc6d468c58d6e2f7bf7d30e9e8d74",
+    "bytes": 257709
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-481-March-21-1885_11735",
+    "id": "11735",
+    "branch": "master",
+    "revision": "221dbb95bf9d9328d9843305cb6037f815dc8fc4",
+    "path": "11735-8.txt",
+    "blob": "d4b157ea691c85c847ff8826741df77b26af39cc",
+    "sha256": "fb6f2f5baadf7a86bfa8e09a2162985997df28c472b05a2e32e66f7d3bef0b53",
+    "bytes": 252890
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-586-March-26-1887_11736",
+    "id": "11736",
+    "branch": "master",
+    "revision": "23cd7cb8b9b12097c8916292445e9b51fffaa2b3",
+    "path": "11736-8.txt",
+    "blob": "8263c4ab114ef9399c28f3c176995800d56c8c08",
+    "sha256": "087d0c6b7636fafcdab2ce36cdbccdb73be672b545e820d84d2b9aff5c664b15",
+    "bytes": 249125
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-514-November-7-1885_11761",
+    "id": "11761",
+    "branch": "master",
+    "revision": "cd865b20291999816636ca2291c3bc110a2dacd2",
+    "path": "11761-8.txt",
+    "blob": "3e52eb091e2d5122329102204bd12f2986179abb",
+    "sha256": "e4a042b1baf02b2262f763ba8783bd97c846ed8c34610cefe866acbadff7896c",
+    "bytes": 235638
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-492-June-6-1885_12490",
+    "id": "12490",
+    "branch": "master",
+    "revision": "64e0daf4e82f36e4df0bae062dafbd1cb1bc585e",
+    "path": "12490-8.txt",
+    "blob": "1495d3df576dcb2eca24679123f6abb236a4aaa5",
+    "sha256": "52003afb9400fcc0fb9d0ef01eb1e8ffef1d98604ea2a8a420b47669ade753a7",
+    "bytes": 247400
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-803-May-23-1891_13358",
+    "id": "13358",
+    "branch": "master",
+    "revision": "7a40aad8869f6581f06666b58f000200430a73cf",
+    "path": "13358-8.txt",
+    "blob": "35c58a35f7604f4abcfd85726822792f207f2380",
+    "sha256": "9647a9bc5e6bb70b2a2f9fbffdb0e7da0e4ef492c1a0729ee34ee9607f7c2e46",
+    "bytes": 245877
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-530-February-27-1886_13399",
+    "id": "13399",
+    "branch": "master",
+    "revision": "796cb571cac754950bf40961bd264b3fd358d87d",
+    "path": "13399-8.txt",
+    "blob": "973b004534782d660e167f0ebe04064830663a4f",
+    "sha256": "71296e7fee02bccc6eee954e1afa1bf536d0762f5c978c80c6b547f19b48491d",
+    "bytes": 257996
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-520-December-19-1885_13401",
+    "id": "13401",
+    "branch": "master",
+    "revision": "e23cae7b32c0e229b1a9a47103d460b5bb9ad3d8",
+    "path": "13401-8.txt",
+    "blob": "01073724cbe34b224ea2c4daf4f07dc855f16ad2",
+    "sha256": "14535cbc7ec3d07f59146449e917060313af75175b34b8ab3830633305e0d96b",
+    "bytes": 225354
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-795-March-28-1891_13443",
+    "id": "13443",
+    "branch": "master",
+    "revision": "5722854e4917ddead76417c01220a4c80bee920f",
+    "path": "13443-8.txt",
+    "blob": "e1fc55630f25da2181f82f3586bed57ab0685511",
+    "sha256": "a03730e51db6191578736fb54276a44693e62be513668002b6ce8510f3fc3d07",
+    "bytes": 243107
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-821-September-26-1891_13640",
+    "id": "13640",
+    "branch": "master",
+    "revision": "1bcda333f6efa255adbdb9ffd57acd151c914289",
+    "path": "13640-8.txt",
+    "blob": "4f39d59a1b17a9f619973cebbc70c886f5184a24",
+    "sha256": "24688acffbf84bdf58ea2793cb38534973999422b94123b0f73ecacb567241a6",
+    "bytes": 295692
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-484-April-11-1885_13939",
+    "id": "13939",
+    "branch": "master",
+    "revision": "9078af00927704adcfee4e930eefab947aeb3677",
+    "path": "13939-8.txt",
+    "blob": "68c2c8d22a483b1eaa1204806d049432a9145c2e",
+    "sha256": "dac2c9c1f63a65f574f62f71e770ddae74d6e994dfc71516c9215351ed902f6a",
+    "bytes": 231880
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-455-September-20-1884_13962",
+    "id": "13962",
+    "branch": "master",
+    "revision": "0b8653598ec261d593e7ace0abaed571c648c951",
+    "path": "13962-8.txt",
+    "blob": "61519bcf9aa31fe64931fa19957ffed8a9d11c59",
+    "sha256": "3716055caa18e108fa2463cb8aa0195bfcf4afdf4acc73efd6d6eb3ae2fc2e35",
+    "bytes": 264649
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-787-January-31-1891_14009",
+    "id": "14009",
+    "branch": "master",
+    "revision": "c49f92571f6118f9b67c55a4bfa927a5d7454f8e",
+    "path": "14009-8.txt",
+    "blob": "e97b91950f895b35e3e6cdfd13a871c5d5e1577e",
+    "sha256": "eb3637b23f87047facb8db43b27eccf31451c1e9e6c48112f8b402ed83bd00ba",
+    "bytes": 276531
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-470-January-3-1885_14041",
+    "id": "14041",
+    "branch": "master",
+    "revision": "be2a7b6686c9e3f8ef437c5aa0988a48e6d1aa62",
+    "path": "14041-8.txt",
+    "blob": "dc931be758ec1c3c1db039e3f2bc80b39a32045d",
+    "sha256": "d117a216e75497210e223cde876ec41b4a6a21486003da206e2c02133d65949d",
+    "bytes": 236155
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-483-April-4-1885_14097",
+    "id": "14097",
+    "branch": "master",
+    "revision": "673f8e5d127f49183ce8deed499dee7436e37f24",
+    "path": "14097-8.txt",
+    "blob": "925ff020ca7e431dd75d5cbfd530ce889cb0af25",
+    "sha256": "848018504ffae2c08a1379a7a3f24639c57de395bf1835abc4c203c5608a627d",
+    "bytes": 199077
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-822-October-3-1891_14989",
+    "id": "14989",
+    "branch": "master",
+    "revision": "d9b6b85dde7cda27a11a72b75d881ee4555224e2",
+    "path": "14989-8.txt",
+    "blob": "3a2f1d9c7bd49f288ff3c9d764cb98d87c7d1770",
+    "sha256": "321e937025b5c8068a14f864abb931183b5ce664ad34d46958ab0a602aece268",
+    "bytes": 281466
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-819-September-12-1891_14990",
+    "id": "14990",
+    "branch": "master",
+    "revision": "e321e4bb82506cc8d0cf71efa3cd0b88e8fdad12",
+    "path": "14990-8.txt",
+    "blob": "0fce4cd900d1a54701cf69137d831b28b38327dc",
+    "sha256": "99392fed3b640f1b0ab9d63cf72eb78d6ea09e54959f437debd73d1e02fb1f7d",
+    "bytes": 245567
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-810-July-11-1891_15050",
+    "id": "15050",
+    "branch": "master",
+    "revision": "ae20621202fc46a78d4a4b86f1a71c90c2904e44",
+    "path": "15050-8.txt",
+    "blob": "5c2befda427d5749747d8a8eae60622566b5c8d2",
+    "sha256": "e0fb6ce15e898dd7e03e6c491ec9b9c80a9d27461e6a498a7af3967b59033b45",
+    "bytes": 278147
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-829-November-21-1891_15051",
+    "id": "15051",
+    "branch": "master",
+    "revision": "ae025c979f3977948219084e2bae8f2ec3ec030d",
+    "path": "15051-8.txt",
+    "blob": "f48b65d893264bfd65c129fd21aac94447bc08b6",
+    "sha256": "f478b13db3e4783316074563e82f35e897f45d680e1dd2380fa2401b79cb0721",
+    "bytes": 244448
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-832-December-12-1891_15052",
+    "id": "15052",
+    "branch": "master",
+    "revision": "536331347697a84dfca52cc57ab6de37d054c1cb",
+    "path": "15052-8.txt",
+    "blob": "9a55c31271f065154e11351a30fc4cf5440454b0",
+    "sha256": "dd4a644f3c93fa19675f073f2d9cb730464f04af588ce31bc9fd4d6fc5c82012",
+    "bytes": 254540
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-841-February-13-1892_15193",
+    "id": "15193",
+    "branch": "master",
+    "revision": "1a91dfa945b1f7543927bdb6384a69835921679b",
+    "path": "15193-8.txt",
+    "blob": "cdcb12f01ddb860a53d6d248c4daa9c2f30c5b96",
+    "sha256": "925481e403372c329131fad5f13df6e039e2a49510b36c8772f6e015ad9e9e32",
+    "bytes": 290997
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-388-June-9-1883_15417",
+    "id": "15417",
+    "branch": "master",
+    "revision": "335c51fa0235b5f2a16c26b50ca5b327b7e26110",
+    "path": "15417-8.txt",
+    "blob": "33a3cedd0a4c2207ad009de4cb8c1673f7883d75",
+    "sha256": "61299eca672e69bf55f82b6afb551ffa4885768597ab874e2fdd98c43fa3ffa9",
+    "bytes": 273437
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-794-March-21-1891_15708",
+    "id": "15708",
+    "branch": "master",
+    "revision": "e86ae72eb4dd6bce79ce3aa05aef02cbefb2a948",
+    "path": "15708-8.txt",
+    "blob": "d22685dc9c46dffadc2d28f8aed2651032eca011",
+    "sha256": "42ae6f020dce0df0ee270a3fe29c60ee3888a316aa3c40837f95b1801cf1da86",
+    "bytes": 253037
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-441-June-14-1884._15833",
+    "id": "15833",
+    "branch": "master",
+    "revision": "6425b6320f6a40a8e27a9a526922cd6b0d2c7f07",
+    "path": "15833-8.txt",
+    "blob": "fbcdc931331238ff8f3657201871bbc3cbcf6aa1",
+    "sha256": "062c6647e14996389c3865a7de85ec674fd9024b4ed813fd2ae348f2af33894b",
+    "bytes": 266686
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-613-October-1-1887_15889",
+    "id": "15889",
+    "branch": "master",
+    "revision": "d900d34ac3f39aa3b4e49975782aca48a0a6d770",
+    "path": "15889-8.txt",
+    "blob": "6f67d6836070f2e32847503b23e675f617989ac7",
+    "sha256": "40a7c0699a25fe12813dacd8e0039d6fdfa1412ead5e1fcc3b9ba6e3d215a128",
+    "bytes": 264682
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-623-December-10-1887_16270",
+    "id": "16270",
+    "branch": "master",
+    "revision": "329718554acd5b07cdbcf556f56b4bf236e7e282",
+    "path": "16270-8.txt",
+    "blob": "81aec93da28f469858b0051464471e50efda9f39",
+    "sha256": "9c74edab5249d8099befac43e8f33cc49d4a14e1775052a37bd1fb52a96fcc8d",
+    "bytes": 247585
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-421-January-26-1884_16353",
+    "id": "16353",
+    "branch": "master",
+    "revision": "5d2c386599b0f4851453cdba566234f4699f849b",
+    "path": "16353-8.txt",
+    "blob": "26c793f78ae680ebe5f08ccfe1e3c4c48665ca59",
+    "sha256": "ef9cf677bc7048edc72a16f22f0af17c540e2ac9fc7ba31882fca955f89ca722",
+    "bytes": 210881
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-620-November-19-1887_16354",
+    "id": "16354",
+    "branch": "master",
+    "revision": "6a160d5e02b10421f8669d3bf231808de4b83896",
+    "path": "16354-8.txt",
+    "blob": "77a848b783550e0e9fea35b9b0c2b7d14d29c1b2",
+    "sha256": "9b6c7c53ce539ba1d0f9b984cf9aa5784ef0916c8189b2f20a76ee1be3c2fb32",
+    "bytes": 250930
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-561-October-2-1886_16360",
+    "id": "16360",
+    "branch": "master",
+    "revision": "dee03048dd5a4101ddf5a0dc531f76d85604dffd",
+    "path": "16360-8.txt",
+    "blob": "72841552aed07f5c3134b73ce98e4c51cca62f82",
+    "sha256": "42d529e00661b859abd425ea43123b20fca5411cbd9cff2e9b5e2037bbff1a88",
+    "bytes": 286234
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-643-April-28-1888_16671",
+    "id": "16671",
+    "branch": "master",
+    "revision": "8cec528437c4bfd54d2ef8198265c2f97070b12b",
+    "path": "16671-8.txt",
+    "blob": "c9ad2cd86c3355084c069354467689da8684dd0f",
+    "sha256": "95166aa1ee08a898b291a1ea33c3d566acdc8a3ed323f6c057ab4c5bd768cab7",
+    "bytes": 237735
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-443-June-28-1884_16773",
+    "id": "16773",
+    "branch": "master",
+    "revision": "00dd198c0723f9620b5ab077c44386f1f68dd5f1",
+    "path": "16773-8.txt",
+    "blob": "adccd4163447f7a919dedad861dbb0f26d985854",
+    "sha256": "785ec1d3305eb75dbc2ccd5c12ead833a9a97e303874fece95926663f44104ea",
+    "bytes": 194147
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-508-September-26-1885_16792",
+    "id": "16792",
+    "branch": "master",
+    "revision": "af45a2a91d636c945e6ce47f38a35ef231034d22",
+    "path": "16792-8.txt",
+    "blob": "d1ab29931a42025f1cd83493ce630f894a69ede0",
+    "sha256": "99e9160945893a9e0b8945890875e1e44b8b48ba7d5ec4e087c51d1cbf7d8932",
+    "bytes": 245124
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-611-September-17-1887_16948",
+    "id": "16948",
+    "branch": "master",
+    "revision": "d8d303b9ad84a66394172c0791835137cc7a02d2",
+    "path": "16948-8.txt",
+    "blob": "47c75c118b88dc6494365ac8d44292aa541764f3",
+    "sha256": "f489251fc17fe0d34773403cd030fccce8a97f86053954f065266388d722f013",
+    "bytes": 257411
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-711-August-17-1889_16972",
+    "id": "16972",
+    "branch": "master",
+    "revision": "68dbea6d488e386732b8c473d089c3aece3a288a",
+    "path": "16972-8.txt",
+    "blob": "a7c79d938152fe528371a72c22be825d588493b8",
+    "sha256": "f962355672ba7cce1548febbbf9995abf0fe6b139d6ab23ffaff2204b06b4076",
+    "bytes": 263064
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-633-February-18-1888_17167",
+    "id": "17167",
+    "branch": "master",
+    "revision": "b0c3e70b4d3241222409ac64ef28b29d4a653e3d",
+    "path": "17167-8.txt",
+    "blob": "fd35560a7c6ca6e6854dc075782d764f361f70b4",
+    "sha256": "a58901754549b8453e883461118306fb3eba5fb41c91f840b1a71a7ad43e1d19",
+    "bytes": 252358
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-717-September-28-1889_17755",
+    "id": "17755",
+    "branch": "master",
+    "revision": "772f08d9ef85ff0961019f288509782b470caf76",
+    "path": "17755-8.txt",
+    "blob": "49b2a67623f6bb828da5f8bc61176f20317320fe",
+    "sha256": "d5b102f4bb80f202fff70174d8786bac1436358fb926851d6d0cf68285a0957d",
+    "bytes": 276175
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-312-December-24-1881_17817",
+    "id": "17817",
+    "branch": "master",
+    "revision": "c9b7e78f2fffe01127bc61c3790e720eab62ffc4",
+    "path": "17817-8.txt",
+    "blob": "629498b539fd547d04313cbe5a95adb8b4b9e01a",
+    "sha256": "aca8d9f4e64a7347821bb1fad4011f26ce8b0003d689cb6abe976bbdc8c24d84",
+    "bytes": 232637
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-1178-June-25-1898_18265",
+    "id": "18265",
+    "branch": "master",
+    "revision": "b5e9774c31f29af9afc1cf44e9fa62f45402f91a",
+    "path": "18265-8.txt",
+    "blob": "66b3da24bfb124fb6bfdf94066c020f398f316fb",
+    "sha256": "6bc219e1139167ac8f172629e332710ef098c2b3256071b095412e64dd32f1df",
+    "bytes": 225847
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-315-January-14-1882_18345",
+    "id": "18345",
+    "branch": "master",
+    "revision": "79b51b2131206909594d303ac95b1dd3568ec449",
+    "path": "18345-8.txt",
+    "blob": "358cfa34b5ebac16acc49bf9478433781c4e1ca3",
+    "sha256": "bb7c4ad6051bb86e5ed04c841149cb5993669d375953aea698e00970639f4739",
+    "bytes": 246850
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-365-December-30-1882_18763",
+    "id": "18763",
+    "branch": "master",
+    "revision": "0cc6d8e486be0e53c014062375fb22590c8e8a27",
+    "path": "18763-8.txt",
+    "blob": "a1d32564bf2c07a1b4861bc9c5383b28260bc1cb",
+    "sha256": "65999b354d3edea3ef72b403ffec392fa3bb333a605a24de2cadd9dd0c971a51",
+    "bytes": 218778
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Volume-40-No.-13-March-29-1879Mechanics-Chemistry-and-Manufactures_18866",
+    "id": "18866",
+    "branch": "master",
+    "revision": "b292fd23352bc2b057d4b5e0163a855b566378c7",
+    "path": "18866-8.txt",
+    "blob": "21ac4da15467b4d4b765282447c942fedc3c5dab",
+    "sha256": "f6047c002c46070d55dbb027f240b21b2733e04ec5a575ccab0a40954b74fade",
+    "bytes": 274691
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Volume-XXIV.-No.-12-March-18-1871Mechanics-Chemistry-and-Manufactures._19180",
+    "id": "19180",
+    "branch": "master",
+    "revision": "75576a54c691b6b04b0e410e37d920ff904e5940",
+    "path": "19180-8.txt",
+    "blob": "36abe8f16874f79e8e228806855600fc3c0cd299",
+    "sha256": "fe45c0625c36969c5ec0d34afbce6fe0136eea77c345cbfdd1fa11de0046f9e7",
+    "bytes": 285811
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Volume-XXXVI.-No.-8-February-24-1877Mechanics-Chemistry-and-Manufactures._19406",
+    "id": "19406",
+    "branch": "master",
+    "revision": "888bb1e900272e5f8bf86cf793f20e74b8518299",
+    "path": "19406-8.txt",
+    "blob": "b41779d6483368178b65de54abcfe03a6b8945f9",
+    "sha256": "0cfddaf52f20d30b1f199da0fe68b6385002156b5a7ca299e9980bf41d72608b",
+    "bytes": 285134
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Volume-XLIII.-No.-25-December-18-1880Mechanics-Chemistry-and-Manufactures__21081",
+    "id": "21081",
+    "branch": "master",
+    "revision": "a212e38dccf91db0686fd3da10aa45df851d9413",
+    "path": "21081-8.txt",
+    "blob": "b739e908d124a050bcde8313d9b535ee2a28073f",
+    "sha256": "5ebdde5a4d86cd697447d03b5622e49cd4538073f6b42559da3dfc16783b2711",
+    "bytes": 281857
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-1157-March-5-1898_21225",
+    "id": "21225",
+    "branch": "master",
+    "revision": "329facfff70da44e2bf024ce606d6f7ae170f3c8",
+    "path": "21225-8.txt",
+    "blob": "6fe5ba4b8643ff05c599243ffabe23bda96d3a7e",
+    "sha256": "c4c1494a385da57604a29c148b48d2a208c80d9435ec0db97264e62a9b6199dc",
+    "bytes": 225829
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-664-September-22-1888_24322",
+    "id": "24322",
+    "branch": "master",
+    "revision": "4b7a4ae7fbc758317f02c76897f90ea9655ddc8b",
+    "path": "24322-8.txt",
+    "blob": "b8d49f8af46139687331bdbd971ab6ba7bf37d31",
+    "sha256": "c86b889df109b44f50ec1f7ab51077e6a00e40ed3af9f3d54c795ef093ca68e6",
+    "bytes": 238687
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-1082-September-26-1896_24323",
+    "id": "24323",
+    "branch": "master",
+    "revision": "9cbcdf6ae75bbb1784b34fb303d1dd8b035a215f",
+    "path": "24323-8.txt",
+    "blob": "a517a6a69a2995a4d30075209776759f821004a0",
+    "sha256": "78a68b78dae3996cfaecc89b15746b3ef937c90f3097127058f951df6bdedcad",
+    "bytes": 245697
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-488-May-9-1885_27662",
+    "id": "27662",
+    "branch": "master",
+    "revision": "2fb2f465a869cc64c8fee72c3db93186428d10f3",
+    "path": "27662-8.txt",
+    "blob": "6131ec652d604e3b898601a41865382e972a255b",
+    "sha256": "e0b1516cec70e1ad33b9a2038bcbc5eeb6a1d55fad02e224dc096c66772706d8",
+    "bytes": 240161
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-647-May-26-1888_27667",
+    "id": "27667",
+    "branch": "master",
+    "revision": "124064c8d01e075e1294cca643d09b403d17e7a7",
+    "path": "27667-8.txt",
+    "blob": "53f2a55e5459c7beba9ca685ac82de60bdcb5b4f",
+    "sha256": "4e9d28b85f28459565eac0242f670d6d916415c5f7c7a748a7b5996fcb7373fb",
+    "bytes": 247078
+  },
+  {
+    "repo": "GITenberg/Scientific-American-magazine-Vol.-2-Issue-1Mechanical-and-Other-Improvements_27867",
+    "id": "27867",
+    "branch": "master",
+    "revision": "c90310734353d28abad90a655fa58f9179ba5ce6",
+    "path": "27867-8.txt",
+    "blob": "c7d89a74298cce9281af0efd30d3cecaa5dce21f",
+    "sha256": "971dafd0f40498484dfcd429f09ccf4ad84e6de54ad172769852e859de440c61",
+    "bytes": 154423
+  },
+  {
+    "repo": "GITenberg/Scientific-American-magazine-Vol-2.-No.-3-Oct-10-1846Mechanical-and-Other-Improvements_29411",
+    "id": "29411",
+    "branch": "master",
+    "revision": "ca0bc7ccf1e79f6118bf3cdcf5c55057684ba6be",
+    "path": "29411-8.txt",
+    "blob": "8323aa2d7621b654d3e6a669849f2da02321981d",
+    "sha256": "b661075e15b0bd7622af4656c0fbb95c838f79ec8ff60a88bb847f8f7c24ffac",
+    "bytes": 141682
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No.-648-June-2-1888._38403",
+    "id": "38403",
+    "branch": "master",
+    "revision": "954ffdb08d55c4304b3ca1e108d8fa836c0142be",
+    "path": "38403-8.txt",
+    "blob": "e6c09f41df4170d79c9455f1e98afe6cfce71e39",
+    "sha256": "6f191416376cd5a3e4ba8d69ba2c7120a6fef17468f7a0085867dac03ba67a63",
+    "bytes": 286445
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Vol.-XXXIX.-No.-24.--New-Series.--December-14-1878Mechanics-Chemistry-And__38480",
+    "id": "38480",
+    "branch": "master",
+    "revision": "eb51383c59ed174d35a7c3af9b684a886975d984",
+    "path": "38480-8.txt",
+    "blob": "b26181bb9f54515374effcd423f28330a0f9c106",
+    "sha256": "31df5b0fee76a54676e0858bde68a666599425a8d8a75c7158a084a6db95d79e",
+    "bytes": 287528
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Vol.-XXXVII.-No.-2.--New-Series.--July-14-1877Mechanics-Chemistry-And-Man__38481",
+    "id": "38481",
+    "branch": "master",
+    "revision": "b23b7632fdfa772e9c1b308ff837eeefdd4a2393",
+    "path": "38481-8.txt",
+    "blob": "6af1cf5e1514a1ae260d8692a3da1a5ab31fa9b9",
+    "sha256": "8c5e29df623fe62537900dbb0aff0039083561da991f0cae88e5be0fd73f1b4a",
+    "bytes": 294561
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Vol.-XLIII.-No.-1.--New-Series.--July-3-1880Mechanics-Chemistry-And-Manuf__38482",
+    "id": "38482",
+    "branch": "master",
+    "revision": "d042cb96b86fa9078458700f10ad48c63e2df14f",
+    "path": "38482-8.txt",
+    "blob": "58466dd108ec02ac2e708655f3176daa5571fae2",
+    "sha256": "9c7680d9b7553a9a9b31c923c4d2635637c8c97821f83f19c07b429d7f9d7601",
+    "bytes": 226192
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Vol.-XXXIX.-No.-6.--New-Series.--August-10-1878_43282",
+    "id": "43282",
+    "branch": "master",
+    "revision": "c8063f92e337d2f1b9758be95eeb052803c8d084",
+    "path": "43282-8.txt",
+    "blob": "5c4e623e2953f4cf5b48f4175b951e424730b5e3",
+    "sha256": "e67f291be088c5fe036b4d125b8ef2185c9f42ddcbc5dfe7194ec50d9bf6418a",
+    "bytes": 291877
+  },
+  {
+    "repo": "GITenberg/Scientific-American-September-29-1883-Supplement-No-404_46684",
+    "id": "46684",
+    "branch": "master",
+    "revision": "8de9ffe03514e0a6fceba017a5f1dbba2a3f87b1",
+    "path": "46684-0.txt",
+    "blob": "81ea0b92cf63613ccf477660508f50a16c687a92",
+    "sha256": "f3fef21f487b8289cc4df769b65fb1ed8e4d5272886b156caf8c2cd4ce4f7062",
+    "bytes": 273882
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Supplement-No-467-December-13-1884_46706",
+    "id": "46706",
+    "branch": "master",
+    "revision": "1d757bc6bc8e4274f68f62932a9bcb2644db448b",
+    "path": "46706-8.txt",
+    "blob": "35404ae3f6beb81bda0ffa4760bf505e72971743",
+    "sha256": "725fcbe6dce4635f740ef53347bbca07f3a390879c11fc77b18cf1800f8de69c",
+    "bytes": 259179
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Volume-56-No-9-February-26-1887_48300",
+    "id": "48300",
+    "branch": "master",
+    "revision": "3454b7651fd20fe3a0e9ffd1ae5970d811f4b334",
+    "path": "48300-0.txt",
+    "blob": "4166ed5b38c295baad7abb7bf976a0314e63c8ef",
+    "sha256": "f1935f4623a716c3a7af23f091c7501c9104631b70e67eca099c762b2d1b25b5",
+    "bytes": 272745
+  },
+  {
+    "repo": "GITenberg/Scientific-American-Architects-and-Builders-Edition-No-26-Dec-1887_50927",
+    "id": "50927",
+    "branch": "master",
+    "revision": "ec8f35552d34f827112138c6eaff7511088e690c",
+    "path": "50927-0.txt",
+    "blob": "d8528d696ecddb9b1b332c451fed0ac80740752b",
+    "sha256": "e51cea9d8b1b33986913c792b6c0edb33bc37b1c3362e5b7ed0a9a283f4b5c6a",
+    "bytes": 388637
+  }
+]

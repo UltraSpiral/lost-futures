@@ -1,0 +1,73 @@
+{
+  "url": "https://codeload.github.com/siwelwerd/NSF-Awards/tar.gz/eae892b6fa615e80842f6383742b3920517db4af",
+  "sha256": "f6d9956da66b4f2da3103b398f186d6b0d967721b9fe0322da6d1e170e6d2099",
+  "member_digest": "1ae3f45f1e39bc272f09a23d171d1c295314422c842a3a43a22692f674e6466a",
+  "years": {
+    "2015": {
+      "records": 12848,
+      "aim": 12779,
+      "report": 11756,
+      "both": 11756
+    },
+    "2016": {
+      "records": 12787,
+      "aim": 12716,
+      "report": 11702,
+      "both": 11702
+    },
+    "2017": {
+      "records": 12309,
+      "aim": 12231,
+      "report": 11063,
+      "both": 11063
+    },
+    "2018": {
+      "records": 12684,
+      "aim": 12607,
+      "report": 10852,
+      "both": 10852
+    },
+    "2019": {
+      "records": 12180,
+      "aim": 12107,
+      "report": 8972,
+      "both": 8972
+    },
+    "2020": {
+      "records": 13041,
+      "aim": 12978,
+      "report": 7592,
+      "both": 7592
+    },
+    "2021": {
+      "records": 12161,
+      "aim": 12080,
+      "report": 3954,
+      "both": 3954
+    },
+    "2022": {
+      "records": 11907,
+      "aim": 11820,
+      "report": 2231,
+      "both": 2231
+    },
+    "2023": {
+      "records": 12022,
+      "aim": 12018,
+      "report": 1420,
+      "both": 1420
+    },
+    "2024": {
+      "records": 11687,
+      "aim": 11680,
+      "report": 399,
+      "both": 399
+    },
+    "2025": {
+      "records": 2373,
+      "aim": 2371,
+      "report": 0,
+      "both": 0
+    }
+  }
+}

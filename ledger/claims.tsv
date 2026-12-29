@@ -1,0 +1,22 @@
+id	grade	statement	chain	locator	depends	limit
+E1	probable	Marine ether engines operated in France	Bramwell	17817:686-715	-	Firsthand retrospective testimony via transcription
+E2	probable	Gautier was replacing ether engines	Rainey	25104:6910-6927	-	No completion date
+E3	probable	The pair was listed running Spain to Cuba	Rainey	25104:6978-6980	-	Cross-reference to same account
+E4	possible	The named pair belonged to Bramwell's four	Bramwell+Rainey	FINDINGS.md	E1,E2	Missing hull identifiers
+E5	unresolved	Leak risk caused the specific replacements	Bramwell+Rainey	FINDINGS.md	E1,E2	Need maintenance or company decision records
+E6	verified	Nominal saturation gap is 10.68 K under the stated model	model	tools/cycle.py	-	Conditional math only
+E7	verified	At 26 inches the model gap reverses	model	results/cycle.json	E6	Fixed ether pressure
+E8	unresolved	The ether system saved fuel over better steam expansion	Bramwell+model	lanes/challenge/steam.md	E1,E6	No matched operation
+A1	probable	Air Squared tested an assembled prototype	AS-1534668	2016/1534668.json por.por_cntn	-	Self-report through NSF mirror
+A2	probable	Funding stalled further development at report time	AS-1534668	2016/1534668.json por.por_cntn	-	No independent accounts
+A3	contradicted	The report states 7.5% was measured	AS-1534668	2016/1534668.json por.por_cntn	-	It says predicted
+A4	unresolved	Commercial development stopped permanently	AS-1534668	FINDINGS.md	A2	Follow-up funding and sales unknown
+A5	speculative	There was direct influence from the marine project	Bramwell+AS-1534668	FINDINGS.md	E1,A1	No documentary link
+A6	probable	The alliance model was abandoned	IEDA-1541022	2015/1541022.json por.por_cntn	-	Report distinguishes model from service
+N1	probable	Cerf discussed redeemable vouchers with a fading subsidy	CERF	lanes/standards/report.md ST1	-	Proposal only
+N2	probable	Recipients planned to assume networking costs	NSF-awards	lanes/challenge/report.md 9109359 9402568	-	Common wording
+N3	unresolved	The full voucher system ran in NSFNET	CERF+NSF-awards	lanes/challenge/report.md	N1,N2	Need redemption and provider choice evidence
+N4	verified	Present balances alone cannot uniquely recover a grant in the stated model	model	lanes/standards/check.py accounting	-	Synthetic counterexample
+D1	probable	Doyle's specific concept was unproduced	CH-Doyle	lanes/design/report.md D2	-	Derivative products not excluded
+D2	probable	Hoyt studied molded television housings	CH-Hoyt	lanes/design/report.md D3	-	Inscription transcription only
+D3	unresolved	Shared tooling method between TV proposals	CH-Doyle+CH-Hoyt	lanes/design/report.md D1-D4	D1,D2	Molding does not imply injection molding

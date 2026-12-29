@@ -1,0 +1,100 @@
+{
+  "corpus": {
+    "bytes": 533583408,
+    "declared_txt_missing": [],
+    "documents": 9770,
+    "index_entries": 9965,
+    "sha256": {
+      "286": "29fc404a401eea4332108b3b12f44554d509548ab023e1ad318707b5e9992940",
+      "1167": "831cdf004ea6888442c13f2dd7926448e9a94d6815eabb22ac97c726ae8c1ea6",
+      "1192": "5a4f172df0daa2da48d398e76ae179e51a1eb54adf885c0843899a0782abbc9b",
+      "1207": "e44cb21a92822365c8fa57ddd3cd560172023701a392750a564bb036bb1a9309",
+      "1273": "d720cc6128c4e02ba5ac9bfa16116ba040d1051df630babcbb8dfbc0e52653fb",
+      "1291": "0aaaff32a6c475cd7f5fc0514e3a97c3ccb786abf36f8276910b0b5892ec5d31",
+      "1295": "17e1d71828d2c9d8a2d99e65e8fe4342a9291712cd4ba1d6df7f6aeec3f9b535",
+      "1355": "3c7f9657f483fe7ede6af7f31ab4561f59615f0c15b2d99af17b86964c6a0ea1",
+      "1392": "c1761d1374454a9a093f40359766cb4b5996a7ebcb5f1d27f82516859c795160",
+      "1430": "47af68cda49ab5d9161b8e62883f4d11286d37bd34402521645af0b692310899",
+      "1527": "a23f1be06ab7a0e186428f9233748cf03d568da17b5846957794caeb42c46983",
+      "1672": "d70a9a6b94ec904273bd864ccee0f23fc049ff7209c21228f2fcbd2565004406",
+      "1943": "0b3a59e550441364affab1dcb6fa7fd6f39d25b154f533391012e70fbedff24c",
+      "2218": "168e481d99c3649c26e31dbc5c1d76ef223d7253e624f9902449fc47a1be2c32",
+      "2235": "04251f8d01ddc400d874b878b19f9cf59a36404b0ab71ad3c24cc250159a0359"
+    },
+    "unissued": 188,
+    "unlisted_txt": [],
+    "voucher_index": [
+      3506,
+      4153,
+      4154,
+      8366
+    ],
+    "voucher_text": {
+      "1167": 5,
+      "1192": 5,
+      "1672": 4,
+      "1865": 1,
+      "2692": 1,
+      "3506": 125,
+      "3599": 6,
+      "4153": 159,
+      "4154": 190,
+      "6212": 7,
+      "8366": 172,
+      "8572": 91,
+      "8886": 1,
+      "8994": 17,
+      "8995": 459,
+      "9030": 5,
+      "9360": 2,
+      "9483": 3,
+      "9528": 3,
+      "9641": 1,
+      "9646": 1,
+      "9733": 23,
+      "9944": 12
+    },
+    "with_nren": [
+      1167,
+      1192
+    ],
+    "without_txt": [
+      8,
+      9,
+      51,
+      418,
+      500,
+      530,
+      598
+    ]
+  },
+  "simulation": [
+    {
+      "actual": 100,
+      "current_reconstruction": 140,
+      "error": 40,
+      "now": 2,
+      "past": 1,
+      "remaining": 60,
+      "service_units": 40
+    },
+    {
+      "actual": 140,
+      "current_reconstruction": 140,
+      "error": 0,
+      "now": 2,
+      "past": 2,
+      "remaining": 60,
+      "service_units": 40
+    },
+    {
+      "actual": 180,
+      "current_reconstruction": 140,
+      "error": -40,
+      "now": 2,
+      "past": 3,
+      "remaining": 60,
+      "service_units": 40
+    }
+  ]
+}
