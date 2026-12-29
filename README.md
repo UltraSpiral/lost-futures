@@ -8,6 +8,10 @@ Read [the investigation and its limits](FINDINGS.md). The two systems are analog
 
 ## Continue the investigation
 
+[Autonomous Discovery skill](.agents/skills/autonomous-discovery/SKILL.md) · [Evidence](.agents/skills/autonomous-discovery/references/evidence.md) · [Operations](.agents/skills/autonomous-discovery/references/operations.md) · [Empirical validation](.agents/skills/autonomous-discovery/references/empirical-validation.md) · [Portable ledger](.agents/skills/autonomous-discovery/references/ledger-format.md)
+
+The skill and its four references are included verbatim. In clients without repository skill discovery, open SKILL.md and read those references directly. The original optional JSON validator was unavailable, so this repository includes a [local implementation](.agents/skills/autonomous-discovery/scripts/audit_ledger.py) tested with `python tools/test_skill.py`. Use `python tools/audit.py` for the Museum's TSV ledger.
+
 **[Next-session prompt](HANDOFF.md)** · [Project rules](PROJECT.md) · [Claim ledger](ledger/claims.tsv) · [Replay instructions](REPLAY.md)
 
 Give a new session this instruction.

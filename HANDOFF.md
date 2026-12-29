@@ -1,6 +1,6 @@
 # Paste this into the next research session
 
-Continue **The Museum of Lost Futures** as an autonomous, evidence-driven investigation. Use $autonomous-discovery throughout if available. Work from https://github.com/UltraSpiral/lost-futures on main, the attached research archive, or the existing /workspace/lost-futures checkout. Read PROJECT.md, FINDINGS.md, ledger/claims.tsv and the relevant reports in lanes/ first. Inspect git status, existing caches and outstanding work before changing anything. You are taking over an active research project. Begin the next investigation immediately after orientation. Do not restart onboarding, build a website, or spend the session making a plan.
+Continue **The Museum of Lost Futures** as an autonomous, evidence-driven investigation. Use $autonomous-discovery throughout. If it is not auto-discovered, read .agents/skills/autonomous-discovery/SKILL.md and its references directly. Work from https://github.com/UltraSpiral/lost-futures on main, the attached research archive, or the existing /workspace/lost-futures checkout. Read PROJECT.md, FINDINGS.md, ledger/claims.tsv and the relevant reports in lanes/ first. Inspect git status, existing caches and outstanding work before changing anything. You are taking over an active research project. Begin the next investigation immediately after orientation. Do not restart onboarding, build a website, or spend the session making a plan.
 
 ## Mission and boundaries
 
