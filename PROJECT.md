@@ -11,3 +11,10 @@ Use the Autonomous Discovery skill throughout. If unavailable, apply these minim
 - standards: mirrored RFC corpus. 8 min target, 500 MB. Mine unrealized civic arrangements, challenge implementation and seek modern evidence.
 - challenge: test the network voucher hypothesis independently against funding records. 6 min target, 300 MB. Seek actual projects or stop at access limits.
 - Original cash budget zero. Scope is the accessible documentary record. No claims to exhaustive patent, newspaper or literature coverage. Direct Gutenberg catalog request denied by network policy. GitHub-hosted public collections are accessible. The dedicated public repository is the approved destination.
+
+## Third cycle • 2026-12-31 UTC
+
+- Coordinator paired sequential grants, ranked changes, implemented cross-record tracing, tested ambient regeneration with hourly weather and independently examined the EFF office move. Decision logs and limitations live beside each lane. Tables retain ambiguous candidates and controls.
+- Three parallel researchers examined membrane evidence, historical solar appliances and public services. The public services investigator then reviewed 40 award pairs in two batches with the scores hidden. The second batch was recovered after a run interruption and checked against the database.
+- Two follow-up investigators challenged the fiber and LED interpretations against outcomes, other exports and filing extracts. The coordinator independently checked quotations, followed the 2023 disclosure and reran the reproducible checks. No lane added raw data to Git.
+- This checkpoint ends a bounded search round. The frontier remains active in HANDOFF.md. Prefer the next discriminating document over more duplicate copies. The archive search is limited to accessible collections.

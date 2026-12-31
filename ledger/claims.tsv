@@ -5,7 +5,7 @@ E3	probable	The pair was listed running Spain to Cuba	Rainey	25104:6978-6980	-	C
 E4	possible	The named pair belonged to Bramwell's four	Bramwell+Rainey	FINDINGS.md	E1,E2	Missing hull identifiers
 E5	unresolved	Leak risk caused the specific replacements	Bramwell+Rainey	FINDINGS.md	E1,E2	Need maintenance or company decision records
 E6	verified	Nominal saturation gap is 10.68 K under the stated model	model	tools/cycle.py	-	Conditional math only
-E7	verified	At 26 inches the model gap reverses	model	results/cycle.json	E6	Fixed ether pressure
+E7	verified	At 26 inches the model gap reverses	model	tools/cycle.py run	E6	Fixed ether pressure
 E8	unresolved	The ether system saved fuel over better steam expansion	Bramwell+model	lanes/challenge/steam.md	E1,E6	No matched operation
 A1	probable	Air Squared tested an assembled prototype	AS-1534668	2016/1534668.json por.por_cntn	-	Self-report through NSF mirror
 A2	probable	Funding stalled further development at report time	AS-1534668	2016/1534668.json por.por_cntn	-	No independent accounts
@@ -29,3 +29,36 @@ C1b	contradicted	Zephyr demonstrated the proposed two-thirds saving under this a
 C2	probable	Liebold reported impractical membrane stage count	Liebold-2335500	lanes/cooling/report.md C2	-	Simulations informed by experiments
 C3	unresolved	The two projects used equivalent separation processes	Zephyr-2151454+Liebold-2335500	lanes/cooling/report.md C3	-	Geometry alone does not identify function
 C4	possible	A useful outlet for diluted solution could reduce regeneration demand	Oakland-2301488	lanes/cooling/report.md C4	-	Requires coinciding demands
+PS2	probable	TPC policy permitted sponsored fax cover sheets and short confirmation messages	Malamud-Rose	lanes/public_services/report.md PS2	-	Permission does not establish payment
+PS4	contradicted	TPC address conversion remained entirely on paper	OpenLDAP-fax500	lanes/public_services/report.md PS4	-	Source code is incomplete
+PS5	probable	ENUM borrowed TPC's digit mapping	IAB-history	lanes/public_services/report.md PS5	-	Retrospective attribution
+PS8	unresolved	Sponsors covered operational fax costs	Malamud-Rose	lanes/public_services/report.md PS8	PS2	Seek dated invoices and privacy-cleared covers
+PS9	probable	The tpc.int gateway experiment was retired	IANA-9121	lanes/public_services/report.md PS9	-	Domain removal does not date last delivery
+F1	probable	EFF advertised an Internet fax gateway during an office move	EFF	lanes/fax_move/report.md F1	-	Public notice, no transaction
+F2	verified	The December and January published gateway suffixes decode to different office numbers	EFF	lanes/fax_move/check.py check	-	String comparison only
+F3	verified	Two March reposts contain the pre-move gateway 95 days after the stated boundary	EFF	lanes/fax_move/check.py check	-	Same historical guide versions
+F4	unresolved	A stale entry caused lost faxes	EFF	lanes/fax_move/report.md F4	F2,F3	Unknown forwarding and use
+S1	probable	A correspondent reported a solar printing demonstration in Paris	Times-Paris	lanes/sun/report.md S1	-	Reprinted testimony
+S2	contradicted	The same text reports measured portable distillate output	Times-Paris	lanes/sun/report.md S2	-	Portable rate was prospective
+S3	verified	Vaporization including heating takes about 7.75 times the energy to reach boiling from 20 C in the stated model	model	lanes/sun/sun.py physical	-	Single use of heat
+S5	verified	On the supplied baseline the reported gain ratio is 4.58 not five	model	lanes/sun/sun.py physical	-	Original target may use a different comparator
+S7	probable	One project reported weak initial customer fit for boat owners and hurricane-affected US residents	NSF-1929972	lanes/sun/report.md S7	-	Interview responses only
+M1	verified	WaterTAP regression compares raw NaCl mass fraction to a ppm-labeled column	WaterTAP	lanes/membranes/test.py compare	-	Pinned fixture and test mapping only
+M2	unresolved	Zephyr and Liebold moved water in the same phase through the membrane	Zephyr-2151454+Liebold-2335500	lanes/membranes/report.md C3	-	Need actual stream data
+W1	probable	Refrigeration project pivoted to salt regeneration for existing sorption equipment	NSF-2223197	lanes/weather/report.md W1	-	Self-report
+W2	verified	Miami TMY3 hot-hour opportunities drop from 2139 to 317 at activity 0.75 under the minus 5 K scenario	model	lanes/weather/screen.py summary	-	Fixed activity and temperature offset
+W3	unresolved	Ambient regeneration can meet an actual supermarket load in Miami	NSF-2223197+model	lanes/weather/report.md W3	W1,W2	No hourly energy balance
+PF1	probable	TRAXyL tested a raised surface strip	TRAXyL	lanes/fiber/report.md PF1	-	No independent lab report
+PF2	contradicted	The later design preserved the no-cut aim unchanged	TRAXyL	lanes/fiber/report.md PF2	PF1	No withdrawal date for earlier strip
+PF3	probable	A later variant used a microduct	TRAXyL	lanes/fiber/report.md PF3	-	Repair savings unverified
+PF4	unresolved	Installed length attributable to each variant	TRAXyL	lanes/fiber/report.md PF4	-	Aggregate report only
+LED1	probable	SelfArray shifted from magnetic placement to stretching an elastomer stamp	SelfArray	lanes/led/report.md LED1	-	No measured reason for replacement
+LED3	probable	Uniqarta reported 85 million placements per hour	Uniqarta	lanes/led/report.md LED3	-	No independent test log
+LED4	verified	A constant single stream at 85 million placements per hour needs over a minute for full HD even at one die per pixel	model	lanes/led/check.py main	-	Does not exclude multiple streams
+LED5	probable	Uniqarta attributed the Phase II grant termination to its acquisition	Uniqarta	lanes/led/report.md LED5	-	No agency termination letter
+LED6	probable	Kulicke and Soffa acquired Uniqarta on January 19 2021	KS-filings+Uniqarta	lanes/led/report.md LED6	-	Transcribed filings and post-sale report
+LED7	possible	LUMINEX descends from the specific grant design	KS-filings+Uniqarta	lanes/led/report.md LED7	LED6	Need a direct product link
+LED8	probable	Buyer described a LUMINEX collaboration with Taiwan Surface Mounting Technology	KS-filings	lanes/led/report.md LED8	-	Single issuer disclosure
+T1	verified	Seven of 22 change-cue cases received affirmative review labels	paired-labels	lanes/turns/evaluate.py evaluate	-	Count of labels only
+T2	verified	The near-title scan recovered the Uniqarta pair at 0.05 but missed it at 0.10	paired-index	lanes/turns/near.py search	-	Threshold tuned after discovery
+T3	verified	Revised search returns three desiccant controls in Zephyr's first four neighbors	paired-index	tools/trace_check.py	-	In-sample retrieval only

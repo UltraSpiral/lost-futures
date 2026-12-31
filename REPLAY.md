@@ -58,3 +58,52 @@ python tools/test_skill.py
 ```
 
 The sponsor scan checks all JSON fields for spelling and equipment variants, including fields outside the original text index. The output records only matched terms and field names. The cooling probe downloads four pinned JSON files once to verify the metadata and compares investigator IDs without exporting them.
+
+## Third cycle • changes after the proposal
+
+Run from the repository root. First complete **Award narratives** above. The initial phase matcher reads raw/nsf.tar.gz once to cache organization names and effective dates in raw/phase-meta.json. The two review files are recorded judgments, so the evaluator checks citations and group counts without regenerating the judgments.
+
+```sh
+python lanes/turns/match.py
+python lanes/turns/rank.py
+python lanes/turns/evaluate.py
+python lanes/turns/near.py
+python lanes/fiber/check.py
+python lanes/led/check.py
+python lanes/membranes/test.py
+```
+
+Run a fresh investigation with an award ID. The default follows two levels of related awards and selects up to four neighbors at each step. Read the returned reports with `show` before treating an edge as a discovery. The baseline and revised versions use the same local FTS index. Turn up width only if the extra candidates warrant it.
+
+```sh
+python tools/trace.py 2151454 --depth 1 --width 4
+python tools/awards.py show 2151454 2335500 2301488 2325126
+python tools/trace.py 1758627 --depth 2 --width 4
+python tools/trace_check.py
+```
+
+The CLI stores full runs in raw/trace-<ID>.json and replaces the file for that seed. Copy it before running another configuration if comparing runs. The last command recomputes all ten study graphs and stores the compact results in results/trace.json. Titles, extraction and term matching use the indexed archive. Search costs and failures are discussed in [the comparison](lanes/turns/report.md).
+
+### Physical screens
+
+The solar calculation alone is offline. Its corpus scan needs the engineering texts and award index. The weather replay downloads 28 pinned example files into lanes/weather/raw. The independent saturation calculation requires the CoolProp environment above.
+
+```sh
+python lanes/sun/sun.py
+python lanes/sun/sun.py --scan
+python lanes/weather/get.py
+python lanes/weather/screen.py
+python lanes/weather/crosscheck.py
+```
+
+### Public services
+
+The RFC check needs the standards archive. The fax move check reads ten public archival files, verifies hashes and emits dates and match classes. It never contacts any historical address. See the [search log](lanes/public_services/report.md) for the initial searches. The supplemental results/internet.json records one failed text lookup for ebook 40. The PDF used instead is linked in [the move study](lanes/fax_move/report.md).
+
+```sh
+python lanes/public_services/verify.py > raw/fax-replay.json
+cmp raw/fax-replay.json lanes/public_services/checks.json
+python lanes/fax_move/check.py
+python tools/test_skill.py
+python tools/audit.py
+```
