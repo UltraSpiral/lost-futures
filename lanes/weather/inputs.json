@@ -1,0 +1,145 @@
+{
+  "revision": "cd2c04f320c500e46111da858d6a1f99deeeff6c",
+  "files": [
+    {
+      "name": "USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMY3.epw",
+      "sha": "0d3d11dd50c74bf95704a40abc9370dd40c79e85",
+      "bytes": 1634911
+    },
+    {
+      "name": "USA_AZ_Phoenix_TMY2.epw",
+      "sha": "98c786a9522c16c021479e878f3b449edf9c4415",
+      "bytes": 1429292
+    },
+    {
+      "name": "USA_CA_Fresno.Air.Terminal.723890_TMY3.epw",
+      "sha": "b8fec21c62d0b1707841a0b45930a7ff3cb2d3d2",
+      "bytes": 1625868
+    },
+    {
+      "name": "USA_CA_Fresno_TMY2.epw",
+      "sha": "625a45eac8a703f99a1aa9215b734c4bc4479bc8",
+      "bytes": 1432511
+    },
+    {
+      "name": "USA_CA_San.Francisco.Intl.AP.724940_TMY3.epw",
+      "sha": "1367674aa690d62ff52f1f5dc445a8ce4fce48a7",
+      "bytes": 1619974
+    },
+    {
+      "name": "USA_CA_San.Francisco_TMY2.epw",
+      "sha": "229451e6f1087f5ae8fb6115cf663c54e81767f5",
+      "bytes": 1574694
+    },
+    {
+      "name": "USA_CO_Boulder-Broomfield-Jefferson.County.AP.724699_TMY3.epw",
+      "sha": "f80e067b3c871f9e772d3586c609fb329b6f2fd8",
+      "bytes": 1640233
+    },
+    {
+      "name": "USA_CO_Boulder_TMY2.epw",
+      "sha": "09a200cefd8b8ceada9bb8af0eeb097b318a2e0e",
+      "bytes": 1559466
+    },
+    {
+      "name": "USA_CO_Colorado.Springs-Peterson.Field.724660_TMY3.epw",
+      "sha": "9289e88611edac0c74bd3c7cddc627e797934dd1",
+      "bytes": 1635056
+    },
+    {
+      "name": "USA_CO_Colorado.Springs_TMY2.epw",
+      "sha": "57a1bfcdf62b7d9925cea483b862b50397c4bfb5",
+      "bytes": 1424989
+    },
+    {
+      "name": "USA_CO_Denver-Aurora-Buckley.AFB.724695_TMY3.epw",
+      "sha": "6c4e513f19aaf27b4dc05fb84cf090fc82df9c73",
+      "bytes": 1620677
+    },
+    {
+      "name": "USA_CO_Golden-NREL.724666_TMY3.epw",
+      "sha": "d0c4504b52dfade083d61e2dc9071fea68536815",
+      "bytes": 1614738
+    },
+    {
+      "name": "USA_FL_Miami.Intl.AP.722020_TMY3.epw",
+      "sha": "fd693e5386e0d47914c3f8077a4c43ca6beb7645",
+      "bytes": 1641354
+    },
+    {
+      "name": "USA_FL_Miami_TMY2.epw",
+      "sha": "20f37cd2e6d7d35208f92b284f62f634c6e33027",
+      "bytes": 1582506
+    },
+    {
+      "name": "USA_FL_Orlando.Intl.AP.722050_TMY3.epw",
+      "sha": "a1c19dcff6f66b4204784552ae804984d03a23d2",
+      "bytes": 1615691
+    },
+    {
+      "name": "USA_FL_Tampa.Intl.AP.722110_TMY3.epw",
+      "sha": "485a0abac3c31412969b4e668e5eddc8abd9c564",
+      "bytes": 1636475
+    },
+    {
+      "name": "USA_FL_Tampa_TMY2.epw",
+      "sha": "d70b1b42fabed3105918733e91c4266781f305e4",
+      "bytes": 1439737
+    },
+    {
+      "name": "USA_IL_Chicago-OHare.Intl.AP.725300_TMY3.epw",
+      "sha": "c48d6ffdc7f64ebd7a1293515ffd6154c6a6dd68",
+      "bytes": 1639985
+    },
+    {
+      "name": "USA_IL_Chicago-OHare_TMY2.epw",
+      "sha": "37df6e83f29ce88a82adfbc497ea079fe408d398",
+      "bytes": 1559679
+    },
+    {
+      "name": "USA_IL_University.of.Illinois-Willard.AP.725315_TMY3.epw",
+      "sha": "39768789551951836074d1dac894b945a7571b11",
+      "bytes": 1618382
+    },
+    {
+      "name": "USA_NJ_Newark.Intl.AP.725020_TMY3.epw",
+      "sha": "b8facb3d0c978e1b587379d12510ec3e630cdab7",
+      "bytes": 1632356
+    },
+    {
+      "name": "USA_NJ_Newark_TMY2.epw",
+      "sha": "54e7e29e05bd1b4488eba98f2bdf5f79d92ffaac",
+      "bytes": 1427794
+    },
+    {
+      "name": "USA_NV_Las.Vegas-McCarran.Intl.AP.723860_TMY3.epw",
+      "sha": "fac313e98085b72e282ae2e00d9845fb7f436e27",
+      "bytes": 1637752
+    },
+    {
+      "name": "USA_NV_Las.Vegas_TMY2.epw",
+      "sha": "c18fcff6155d93ab1a9ccef3501bb14529998a96",
+      "bytes": 1430479
+    },
+    {
+      "name": "USA_NY_New.York-John.F.Kennedy.Intl.AP.744860_TMY3.epw",
+      "sha": "b00438dc84394d6ab2f55609a0ae6f6bfba334a4",
+      "bytes": 1614078
+    },
+    {
+      "name": "USA_OK_Oklahoma.City-Will.Rogers.World.AP.723530_TMY3.epw",
+      "sha": "20d063e59ea13b8622aea7e8a0d9fdc95446ab1c",
+      "bytes": 1637337
+    },
+    {
+      "name": "USA_VA_Sterling-Washington.Dulles.Intl.AP.724030_TMY3.epw",
+      "sha": "08a237e0af61cf8e7888a9ddd3c86bfae2ca6508",
+      "bytes": 1640974
+    },
+    {
+      "name": "USA_VA_Sterling-Washington.Dulles_TMY2.epw",
+      "sha": "8863d6c625b8749b4a0ce68710c775963005e3bf",
+      "bytes": 1567577
+    }
+  ]
+}
