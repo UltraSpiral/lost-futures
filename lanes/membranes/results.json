@@ -1,0 +1,312 @@
+{
+  "source": "https://raw.githubusercontent.com/watertap-org/watertap/dabc1edbc93115f7aa901a7fea27bcefb65c4894/",
+  "docs": {
+    "docs/technical_reference/flowsheets/lsrro.rst": "3efdb655d69f1648966a2aaf0648d45ce68a0e06f7e2fc5432632d5b78516bf3",
+    "watertap/flowsheets/lsrro/lsrro.py": "77c9b929f54ab873ddde88d9f57a581ed7b28b9ff3e7aa7016a8a7f4bc2eab0f",
+    "watertap/flowsheets/lsrro/tests/test_lssro_paper_analysis.py": "489996d678854d9f0aedb082afd46413a9dc3a862b681c6d5f63837be2f89286",
+    "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_125gL_35.0pct.csv": "07c3aa52deeaa062239aebc14974d5f7712c3870e3cf5127cd17ebdff0f978c5",
+    "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_35gL_70.0pct.csv": "396d3e1d285724d9b30563f0fe45da1864048e9ba5126828893131596c92335c",
+    "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_70gL_55.00000000000001pct.csv": "e1c2633e7477da5a66d6258adce7f7ff7f70abc74e8380d0b8d4748141fb860d"
+  },
+  "rows": [
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_125gL_35.0pct.csv",
+      "line": 2,
+      "input_kg_m3_recovery_stage": [
+        125,
+        0.35,
+        5
+      ],
+      "mass_ppm": 999.9999975602672,
+      "kg_salt_per_tonne_water": 1.0010009985563815,
+      "sec": 30.488810408110044,
+      "lcow": 7.617581715413891
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_125gL_35.0pct.csv",
+      "line": 3,
+      "input_kg_m3_recovery_stage": [
+        125,
+        0.35,
+        4
+      ],
+      "mass_ppm": 999.9999976140908,
+      "kg_salt_per_tonne_water": 1.001000998610313,
+      "sec": 30.389177316166677,
+      "lcow": 7.413838662517042
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_125gL_35.0pct.csv",
+      "line": 4,
+      "input_kg_m3_recovery_stage": [
+        125,
+        0.35,
+        3
+      ],
+      "mass_ppm": 999.9999983254311,
+      "kg_salt_per_tonne_water": 1.001000999323078,
+      "sec": 31.71579939933619,
+      "lcow": 7.735174114673632
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_125gL_35.0pct.csv",
+      "line": 5,
+      "input_kg_m3_recovery_stage": [
+        125,
+        0.35,
+        2
+      ]
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_125gL_35.0pct.csv",
+      "line": 6,
+      "input_kg_m3_recovery_stage": [
+        125,
+        0.35,
+        1
+      ]
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_35gL_70.0pct.csv",
+      "line": 2,
+      "input_kg_m3_recovery_stage": [
+        35,
+        0.7,
+        5
+      ],
+      "mass_ppm": 999.9999487146755,
+      "kg_salt_per_tonne_water": 1.0010009496129517,
+      "sec": 4.179601023926345,
+      "lcow": 0.7982509724138319
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_35gL_70.0pct.csv",
+      "line": 3,
+      "input_kg_m3_recovery_stage": [
+        35,
+        0.7,
+        4
+      ],
+      "mass_ppm": 999.9998961893258,
+      "kg_salt_per_tonne_water": 1.0010008969823936,
+      "sec": 4.033531944840173,
+      "lcow": 0.7768224793358873
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_35gL_70.0pct.csv",
+      "line": 4,
+      "input_kg_m3_recovery_stage": [
+        35,
+        0.7,
+        3
+      ],
+      "mass_ppm": 915.8298476462779,
+      "kg_salt_per_tonne_water": 0.916669360807328,
+      "sec": 3.916340525981861,
+      "lcow": 0.7435900365077948
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_35gL_70.0pct.csv",
+      "line": 5,
+      "input_kg_m3_recovery_stage": [
+        35,
+        0.7,
+        2
+      ],
+      "mass_ppm": 744.4414716008263,
+      "kg_salt_per_tonne_water": 0.7449960775771547,
+      "sec": 3.9297574024435433,
+      "lcow": 0.6969570396717654
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_35gL_70.0pct.csv",
+      "line": 6,
+      "input_kg_m3_recovery_stage": [
+        35,
+        0.7,
+        1
+      ]
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_70gL_55.00000000000001pct.csv",
+      "line": 2,
+      "input_kg_m3_recovery_stage": [
+        70,
+        0.55,
+        5
+      ],
+      "mass_ppm": 999.9999885242805,
+      "kg_salt_per_tonne_water": 1.0010009895022955,
+      "sec": 8.625724019282384,
+      "lcow": 2.070178439778928
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_70gL_55.00000000000001pct.csv",
+      "line": 3,
+      "input_kg_m3_recovery_stage": [
+        70,
+        0.55,
+        4
+      ],
+      "mass_ppm": 999.9999884792318,
+      "kg_salt_per_tonne_water": 1.0010009894571565,
+      "sec": 8.400113527014764,
+      "lcow": 1.977324690095938
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_70gL_55.00000000000001pct.csv",
+      "line": 4,
+      "input_kg_m3_recovery_stage": [
+        70,
+        0.55,
+        3
+      ],
+      "mass_ppm": 999.9999959227181,
+      "kg_salt_per_tonne_water": 1.0010009969155522,
+      "sec": 8.378814418091286,
+      "lcow": 1.8849479161827394
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_70gL_55.00000000000001pct.csv",
+      "line": 5,
+      "input_kg_m3_recovery_stage": [
+        70,
+        0.55,
+        2
+      ],
+      "mass_ppm": 999.9999975302293,
+      "kg_salt_per_tonne_water": 1.0010009985262833,
+      "sec": 8.601308816865378,
+      "lcow": 1.901050449767231
+    },
+    {
+      "source": "watertap/flowsheets/lsrro/tests/paper_analysis_baselines/10_nodes_A_5LMHbar_optimize_Bmax_nomax_70gL_55.00000000000001pct.csv",
+      "line": 6,
+      "input_kg_m3_recovery_stage": [
+        70,
+        0.55,
+        1
+      ]
+    }
+  ],
+  "by_feed": [
+    {
+      "kg_m3": 35,
+      "finite": 4,
+      "min_sec_stage": 3,
+      "min_lcow_stage": 2
+    },
+    {
+      "kg_m3": 70,
+      "finite": 4,
+      "min_sec_stage": 3,
+      "min_lcow_stage": 3
+    },
+    {
+      "kg_m3": 125,
+      "finite": 3,
+      "min_sec_stage": 4,
+      "min_lcow_stage": 4
+    }
+  ],
+  "kg_t_range": [
+    0.7449960775771547,
+    1.001000999323078
+  ],
+  "passes_with_actual_units": 0,
+  "passes_treating_header_as_literal": 11,
+  "max_ppm_for_half_kg_per_tonne": 499.7501249375312,
+  "nsf_ids": {
+    "\"hollow fiber\" OR \"hollow fibres\" OR \"hollow fibers\" OR \"hollow fibre\"": [
+      "1510526",
+      "1510743",
+      "1511835",
+      "1534179",
+      "1544794",
+      "1603656",
+      "1604385",
+      "1619745",
+      "1636104",
+      "1702445",
+      "1705284",
+      "1705558",
+      "1705642",
+      "1705874",
+      "1743662",
+      "1804996",
+      "1822130",
+      "1830768",
+      "1843847",
+      "1847466",
+      "1928325",
+      "1929596",
+      "2030217",
+      "2031087",
+      "2032261",
+      "2044794",
+      "2117811",
+      "2132838",
+      "2136811",
+      "2140448",
+      "2148629",
+      "2151454",
+      "2210992",
+      "2211001",
+      "2211035",
+      "2320185"
+    ],
+    "\"osmotically assisted\" OR OARO OR \"osmotically enhanced\" OR \"osmotically balanced\" OR \"pressure assisted osmosis\" OR \"low salt rejection\"": [
+      "1820389",
+      "2038543",
+      "2335500"
+    ],
+    "\"membrane\" AND (dehumidif* OR \"air conditioner\" OR \"air conditioning\")": [
+      "1852679",
+      "2027731",
+      "2151454",
+      "2206127",
+      "2223197",
+      "2301488",
+      "2335500"
+    ],
+    "\"Pasqualin\" OR \"Low Salt Rejection\"": [
+      "1458272",
+      "1820389",
+      "2038543",
+      "2335500"
+    ],
+    "\"high salinity\" AND \"membrane\"": [
+      "1510790",
+      "1603314",
+      "1632756",
+      "1647637",
+      "1647820",
+      "1701658",
+      "1705620",
+      "1744562",
+      "1745213",
+      "1801710",
+      "1820389",
+      "1849109",
+      "1852679",
+      "1900787",
+      "1933037",
+      "1956308",
+      "2002307",
+      "2002310",
+      "2019726",
+      "2031431",
+      "2136835",
+      "2151454",
+      "2226501",
+      "2226505",
+      "2503644"
+    ],
+    "\"Pasqualin\" AND Davies": [
+      "2335500"
+    ],
+    "\"hollow fiber\" AND (desiccant OR dehumidif* OR cooling)": [
+      "2151454"
+    ]
+  }
+}

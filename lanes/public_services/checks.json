@@ -1,0 +1,155 @@
+{
+  "anchors": {
+    "1486": [
+      521,
+      "prototype implementation"
+    ],
+    "1528": [
+      96,
+      "reversing the telephone number"
+    ],
+    "1529": [
+      123,
+      "one-third"
+    ],
+    "1530": [
+      219,
+      "publish a determination"
+    ],
+    "2116": [
+      6041,
+      "fax500"
+    ],
+    "2916": [
+      88,
+      "e164.arpa"
+    ],
+    "4237": [
+      581,
+      "TPC.INT"
+    ],
+    "6950": [
+      364,
+      "borrowed"
+    ],
+    "9121": [
+      159,
+      "IANA has removed"
+    ],
+    "README": [
+      72,
+      "not yet complete"
+    ],
+    "faxtotpc.c": [
+      218,
+      "remote-printer"
+    ],
+    "main.c": [
+      556,
+      "faxtotpc"
+    ]
+  },
+  "examples": {
+    "1528": {
+      "labels": 11,
+      "lines": [
+        77,
+        88
+      ],
+      "suffix": "tpc.int"
+    },
+    "2916": {
+      "labels": 10,
+      "lines": [
+        75,
+        88
+      ],
+      "suffix": "e164.arpa"
+    },
+    "6950": {
+      "labels": 11,
+      "lines": [
+        368,
+        369
+      ],
+      "suffix": "tpc.int"
+    },
+    "README": {
+      "labels": 11,
+      "lines": [
+        56,
+        57
+      ],
+      "suffix": "tpc.int"
+    }
+  },
+  "mentions": {
+    "1486": [],
+    "1499": [],
+    "1500": [],
+    "1528": [],
+    "1529": [
+      "community library model",
+      "neighborhood grocery model",
+      "local newspaper model",
+      "paid advertisement",
+      "marketing purposes"
+    ],
+    "1530": [
+      "arbitration and conciliation"
+    ],
+    "1540": [],
+    "1568": [],
+    "1569": [],
+    "1599": [],
+    "1600": [],
+    "1610": [],
+    "1645": [],
+    "1703": [],
+    "1713": [],
+    "1720": [],
+    "1780": [],
+    "1799": [],
+    "1800": [],
+    "1861": [],
+    "1880": [],
+    "1920": [],
+    "2000": [],
+    "2065": [],
+    "2116": [],
+    "2200": [],
+    "2300": [],
+    "2302": [],
+    "2303": [],
+    "2304": [],
+    "2400": [],
+    "2500": [],
+    "2535": [],
+    "2600": [],
+    "2626": [],
+    "2700": [],
+    "2800": [],
+    "2900": [],
+    "3000": [],
+    "3191": [],
+    "3192": [],
+    "3250": [],
+    "3300": [],
+    "3302": [],
+    "3600": [],
+    "3700": [],
+    "3795": [],
+    "4237": [],
+    "5000": [],
+    "6950": [],
+    "7832": [],
+    "9121": []
+  },
+  "pins": {
+    "README": "11d9306f9e8fdd57bc243cbf5f13d612af2770824ae51666a9790c196fd711f5",
+    "faxtotpc.c": "43b5df4506a38dc38cd0ad24f8aeb5bb8cedbc1753e154533076db3d32aae092",
+    "main.c": "40c28c88f5b747543fb7c60d83fc1e89c0f664a263a62777afcc2d4e46322f35"
+  },
+  "revision": "aabe2f244457f2ae67c91a51333afa3ffd897bb6",
+  "scanned": 9770
+}

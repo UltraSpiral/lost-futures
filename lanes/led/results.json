@@ -1,0 +1,50 @@
+{
+  "query": "\"Kulicke\" OR \"Uniqarta\" OR \"SelfArray\" OR \"Laser Enabled Advanced Placement\" OR \"laser enabled advanced packaging\"",
+  "records": {
+    "1519514": {
+      "path": "2015/1519514.json",
+      "digest": "d0acd404b13a8c0a945ed084e48333083326c839b9c723f4e011e5242e8bd77a",
+      "title": "SBIR Phase I: Hybrid Paper Electronics: Feasibility Study"
+    },
+    "1621960": {
+      "path": "2016/1621960.json",
+      "digest": "191593d262912f87bcd848a24345e4bd1d43e46e39df4bc3761016edda8366b7",
+      "title": "SBIR Phase I: Diamagnetically Directed Self-Assembly of Light Emitting Diodes for Fabricating Large Area, Direct View Displays"
+    },
+    "1632387": {
+      "path": "2016/1632387.json",
+      "digest": "5b0fec271e605cca56c78962aff2974f73a2a97d5b73ea1ab62a5125fc83babb",
+      "title": "SBIR Phase II: IC Integration Technologies for Flexible Hybrid Electronics"
+    },
+    "1745903": {
+      "path": "2018/1745903.json",
+      "digest": "5f9b8b98698028e1dcb23a1babf796192e544c5c24eb45ae23203c644ac38ea6",
+      "title": "SBIR Phase I: Laser-Enabled Massively Parallel Die Transfer for ?LED Displays"
+    },
+    "1758627": {
+      "path": "2018/1758627.json",
+      "digest": "872b0caa34b504c7b27d168036cefe9f337893a7fa8fc39f0adc1c446af6bf4d",
+      "title": "SBIR Phase II: Diamagnetically Directed Self-Assembly of Light Emitting Diodes for Fabricating Large Area, Direct View Displays"
+    },
+    "1926881": {
+      "path": "2019/1926881.json",
+      "digest": "da127e5ee71e209821335b5f707c45666269cb672fcd015a239051f2692bf2ee",
+      "title": "SBIR Phase II: Laser-Enabled Massively Parallel Die Transfer for microLED Displays"
+    }
+  },
+  "rate_85M_h": [
+    {
+      "dies_per_pixel": 1,
+      "seconds_4000": 0.16941176470588235,
+      "seconds_FHD": 87.82305882352941,
+      "required_rate_FHD_one_minute": 124416000
+    },
+    {
+      "dies_per_pixel": 3,
+      "seconds_4000": 0.508235294117647,
+      "seconds_FHD": 263.46917647058825,
+      "required_rate_FHD_one_minute": 373248000
+    }
+  ],
+  "mini_per_hour": 3600000
+}

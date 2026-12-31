@@ -1,0 +1,42 @@
+{
+  "cos.a71": {
+    "url": "https://raw.githubusercontent.com/arkdevil/softpanorama/8be4017bbaee5c9cdc6a95cb6ca5c70f2dd67b06/sp71/mirror/announce/cos.a71",
+    "sha256": "6fdb11a4874e5a4805db3ef37a39bef373e5ac988d6877db756ed6e4978e8d82"
+  },
+  "dec_04_1994": {
+    "url": "https://raw.githubusercontent.com/CarlKCarlK/CAF/18b78144b04456ce686e51a0439621a79a6988f8/batch/dec_04_1994",
+    "sha256": "a97bc16278caa37656a35f728f41025be46d8a633368ba119ef5546c9cd6d73c"
+  },
+  "dec_11_1994": {
+    "url": "https://raw.githubusercontent.com/CarlKCarlK/CAF/18b78144b04456ce686e51a0439621a79a6988f8/batch/dec_11_1994",
+    "sha256": "71e429ff71176ab9629831340a92227c51ab5a148bf62428bfeff2a280d53af0"
+  },
+  "effector.c70": {
+    "url": "https://raw.githubusercontent.com/arkdevil/softpanorama/8be4017bbaee5c9cdc6a95cb6ca5c70f2dd67b06/sp70/reprint/effector.c70",
+    "sha256": "e4f94adb6688b2d7890e80b195df6403c99678edcbb50ba5ba56d47947ea21d8"
+  },
+  "feb_12_1995": {
+    "url": "https://raw.githubusercontent.com/CarlKCarlK/CAF/18b78144b04456ce686e51a0439621a79a6988f8/batch/feb_12_1995",
+    "sha256": "9d686ec711e1a06f2e837ceb737bccff8f3d7a1634d3d8fde59a2e162d114e13"
+  },
+  "jan_22_1995": {
+    "url": "https://raw.githubusercontent.com/CarlKCarlK/CAF/18b78144b04456ce686e51a0439621a79a6988f8/batch/jan_22_1995",
+    "sha256": "86e4e39229c768f7fa451890b7f83f0699c03663c20ff4269d36e1a2d3ece88f"
+  },
+  "mar_05_1995": {
+    "url": "https://raw.githubusercontent.com/CarlKCarlK/CAF/18b78144b04456ce686e51a0439621a79a6988f8/batch/mar_05_1995",
+    "sha256": "cce4472ab3f2f57c4c82c3240fc2b3e511625337fbaa8850078eed6954d4acce"
+  },
+  "mar_26_1995": {
+    "url": "https://raw.githubusercontent.com/CarlKCarlK/CAF/18b78144b04456ce686e51a0439621a79a6988f8/batch/mar_26_1995",
+    "sha256": "349b81e2309f96cfaddda163f92b4d5fca0a57d312f7a304ba7c93a18401527b"
+  },
+  "nov_20_1994": {
+    "url": "https://raw.githubusercontent.com/CarlKCarlK/CAF/18b78144b04456ce686e51a0439621a79a6988f8/batch/nov_20_1994",
+    "sha256": "3328805f538d5abb83e9f33c87a2921f9aebcf652d4ec6decb8d36b2f93dd969"
+  },
+  "oct_23_1994": {
+    "url": "https://raw.githubusercontent.com/CarlKCarlK/CAF/18b78144b04456ce686e51a0439621a79a6988f8/batch/oct_23_1994",
+    "sha256": "f1f4dfef087f2c97c4c111664452d557716a585ed743141b312e26989f2845d8"
+  }
+}

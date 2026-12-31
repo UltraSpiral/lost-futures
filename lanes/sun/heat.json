@@ -1,0 +1,138 @@
+{
+  "reference_from_parts_m2": 2.019712,
+  "reference_beam_m2": 2.019351,
+  "hours": 6.4,
+  "energy_ratio_20C": 7.7494,
+  "cases": [
+    {
+      "gallon": "US liquid",
+      "temperature_C": 10,
+      "mode": "reach boiling point",
+      "kg_per_hour": 2.36588,
+      "useful_kW": 0.24723,
+      "useful_kWh_day": 1.5823,
+      "aperture_m2_at_1kW_m2_no_losses": 0.24723,
+      "aperture_m2_at_0_8kW_m2_and_50_percent_net": 0.61809
+    },
+    {
+      "gallon": "US liquid",
+      "temperature_C": 10,
+      "mode": "vaporize",
+      "kg_per_hour": 2.36588,
+      "useful_kW": 1.73051,
+      "useful_kWh_day": 11.07527,
+      "aperture_m2_at_1kW_m2_no_losses": 1.73051,
+      "aperture_m2_at_0_8kW_m2_and_50_percent_net": 4.32628
+    },
+    {
+      "gallon": "US liquid",
+      "temperature_C": 20,
+      "mode": "reach boiling point",
+      "kg_per_hour": 2.36588,
+      "useful_kW": 0.21976,
+      "useful_kWh_day": 1.40649,
+      "aperture_m2_at_1kW_m2_no_losses": 0.21976,
+      "aperture_m2_at_0_8kW_m2_and_50_percent_net": 0.54941
+    },
+    {
+      "gallon": "US liquid",
+      "temperature_C": 20,
+      "mode": "vaporize",
+      "kg_per_hour": 2.36588,
+      "useful_kW": 1.70304,
+      "useful_kWh_day": 10.89946,
+      "aperture_m2_at_1kW_m2_no_losses": 1.70304,
+      "aperture_m2_at_0_8kW_m2_and_50_percent_net": 4.2576
+    },
+    {
+      "gallon": "US liquid",
+      "temperature_C": 30,
+      "mode": "reach boiling point",
+      "kg_per_hour": 2.36588,
+      "useful_kW": 0.19229,
+      "useful_kWh_day": 1.23068,
+      "aperture_m2_at_1kW_m2_no_losses": 0.19229,
+      "aperture_m2_at_0_8kW_m2_and_50_percent_net": 0.48073
+    },
+    {
+      "gallon": "US liquid",
+      "temperature_C": 30,
+      "mode": "vaporize",
+      "kg_per_hour": 2.36588,
+      "useful_kW": 1.67557,
+      "useful_kWh_day": 10.72365,
+      "aperture_m2_at_1kW_m2_no_losses": 1.67557,
+      "aperture_m2_at_0_8kW_m2_and_50_percent_net": 4.18893
+    },
+    {
+      "gallon": "imperial",
+      "temperature_C": 10,
+      "mode": "reach boiling point",
+      "kg_per_hour": 2.84131,
+      "useful_kW": 0.29692,
+      "useful_kWh_day": 1.90027,
+      "aperture_m2_at_1kW_m2_no_losses": 0.29692,
+      "aperture_m2_at_0_8kW_m2_and_50_percent_net": 0.74229
+    },
+    {
+      "gallon": "imperial",
+      "temperature_C": 10,
+      "mode": "vaporize",
+      "kg_per_hour": 2.84131,
+      "useful_kW": 2.07826,
+      "useful_kWh_day": 13.30085,
+      "aperture_m2_at_1kW_m2_no_losses": 2.07826,
+      "aperture_m2_at_0_8kW_m2_and_50_percent_net": 5.19564
+    },
+    {
+      "gallon": "imperial",
+      "temperature_C": 20,
+      "mode": "reach boiling point",
+      "kg_per_hour": 2.84131,
+      "useful_kW": 0.26393,
+      "useful_kWh_day": 1.68912,
+      "aperture_m2_at_1kW_m2_no_losses": 0.26393,
+      "aperture_m2_at_0_8kW_m2_and_50_percent_net": 0.65981
+    },
+    {
+      "gallon": "imperial",
+      "temperature_C": 20,
+      "mode": "vaporize",
+      "kg_per_hour": 2.84131,
+      "useful_kW": 2.04527,
+      "useful_kWh_day": 13.08971,
+      "aperture_m2_at_1kW_m2_no_losses": 2.04527,
+      "aperture_m2_at_0_8kW_m2_and_50_percent_net": 5.11317
+    },
+    {
+      "gallon": "imperial",
+      "temperature_C": 30,
+      "mode": "reach boiling point",
+      "kg_per_hour": 2.84131,
+      "useful_kW": 0.23094,
+      "useful_kWh_day": 1.47798,
+      "aperture_m2_at_1kW_m2_no_losses": 0.23094,
+      "aperture_m2_at_0_8kW_m2_and_50_percent_net": 0.57734
+    },
+    {
+      "gallon": "imperial",
+      "temperature_C": 30,
+      "mode": "vaporize",
+      "kg_per_hour": 2.84131,
+      "useful_kW": 2.01228,
+      "useful_kWh_day": 12.87857,
+      "aperture_m2_at_1kW_m2_no_losses": 2.01228,
+      "aperture_m2_at_0_8kW_m2_and_50_percent_net": 5.03069
+    }
+  ],
+  "award_2036470": {
+    "ratio": 4.58445,
+    "increase_percent": 358.445,
+    "rounding_envelope": [
+      4.574682,
+      4.594232
+    ],
+    "assumed_target_on_same_baseline": 3.73,
+    "reference_needed_for_5x_at_3_42": 0.684
+  }
+}

@@ -1,0 +1,3016 @@
+[
+ {
+  "baseline": true,
+  "seed": "2151454",
+  "revision": "eae892b6fa615e80842f6383742b3920517db4af",
+  "depth": 2,
+  "width": 4,
+  "nodes": {
+   "2151454": {
+    "sha256": "cf92dc21bbb417c2ef6cf8691c77d4e3d442ed6287d75ec449b52f01c8dc90a6",
+    "year": "2023",
+    "level": 0
+   },
+   "2415650": {
+    "sha256": "84b999b25301f1afff58baceb4922cbb0ddd0a93d616d31273a287bbc1108045",
+    "year": "2024",
+    "level": 1
+   },
+   "1534767": {
+    "sha256": "8d84a67879943245475981af20004b13d6538b95c6317867683599c598eeb57d",
+    "year": "2015",
+    "level": 1
+   },
+   "1558797": {
+    "sha256": "c1fba922dc7d583eedfd89a38e8532acaed59d02fa05dd26bc525af933bcd4fb",
+    "year": "2016",
+    "level": 1
+   },
+   "1660374": {
+    "sha256": "2ce9ad13bf25c02372f4fc7d6ef8af83ccc95ae5b2ce391534420775c5d80bff",
+    "year": "2017",
+    "level": 1
+   },
+   "1700628": {
+    "sha256": "6d3445eac87f1b45536bc0f68167093634f7d2b1731f9d60bad9c2b10fcdbb9b",
+    "year": "2017",
+    "level": 2
+   },
+   "2225412": {
+    "sha256": "05699e026003980ce9a6b8803e4c1b77f6320a53e6ff4c38e4b59113dbed83a1",
+    "year": "2022",
+    "level": 2
+   },
+   "2003629": {
+    "sha256": "1c23cb8edcdd08288c7a2abf9fc584f95d5c2b54ffe24187b254b956310d4ccb",
+    "year": "2020",
+    "level": 2
+   },
+   "2046751": {
+    "sha256": "a7d55ce76d0a3326e3b410c63df9068a43af3ddcee6cfa29680a4e20e3c970fd",
+    "year": "2021",
+    "level": 2
+   },
+   "2323108": {
+    "sha256": "d6511185d2ee6139c624c8487961d6d6c26ec30afa54ff17440e5edb01add4ac",
+    "year": "2023",
+    "level": 2
+   },
+   "2046134": {
+    "sha256": "d0796aad296d2d97ca063ff88789de1f94af7db8658c0bd31f910044045b4b65",
+    "year": "2021",
+    "level": 2
+   },
+   "1500271": {
+    "sha256": "ab07143f250888b91582035f873b472fee3e7095b719b0fd794ff8ba7923aadf",
+    "year": "2015",
+    "level": 2
+   },
+   "1558824": {
+    "sha256": "0fbd2d52f460b60e5a831f3447ebb2c75c8df645b1c48788e5749f7e63666a7b",
+    "year": "2016",
+    "level": 2
+   },
+   "1803933": {
+    "sha256": "4ca4a6eb5c0d30aa7fa232d2e59f474304c64578246ee94344b90b929a15c6b1",
+    "year": "2018",
+    "level": 2
+   },
+   "1851589": {
+    "sha256": "f84e750bf14d4726573a269e99ff6046d2b149eff8a7d910e6e022dd25dceab3",
+    "year": "2019",
+    "level": 2
+   },
+   "2042928": {
+    "sha256": "54f216ae386b5ed52b02b2317872d7829f9c4c38c2643ae9a2d64cd636b2cad4",
+    "year": "2020",
+    "level": 2
+   },
+   "1660609": {
+    "sha256": "592c8ece5ac7a1b71fa042ed8bc7d331d72b2247b6c47493b8abf51bafe08414",
+    "year": "2017",
+    "level": 2
+   },
+   "1660538": {
+    "sha256": "b4815c4c6eb41d46a93c60fcd6f98d33fd286ad0ef8fd29f8402b6c0f8bb702c",
+    "year": "2017",
+    "level": 2
+   },
+   "1660486": {
+    "sha256": "ec5158ca6cebe54c11b049201377037617752cd1dc20ff12038e44650f9fae53",
+    "year": "2017",
+    "level": 2
+   },
+   "1660509": {
+    "sha256": "7c4ea1bceff100b266f45a2c81e0bb1c8f177b2a73b6407cfd9995cda8b94517",
+    "year": "2017",
+    "level": 2
+   }
+  },
+  "edges": [
+   {
+    "src": "2151454",
+    "dst": "2415650",
+    "score": 1.26186,
+    "terms": [
+     "refrigerant free"
+    ]
+   },
+   {
+    "src": "2151454",
+    "dst": "1534767",
+    "score": 0.525299,
+    "terms": [
+     "space cooling"
+    ]
+   },
+   {
+    "src": "2151454",
+    "dst": "1558797",
+    "score": 0.525299,
+    "terms": [
+     "space cooling"
+    ]
+   },
+   {
+    "src": "2151454",
+    "dst": "1660374",
+    "score": 0.525299,
+    "terms": [
+     "space cooling"
+    ]
+   },
+   {
+    "src": "2415650",
+    "dst": "2151454",
+    "score": 1.892789,
+    "terms": [
+     "refrigerant free"
+    ]
+   },
+   {
+    "src": "2415650",
+    "dst": "1700628",
+    "score": 1.26186,
+    "terms": [
+     "free heat"
+    ]
+   },
+   {
+    "src": "2415650",
+    "dst": "2225412",
+    "score": 0.987137,
+    "terms": [
+     "state heat pumps",
+     "solid state heat"
+    ]
+   },
+   {
+    "src": "2415650",
+    "dst": "2003629",
+    "score": 0.356207,
+    "terms": [
+     "solid state heat"
+    ]
+   },
+   {
+    "src": "1534767",
+    "dst": "2046751",
+    "score": 2.0,
+    "terms": [
+     "solar control"
+    ]
+   },
+   {
+    "src": "1534767",
+    "dst": "2323108",
+    "score": 2.0,
+    "terms": [
+     "solar control"
+    ]
+   },
+   {
+    "src": "1534767",
+    "dst": "2046134",
+    "score": 1.892789,
+    "terms": [
+     "smart solar"
+    ]
+   },
+   {
+    "src": "1534767",
+    "dst": "1500271",
+    "score": 1.068622,
+    "terms": [
+     "control film"
+    ]
+   },
+   {
+    "src": "1558797",
+    "dst": "1558824",
+    "score": 11.150132,
+    "terms": [
+     "costa rica rift",
+     "conductive heat flow",
+     "panama basin",
+     "geothermal heating",
+     "sediment covered crust",
+     "near axial regions",
+     "how crustal heat",
+     "transfer evolves",
+     "british led",
+     "hydrothermal heat transfer",
+     "how hydrothermal heat",
+     "heat flow measurements",
+     "old crust",
+     "advective transport"
+    ]
+   },
+   {
+    "src": "1558797",
+    "dst": "1803933",
+    "score": 1.068622,
+    "terms": [
+     "panama basin"
+    ]
+   },
+   {
+    "src": "1558797",
+    "dst": "1851589",
+    "score": 1.068622,
+    "terms": [
+     "panama basin"
+    ]
+   },
+   {
+    "src": "1558797",
+    "dst": "2042928",
+    "score": 1.068622,
+    "terms": [
+     "panama basin"
+    ]
+   },
+   {
+    "src": "1660374",
+    "dst": "1660609",
+    "score": 3.438528,
+    "terms": [
+     "southern ocean clouds",
+     "ocean clouds radiation",
+     "transport experimental",
+     "ccn concentration",
+     "south polar front",
+     "frontal weather",
+     "cloud base"
+    ]
+   },
+   {
+    "src": "1660374",
+    "dst": "1660538",
+    "score": 3.083289,
+    "terms": [
+     "southern ocean clouds",
+     "ocean clouds radiation",
+     "transport experimental",
+     "south polar front",
+     "cloud microphysical properties",
+     "frontal weather"
+    ]
+   },
+   {
+    "src": "1660374",
+    "dst": "1660486",
+    "score": 2.84788,
+    "terms": [
+     "southern ocean clouds",
+     "ocean clouds radiation",
+     "transport experimental",
+     "south polar front",
+     "frontal weather"
+    ]
+   },
+   {
+    "src": "1660374",
+    "dst": "1660509",
+    "score": 2.84788,
+    "terms": [
+     "southern ocean clouds",
+     "ocean clouds radiation",
+     "transport experimental",
+     "south polar front",
+     "frontal weather"
+    ]
+   }
+  ],
+  "query_count": 149
+ },
+ {
+  "baseline": true,
+  "seed": "1758627",
+  "revision": "eae892b6fa615e80842f6383742b3920517db4af",
+  "depth": 2,
+  "width": 4,
+  "nodes": {
+   "1758627": {
+    "sha256": "872b0caa34b504c7b27d168036cefe9f337893a7fa8fc39f0adc1c446af6bf4d",
+    "year": "2018",
+    "level": 0
+   },
+   "1621960": {
+    "sha256": "191593d262912f87bcd848a24345e4bd1d43e46e39df4bc3761016edda8366b7",
+    "year": "2016",
+    "level": 1
+   },
+   "1464776": {
+    "sha256": "a2c8ec40e96769b857dc4e1ef4eae910da78e218b55b9a7e2dcdd48f79c23c90",
+    "year": "2015",
+    "level": 1
+   },
+   "1530873": {
+    "sha256": "ab1efbee1ddbd778bb8adc101baf656cce7ccfa1a82f738f4df86818d3cab421",
+    "year": "2015",
+    "level": 1
+   },
+   "1544295": {
+    "sha256": "6888839264dd2e6ff520e98a561900c8bdf9946c9416224bd02f216054c8a1b0",
+    "year": "2015",
+    "level": 1
+   },
+   "1926881": {
+    "sha256": "da127e5ee71e209821335b5f707c45666269cb672fcd015a239051f2692bf2ee",
+    "year": "2019",
+    "level": 2
+   },
+   "1764228": {
+    "sha256": "039fe12309e74468d2de11a920aae544054eeaffa878c1303b834397e51d247f",
+    "year": "2018",
+    "level": 2
+   },
+   "1609983": {
+    "sha256": "44eb63fd879abd5c235c1c6004094483514b44838ccd94efc57717982e006f77",
+    "year": "2016",
+    "level": 2
+   },
+   "1610975": {
+    "sha256": "8fb0485076a3d502eab055b7e8e7fdd3f53d03e18b683c6edf1eec0c51578835",
+    "year": "2016",
+    "level": 2
+   },
+   "1846671": {
+    "sha256": "85968d38cbbfd545d76b527edd69d056fc27aebbcab63e25cff0769167fa8958",
+    "year": "2019",
+    "level": 2
+   },
+   "1561348": {
+    "sha256": "d4909e60f3ad71d4b31f6b9e0af103bf103391095fcb173f82c9c21b130e1256",
+    "year": "2016",
+    "level": 2
+   },
+   "1625073": {
+    "sha256": "5006413f78db4924d7663df77b2290c4177ca40d3ebf67cb502a8c958fca21f3",
+    "year": "2016",
+    "level": 2
+   },
+   "1702102": {
+    "sha256": "23cf0baba47481f33955a77dc6720d6ed77ee099f395b4b87c5fdb0e36aab359",
+    "year": "2017",
+    "level": 2
+   },
+   "1724934": {
+    "sha256": "47dd1497ff38907c23a4bbdde57a42f51c97e8e55d80f505f977ad57f352c7e0",
+    "year": "2017",
+    "level": 2
+   },
+   "1506311": {
+    "sha256": "9a3ef19b9b67dd1238413f2debef6d2b65b69456ed476b9fe5d2daea8ac14a4c",
+    "year": "2015",
+    "level": 2
+   },
+   "1912625": {
+    "sha256": "c6e1ef76b2d2f8f1f4e62e93f037733794cb79bb7e92d336f281e19123d6cc55",
+    "year": "2019",
+    "level": 2
+   },
+   "1505524": {
+    "sha256": "bea26702fa3f6a5e6b8351a7eb5ebc13e16bc1ee0939156b731224f87df7bf0e",
+    "year": "2015",
+    "level": 2
+   },
+   "1505629": {
+    "sha256": "084cd9350cb8411fba1c1edd2178c9e5d9b56da775d699580f570cc4f37ba5d9",
+    "year": "2015",
+    "level": 2
+   }
+  },
+  "edges": [
+   {
+    "src": "1758627",
+    "dst": "1621960",
+    "score": 14.130441,
+    "terms": [
+     "diamagnetically directed self",
+     "array assembly manufacturing",
+     "revolutionize large area",
+     "direct view displays",
+     "led array assembly",
+     "view led displays",
+     "direct view led",
+     "area led array",
+     "led size",
+     "fabricating large area",
+     "large area led",
+     "grid array"
+    ]
+   },
+   {
+    "src": "1758627",
+    "dst": "1464776",
+    "score": 1.050598,
+    "terms": [
+     "direct view"
+    ]
+   },
+   {
+    "src": "1758627",
+    "dst": "1530873",
+    "score": 1.050598,
+    "terms": [
+     "direct view"
+    ]
+   },
+   {
+    "src": "1758627",
+    "dst": "1544295",
+    "score": 1.050598,
+    "terms": [
+     "direct view"
+    ]
+   },
+   {
+    "src": "1621960",
+    "dst": "1758627",
+    "score": 6.138438,
+    "terms": [
+     "diamagnetically directed self",
+     "direct view displays",
+     "fabricating large area",
+     "assembly rates",
+     "diamagnetic directed self",
+     "led displays",
+     "grid array",
+     "display industry"
+    ]
+   },
+   {
+    "src": "1621960",
+    "dst": "1926881",
+    "score": 1.097343,
+    "terms": [
+     "display manufacturers",
+     "placement precision"
+    ]
+   },
+   {
+    "src": "1621960",
+    "dst": "1464776",
+    "score": 1.050598,
+    "terms": [
+     "direct view"
+    ]
+   },
+   {
+    "src": "1621960",
+    "dst": "1530873",
+    "score": 1.050598,
+    "terms": [
+     "direct view"
+    ]
+   },
+   {
+    "src": "1464776",
+    "dst": "1764228",
+    "score": 2.802336,
+    "terms": [
+     "pump probe microscopy",
+     "visualizing charge carrier",
+     "femtosecond pump probe"
+    ]
+   },
+   {
+    "src": "1464776",
+    "dst": "1609983",
+    "score": 1.26186,
+    "terms": [
+     "pump probe microscopy"
+    ]
+   },
+   {
+    "src": "1464776",
+    "dst": "1610975",
+    "score": 1.26186,
+    "terms": [
+     "pump probe microscopy"
+    ]
+   },
+   {
+    "src": "1464776",
+    "dst": "1846671",
+    "score": 1.26186,
+    "terms": [
+     "pump probe microscopy"
+    ]
+   },
+   {
+    "src": "1530873",
+    "dst": "1561348",
+    "score": 1.080953,
+    "terms": [
+     "enabled collaboration"
+    ]
+   },
+   {
+    "src": "1530873",
+    "dst": "1625073",
+    "score": 1.080953,
+    "terms": [
+     "enabled collaboration"
+    ]
+   },
+   {
+    "src": "1530873",
+    "dst": "1702102",
+    "score": 1.080953,
+    "terms": [
+     "enabled collaboration"
+    ]
+   },
+   {
+    "src": "1530873",
+    "dst": "1724934",
+    "score": 1.080953,
+    "terms": [
+     "enabled collaboration"
+    ]
+   },
+   {
+    "src": "1544295",
+    "dst": "1506311",
+    "score": 1.0,
+    "terms": [
+     "youngest neutron stars"
+    ]
+   },
+   {
+    "src": "1544295",
+    "dst": "1912625",
+    "score": 1.0,
+    "terms": [
+     "youngest neutron stars"
+    ]
+   },
+   {
+    "src": "1544295",
+    "dst": "1505524",
+    "score": 0.239812,
+    "terms": [
+     "initial ligo"
+    ]
+   },
+   {
+    "src": "1544295",
+    "dst": "1505629",
+    "score": 0.239812,
+    "terms": [
+     "initial ligo"
+    ]
+   }
+  ],
+  "query_count": 107
+ },
+ {
+  "baseline": true,
+  "seed": "2223197",
+  "revision": "eae892b6fa615e80842f6383742b3920517db4af",
+  "depth": 2,
+  "width": 4,
+  "nodes": {
+   "2223197": {
+    "sha256": "fbbbac39cb274a7bb3aeda0c1b6392a895daddbb665130938e93803905a54403",
+    "year": "2023",
+    "level": 0
+   },
+   "1524490": {
+    "sha256": "58576de2c21a37226e69781da4b3b739ada5c61ba76ec1c4aa4d62dd52973d9c",
+    "year": "2015",
+    "level": 1
+   },
+   "1635163": {
+    "sha256": "358a874546fd999d65d2822836da47d1482955efd2d6baf92787863113695242",
+    "year": "2016",
+    "level": 1
+   },
+   "1708793": {
+    "sha256": "afe82ccfced2bf155f605e46a127ac31d1f6ac8a3225e3dd4c0062d6b34579e2",
+    "year": "2017",
+    "level": 1
+   },
+   "1713041": {
+    "sha256": "d5444e768dc26b6362eda276fe4bb75632fa5218ebf38e4cd4ee852bc804d5ef",
+    "year": "2017",
+    "level": 1
+   },
+   "2053348": {
+    "sha256": "1aa70c59f0986a8cdc14de6a27705b82b79524ce5b85c72e541345f8512cb9c7",
+    "year": "2021",
+    "level": 2
+   },
+   "1518518": {
+    "sha256": "ace0da09cdb2ed6c3bc8cbf6475fb8beb45e2b2bb05ac8293d9c3026087301f3",
+    "year": "2015",
+    "level": 2
+   },
+   "1914745": {
+    "sha256": "c15591497453fce216069fb662d0a91e53891d36ee4391b53428f698e5e7ca66",
+    "year": "2019",
+    "level": 2
+   },
+   "1923375": {
+    "sha256": "054da6c5f4206e8610f3729d46246c394ae4a31d00c57fb43dad6f529c36f58e",
+    "year": "2019",
+    "level": 2
+   },
+   "1635166": {
+    "sha256": "4b2035753b2cddd586264e08548849a9db20943a73c19940912ab9ef9e2d1056",
+    "year": "2016",
+    "level": 2
+   },
+   "1635560": {
+    "sha256": "add7902d64b248e1d83cbce9d5d553df7f1ba2fd27c7b5a086f1246f83177727",
+    "year": "2016",
+    "level": 2
+   },
+   "1822556": {
+    "sha256": "93e4ed85a7556edff6b9cfcd5b91d26400581300544dc2c3764ec236efc70a78",
+    "year": "2018",
+    "level": 2
+   },
+   "1916124": {
+    "sha256": "b51c60cb559b7f4db23ee8abba2bbd2e6744a2bfa4aae5293469d1d012b66c46",
+    "year": "2019",
+    "level": 2
+   },
+   "1728656": {
+    "sha256": "f512178de0a28ba482708fac51abde33bca802dcb3db0832823b71dab3984750",
+    "year": "2017",
+    "level": 2
+   },
+   "1522791": {
+    "sha256": "a7a56782f697f3e0c40c201fe522b037bad1b2bb4603cfd625c6405839773773",
+    "year": "2015",
+    "level": 2
+   },
+   "2024962": {
+    "sha256": "ba7b52c10b402cd7a1ce3af921700025fd36b5e04c61606414e861fb72ec1cdf",
+    "year": "2020",
+    "level": 2
+   },
+   "2109394": {
+    "sha256": "67788e1628667b8762b1946260b2c3ba2b5521ccbfff02a44e7da5fae7cf33b0",
+    "year": "2021",
+    "level": 2
+   },
+   "1811794": {
+    "sha256": "f4d14573eca63f3b5e72bc3020ddc15a932f2a178a94c812af29824a0a9dcb41",
+    "year": "2018",
+    "level": 2
+   },
+   "1929172": {
+    "sha256": "251a6ac40baada65b99f6db29641243f2cafe9ebcca146d6a90e6598a9209941",
+    "year": "2020",
+    "level": 2
+   },
+   "2044710": {
+    "sha256": "c65f1d82e07fdee20ac37d38baab725fc0a44b3f484d022ba6d5e1230b9c5044",
+    "year": "2021",
+    "level": 2
+   },
+   "2322322": {
+    "sha256": "4f99b72a03e6d84476f9d0ddbfdac18014a0991dfbcaa867aef2a3ed07746f31",
+    "year": "2023",
+    "level": 2
+   }
+  },
+  "edges": [
+   {
+    "src": "2223197",
+    "dst": "1524490",
+    "score": 0.773706,
+    "terms": [
+     "uses environmental"
+    ]
+   },
+   {
+    "src": "2223197",
+    "dst": "1635163",
+    "score": 0.773706,
+    "terms": [
+     "uses environmental"
+    ]
+   },
+   {
+    "src": "2223197",
+    "dst": "1708793",
+    "score": 0.773706,
+    "terms": [
+     "uses environmental"
+    ]
+   },
+   {
+    "src": "2223197",
+    "dst": "1713041",
+    "score": 0.773706,
+    "terms": [
+     "environmental heat"
+    ]
+   },
+   {
+    "src": "1524490",
+    "dst": "2053348",
+    "score": 1.26186,
+    "terms": [
+     "commodities markets"
+    ]
+   },
+   {
+    "src": "1524490",
+    "dst": "1518518",
+    "score": 1.12344,
+    "terms": [
+     "agricultural commodities",
+     "global agricultural",
+     "agricultural commodity"
+    ]
+   },
+   {
+    "src": "1524490",
+    "dst": "1914745",
+    "score": 1.0,
+    "terms": [
+     "competing pressures"
+    ]
+   },
+   {
+    "src": "1524490",
+    "dst": "1923375",
+    "score": 1.0,
+    "terms": [
+     "competing pressures"
+    ]
+   },
+   {
+    "src": "1635163",
+    "dst": "1635166",
+    "score": 7.993608,
+    "terms": [
+     "inertial band",
+     "coastal inertial",
+     "band dynamics",
+     "separating forced",
+     "free responses",
+     "wave powered",
+     "coastal near inertial",
+     "ideal laboratory",
+     "inertial wave generation",
+     "internal wave generation",
+     "near inertial motions",
+     "near inertial wave",
+     "mooring array"
+    ]
+   },
+   {
+    "src": "1635163",
+    "dst": "1635560",
+    "score": 7.993608,
+    "terms": [
+     "inertial band",
+     "coastal inertial",
+     "band dynamics",
+     "separating forced",
+     "free responses",
+     "wave powered",
+     "coastal near inertial",
+     "ideal laboratory",
+     "inertial wave generation",
+     "internal wave generation",
+     "near inertial motions",
+     "near inertial wave",
+     "mooring array"
+    ]
+   },
+   {
+    "src": "1635163",
+    "dst": "1822556",
+    "score": 5.365994,
+    "terms": [
+     "inertial band",
+     "coastal inertial",
+     "band dynamics",
+     "separating forced",
+     "free responses",
+     "near inertial motions"
+    ]
+   },
+   {
+    "src": "1635163",
+    "dst": "1916124",
+    "score": 5.087051,
+    "terms": [
+     "inertial band",
+     "coastal inertial",
+     "band dynamics",
+     "separating forced",
+     "free responses"
+    ]
+   },
+   {
+    "src": "1708793",
+    "dst": "1728656",
+    "score": 1.26186,
+    "terms": [
+     "titanium ions"
+    ]
+   },
+   {
+    "src": "1708793",
+    "dst": "1522791",
+    "score": 1.0,
+    "terms": [
+     "mineral microbe"
+    ]
+   },
+   {
+    "src": "1708793",
+    "dst": "2024962",
+    "score": 1.0,
+    "terms": [
+     "mineral microbe"
+    ]
+   },
+   {
+    "src": "1708793",
+    "dst": "2109394",
+    "score": 1.0,
+    "terms": [
+     "professor ann"
+    ]
+   },
+   {
+    "src": "1713041",
+    "dst": "1811794",
+    "score": 1.547411,
+    "terms": [
+     "computational heat transfer"
+    ]
+   },
+   {
+    "src": "1713041",
+    "dst": "1929172",
+    "score": 1.547411,
+    "terms": [
+     "computational heat transfer"
+    ]
+   },
+   {
+    "src": "1713041",
+    "dst": "2044710",
+    "score": 1.547411,
+    "terms": [
+     "computational heat transfer"
+    ]
+   },
+   {
+    "src": "1713041",
+    "dst": "2322322",
+    "score": 1.547411,
+    "terms": [
+     "computational heat transfer"
+    ]
+   }
+  ],
+  "query_count": 143
+ },
+ {
+  "baseline": true,
+  "seed": "1534668",
+  "revision": "eae892b6fa615e80842f6383742b3920517db4af",
+  "depth": 2,
+  "width": 4,
+  "nodes": {
+   "1534668": {
+    "sha256": "1e3e621665c6c9436bbfc737811c29eddd7be994dabad01362dab001014485c7",
+    "year": "2016",
+    "level": 0
+   },
+   "1722127": {
+    "sha256": "1771e8c7aa22e6913e13bcfac4679ed9cf13721f8ed9a81d12fbf216554b4f85",
+    "year": "2017",
+    "level": 1
+   },
+   "1805179": {
+    "sha256": "82968ab8a88b2ad9ab77f265939a9da4815f3d4671d1a89c4cbea8c052d9a5c3",
+    "year": "2018",
+    "level": 1
+   },
+   "1662817": {
+    "sha256": "92e813727696abc03f64c0a2ce743ddbec7b11fd9ddf3cefa538180afe5e4e09",
+    "year": "2017",
+    "level": 1
+   },
+   "2133718": {
+    "sha256": "7e1536dba9a4320b1453decf5f791c540827c9351859e011e07dd685d443884a",
+    "year": "2021",
+    "level": 1
+   },
+   "2415650": {
+    "sha256": "84b999b25301f1afff58baceb4922cbb0ddd0a93d616d31273a287bbc1108045",
+    "year": "2024",
+    "level": 2
+   },
+   "2050691": {
+    "sha256": "f004bbc4fbd60e6c11da97415015a01d598e9025dfa1d4f61f1f42de674310dd",
+    "year": "2021",
+    "level": 2
+   },
+   "2050824": {
+    "sha256": "c5ab8e23bd022558160d28874f417d44af6182354c1ea4f3c68ef5634bd040fa",
+    "year": "2021",
+    "level": 2
+   },
+   "1464891": {
+    "sha256": "21b35a81188494142262549936331b45e77133c02a7cbedf242b595d01691ba5",
+    "year": "2015",
+    "level": 2
+   },
+   "1554249": {
+    "sha256": "06ec1ff21db074c836bfb28690874b6a0d723a890ea506427d97e5b21dd35b90",
+    "year": "2016",
+    "level": 2
+   },
+   "1604084": {
+    "sha256": "6b7718cf9cb316c98d1754b047413f75c4f015bd8cde59de4402957d415a9cc8",
+    "year": "2016",
+    "level": 2
+   },
+   "1456339": {
+    "sha256": "d5a0547273f0dbf9b79373e02269f8cd7dfcce702d5759cda79bc00df39c1601",
+    "year": "2015",
+    "level": 2
+   },
+   "1511470": {
+    "sha256": "d60e997359b257a0a1c6c219710c88ac00782ac54037845316368d5cbc0877c8",
+    "year": "2015",
+    "level": 2
+   },
+   "1831220": {
+    "sha256": "9aae3995151682e1d23f05334c701faec0ab51ddf83f9758ae43666458b34274",
+    "year": "2018",
+    "level": 2
+   },
+   "1844170": {
+    "sha256": "5cdaf72787579bf0e8e36e0b394139acd80c7cd829ae2c27f151059c72d1517a",
+    "year": "2019",
+    "level": 2
+   },
+   "1454384": {
+    "sha256": "cbdcc61e2bb34e95b53efbd7f8a255700f1d254c0f92dfa6b1fd454b065e9001",
+    "year": "2015",
+    "level": 2
+   },
+   "1462717": {
+    "sha256": "2e1f3b533abfce1ed1541130bbc7f90b5e9bed84845541323d86dd099b23bb47",
+    "year": "2015",
+    "level": 2
+   },
+   "1549222": {
+    "sha256": "f8f0258f61191ce35d2ba7a2040fbe47e51b59fd29796bab26982d8215845f93",
+    "year": "2016",
+    "level": 2
+   },
+   "2232811": {
+    "sha256": "01c8b4c953df4798267e1581d377571a36e4db6cbf4f8754a435c8d6f558b24a",
+    "year": "2022",
+    "level": 2
+   },
+   "1603249": {
+    "sha256": "e8be5001d53a3b2c6e506482ecd3ceb755312d769584366a51c8c063a12e6cd0",
+    "year": "2016",
+    "level": 2
+   },
+   "1942949": {
+    "sha256": "48c5e0af01bf59ee30062a087733f415a1af810ba77264ef9093296d2f933a78",
+    "year": "2020",
+    "level": 2
+   }
+  },
+  "edges": [
+   {
+    "src": "1534668",
+    "dst": "1722127",
+    "score": 2.107368,
+    "terms": [
+     "organic rankine",
+     "payback period",
+     "rankine cycle"
+    ]
+   },
+   {
+    "src": "1534668",
+    "dst": "1805179",
+    "score": 1.892789,
+    "terms": [
+     "thermal power generation"
+    ]
+   },
+   {
+    "src": "1534668",
+    "dst": "1662817",
+    "score": 1.29203,
+    "terms": [
+     "solar thermal power"
+    ]
+   },
+   {
+    "src": "1534668",
+    "dst": "2133718",
+    "score": 1.29203,
+    "terms": [
+     "solar thermal power"
+    ]
+   },
+   {
+    "src": "1722127",
+    "dst": "2415650",
+    "score": 1.26186,
+    "terms": [
+     "thermoelectric heat"
+    ]
+   },
+   {
+    "src": "1722127",
+    "dst": "2050691",
+    "score": 1.0,
+    "terms": [
+     "cryogenic liquid"
+    ]
+   },
+   {
+    "src": "1722127",
+    "dst": "2050824",
+    "score": 1.0,
+    "terms": [
+     "cryogenic liquid"
+    ]
+   },
+   {
+    "src": "1722127",
+    "dst": "1464891",
+    "score": 0.712414,
+    "terms": [
+     "carbon neutral electricity"
+    ]
+   },
+   {
+    "src": "1805179",
+    "dst": "1554249",
+    "score": 1.691348,
+    "terms": [
+     "dropwise condensation",
+     "filmwise condensation",
+     "superhydrophobic surfaces"
+    ]
+   },
+   {
+    "src": "1805179",
+    "dst": "1604084",
+    "score": 1.478602,
+    "terms": [
+     "dropwise condensation",
+     "hydrophilic surfaces"
+    ]
+   },
+   {
+    "src": "1805179",
+    "dst": "1456339",
+    "score": 0.978602,
+    "terms": [
+     "dropwise condensation"
+    ]
+   },
+   {
+    "src": "1805179",
+    "dst": "1511470",
+    "score": 0.978602,
+    "terms": [
+     "dropwise condensation"
+    ]
+   },
+   {
+    "src": "1662817",
+    "dst": "1831220",
+    "score": 3.972922,
+    "terms": [
+     "carbonate fuel cells",
+     "molten carbonate fuel",
+     "corrosion layer",
+     "protective oxide",
+     "heat transfer fluid",
+     "concentrated solar power"
+    ]
+   },
+   {
+    "src": "1662817",
+    "dst": "1844170",
+    "score": 2.332171,
+    "terms": [
+     "including electrochemical energy",
+     "fields essential",
+     "corrosion resistant coatings"
+    ]
+   },
+   {
+    "src": "1662817",
+    "dst": "1454384",
+    "score": 1.861353,
+    "terms": [
+     "carbonate fuel cells",
+     "molten carbonate fuel"
+    ]
+   },
+   {
+    "src": "1662817",
+    "dst": "1462717",
+    "score": 1.26186,
+    "terms": [
+     "alloy chemistry"
+    ]
+   },
+   {
+    "src": "2133718",
+    "dst": "1549222",
+    "score": 2.0,
+    "terms": [
+     "heat switches"
+    ]
+   },
+   {
+    "src": "2133718",
+    "dst": "2232811",
+    "score": 2.0,
+    "terms": [
+     "heat switches"
+    ]
+   },
+   {
+    "src": "2133718",
+    "dst": "1603249",
+    "score": 0.666667,
+    "terms": [
+     "controlled heat"
+    ]
+   },
+   {
+    "src": "2133718",
+    "dst": "1942949",
+    "score": 0.666667,
+    "terms": [
+     "controlled heat"
+    ]
+   }
+  ],
+  "query_count": 196
+ },
+ {
+  "baseline": true,
+  "seed": "2036470",
+  "revision": "eae892b6fa615e80842f6383742b3920517db4af",
+  "depth": 2,
+  "width": 4,
+  "nodes": {
+   "2036470": {
+    "sha256": "dc6b730fec18f277d32151ac436af7fdaeb31ad47f1bb26831215c0e950751bb",
+    "year": "2021",
+    "level": 0
+   },
+   "2223581": {
+    "sha256": "cbfadad7ec3631aa3622a45881a025ae8374a655b26c3f730493c9f1fb00924d",
+    "year": "2022",
+    "level": 1
+   },
+   "1565452": {
+    "sha256": "ad48be5df64918bf149f340c93b92d5b20ed776ab1d585bed74a745acd75cfd4",
+    "year": "2016",
+    "level": 1
+   },
+   "1706956": {
+    "sha256": "c9ccb412efecbf42e47cae94ae12ab25f5b97bafb0a79f261f90140399d0d677",
+    "year": "2017",
+    "level": 1
+   },
+   "1821843": {
+    "sha256": "93cdd8ef207b1087923b4630afde104a9a5a157e890d658236cd959d7e1fe141",
+    "year": "2018",
+    "level": 1
+   },
+   "1921034": {
+    "sha256": "835c1af6a95e947ac2c5200f603a7abd9b5358215602c936cb3b3ab0d90ae954",
+    "year": "2019",
+    "level": 2
+   },
+   "1911719": {
+    "sha256": "9d1bcbaa393174dd157b3364a1baef8a32849295f10f1368429a83bbea510366",
+    "year": "2019",
+    "level": 2
+   },
+   "1454360": {
+    "sha256": "16526173fc008413c0d9fe92a879845de3bd11e05316f94e48528139c5db6c40",
+    "year": "2015",
+    "level": 2
+   },
+   "1608125": {
+    "sha256": "12b37a883f520c5091d6d35b2c640bd585671d6239d016a4ea48faab9ac3f45e",
+    "year": "2016",
+    "level": 2
+   },
+   "2022000": {
+    "sha256": "984dc5d493e8d2a42c09bf7ca42d241bb69fab5a3fe33906e8978b266a0a93ff",
+    "year": "2020",
+    "level": 2
+   },
+   "1706290": {
+    "sha256": "976183f0839baece008242afa5f612734e47557b51d36901b8c386c1695ca9c1",
+    "year": "2017",
+    "level": 2
+   },
+   "1921320": {
+    "sha256": "89a7020bef5610c78c561c007f3c94e75f17d945e8dbe8b1ae09c51359a05a88",
+    "year": "2019",
+    "level": 2
+   },
+   "2034108": {
+    "sha256": "2eb52f9af731ee1b7216c8db4bcd59a8b76af7a0b9e8708a1d627bc7bf2b7e9b",
+    "year": "2020",
+    "level": 2
+   },
+   "1821573": {
+    "sha256": "948bdc43a48240639dc1a1783f3f4e9f54a9d0bdcc2a313ae42d4239dfcb223a",
+    "year": "2018",
+    "level": 2
+   },
+   "2140376": {
+    "sha256": "e9991ff4fa5aa656de2f19033d0e52d65e0469768a35eb442c5eb58026f3daad",
+    "year": "2021",
+    "level": 2
+   },
+   "1605290": {
+    "sha256": "c23b8b1798a8465683dba8175fd0e1dd504b717ea0c6ede3046e167d23d022e6",
+    "year": "2016",
+    "level": 2
+   }
+  },
+  "edges": [
+   {
+    "src": "2036470",
+    "dst": "2223581",
+    "score": 1.580538,
+    "terms": [
+     "solar desalination",
+     "feed water"
+    ]
+   },
+   {
+    "src": "2036470",
+    "dst": "1565452",
+    "score": 1.068622,
+    "terms": [
+     "solar desalination"
+    ]
+   },
+   {
+    "src": "2036470",
+    "dst": "1706956",
+    "score": 1.068622,
+    "terms": [
+     "solar desalination"
+    ]
+   },
+   {
+    "src": "2036470",
+    "dst": "1821843",
+    "score": 1.068622,
+    "terms": [
+     "solar desalination"
+    ]
+   },
+   {
+    "src": "2223581",
+    "dst": "1706956",
+    "score": 1.568622,
+    "terms": [
+     "solar desalination",
+     "solar thermal desalination"
+    ]
+   },
+   {
+    "src": "2223581",
+    "dst": "1821843",
+    "score": 1.568622,
+    "terms": [
+     "solar desalination",
+     "solar thermal desalination"
+    ]
+   },
+   {
+    "src": "2223581",
+    "dst": "1565452",
+    "score": 1.068622,
+    "terms": [
+     "solar desalination"
+    ]
+   },
+   {
+    "src": "2223581",
+    "dst": "1921034",
+    "score": 1.068622,
+    "terms": [
+     "solar desalination"
+    ]
+   },
+   {
+    "src": "1565452",
+    "dst": "1911719",
+    "score": 1.758328,
+    "terms": [
+     "water separation",
+     "graphene enabled"
+    ]
+   },
+   {
+    "src": "1565452",
+    "dst": "1454360",
+    "score": 1.29203,
+    "terms": [
+     "water separation membranes"
+    ]
+   },
+   {
+    "src": "1565452",
+    "dst": "1608125",
+    "score": 1.29203,
+    "terms": [
+     "water separation membranes"
+    ]
+   },
+   {
+    "src": "1565452",
+    "dst": "2022000",
+    "score": 1.29203,
+    "terms": [
+     "water separation membranes"
+    ]
+   },
+   {
+    "src": "1706956",
+    "dst": "1706290",
+    "score": 4.989607,
+    "terms": [
+     "flowable electrodes",
+     "flow electrodes",
+     "electrical percolation",
+     "ion removal processes",
+     "energy efficient water",
+     "capacitive deionization",
+     "percolation networks",
+     "carbon particles"
+    ]
+   },
+   {
+    "src": "1706956",
+    "dst": "1921320",
+    "score": 2.819934,
+    "terms": [
+     "flowable electrodes",
+     "flow electrodes",
+     "capacitive deionization",
+     "carbon particles"
+    ]
+   },
+   {
+    "src": "1706956",
+    "dst": "2034108",
+    "score": 1.59306,
+    "terms": [
+     "flowable electrodes",
+     "percolation networks"
+    ]
+   },
+   {
+    "src": "1706956",
+    "dst": "1821843",
+    "score": 0.962756,
+    "terms": [
+     "solar thermal desalination",
+     "capacitive deionization"
+    ]
+   },
+   {
+    "src": "1821843",
+    "dst": "1821573",
+    "score": 8.133867,
+    "terms": [
+     "electro adsorption mechanisms",
+     "evaluating thermo electro",
+     "thermo electro adsorption",
+     "driven ion separation",
+     "heat driven ion",
+     "waste heat driven",
+     "ion separation processes",
+     "salt removal",
+     "capacitive deionization",
+     "modular water treatment"
+    ]
+   },
+   {
+    "src": "1821843",
+    "dst": "2140376",
+    "score": 8.133867,
+    "terms": [
+     "electro adsorption mechanisms",
+     "evaluating thermo electro",
+     "thermo electro adsorption",
+     "driven ion separation",
+     "heat driven ion",
+     "waste heat driven",
+     "ion separation processes",
+     "salt removal",
+     "capacitive deionization",
+     "modular water treatment"
+    ]
+   },
+   {
+    "src": "1821843",
+    "dst": "1706290",
+    "score": 1.48563,
+    "terms": [
+     "salt removal",
+     "capacitive deionization",
+     "modular water"
+    ]
+   },
+   {
+    "src": "1821843",
+    "dst": "1605290",
+    "score": 1.129423,
+    "terms": [
+     "salt removal",
+     "capacitive deionization"
+    ]
+   }
+  ],
+  "query_count": 124
+ },
+ {
+  "baseline": false,
+  "seed": "2151454",
+  "revision": "eae892b6fa615e80842f6383742b3920517db4af",
+  "depth": 2,
+  "width": 4,
+  "nodes": {
+   "2151454": {
+    "sha256": "cf92dc21bbb417c2ef6cf8691c77d4e3d442ed6287d75ec449b52f01c8dc90a6",
+    "year": "2023",
+    "level": 0
+   },
+   "2335500": {
+    "sha256": "ce797554f3d5ce9b796d57522156cbae2ac92e4730fd8bfbf7a97a19f5a5f243",
+    "year": "2024",
+    "level": 1
+   },
+   "2415650": {
+    "sha256": "84b999b25301f1afff58baceb4922cbb0ddd0a93d616d31273a287bbc1108045",
+    "year": "2024",
+    "level": 1
+   },
+   "2301488": {
+    "sha256": "dea67fbc98e9bae3dcd45cfb03b11b7177720fa12c7d90db86cad8af163170de",
+    "year": "2023",
+    "level": 1
+   },
+   "2325126": {
+    "sha256": "610acd9dd8f07532f2b4713fc933ec0bcfc305bf044c745efe56b96ff92e27ab",
+    "year": "2023",
+    "level": 1
+   },
+   "2219832": {
+    "sha256": "b3ca7685370d4a3173ab256114dacc42ee14e8db65e7af55b9490c7bfc31af45",
+    "year": "2022",
+    "level": 2
+   },
+   "2219833": {
+    "sha256": "54be33240bb42cd61a2c859315ddb38f8c01e3093f086b58608feb99ec6b6f55",
+    "year": "2022",
+    "level": 2
+   },
+   "2230357": {
+    "sha256": "7b01069ce1a41367ebbc84e9120b81d5a7967d8f020bf5fccc67124a207568fb",
+    "year": "2022",
+    "level": 2
+   },
+   "2225412": {
+    "sha256": "05699e026003980ce9a6b8803e4c1b77f6320a53e6ff4c38e4b59113dbed83a1",
+    "year": "2022",
+    "level": 2
+   },
+   "2334125": {
+    "sha256": "98084609b7339bae1a25caeb70d27ae755af659f7395520aba56a9c99238abc2",
+    "year": "2023",
+    "level": 2
+   },
+   "1608581": {
+    "sha256": "34ceeabd76e9c61d672c5612e96717bca91024951923d9621470f7f44941870a",
+    "year": "2016",
+    "level": 2
+   },
+   "2128431": {
+    "sha256": "cbc8af1610c27a0fd6573a978e2010cc83d36edef7ccad8bccde8105a9c31d66",
+    "year": "2021",
+    "level": 2
+   },
+   "1844015": {
+    "sha256": "6e8fac1bcfddefcddd85a6115445016ced96024914b7e2416790d70bf9b558b7",
+    "year": "2019",
+    "level": 2
+   }
+  },
+  "edges": [
+   {
+    "src": "2151454",
+    "dst": "2335500",
+    "score": 4.777583,
+    "terms": [
+     "liquid desiccant",
+     "vapor compression"
+    ]
+   },
+   {
+    "src": "2151454",
+    "dst": "2415650",
+    "score": 4.020987,
+    "terms": [
+     "refrigerant free",
+     "vapor compression"
+    ]
+   },
+   {
+    "src": "2151454",
+    "dst": "2301488",
+    "score": 2.584059,
+    "terms": [
+     "liquid desiccant"
+    ]
+   },
+   {
+    "src": "2151454",
+    "dst": "2325126",
+    "score": 2.584059,
+    "terms": [
+     "liquid desiccant"
+    ]
+   },
+   {
+    "src": "2335500",
+    "dst": "2325126",
+    "score": 9.125706,
+    "terms": [
+     "liquid desiccant",
+     "desiccant regeneration",
+     "drastically reducing energy",
+     "air conditioners"
+    ]
+   },
+   {
+    "src": "2335500",
+    "dst": "2301488",
+    "score": 6.460148,
+    "terms": [
+     "liquid desiccant"
+    ]
+   },
+   {
+    "src": "2335500",
+    "dst": "2219832",
+    "score": 5.579216,
+    "terms": [
+     "thermal regeneration"
+    ]
+   },
+   {
+    "src": "2335500",
+    "dst": "2219833",
+    "score": 5.579216,
+    "terms": [
+     "thermal regeneration"
+    ]
+   },
+   {
+    "src": "2415650",
+    "dst": "2151454",
+    "score": 4.020987,
+    "terms": [
+     "refrigerant free",
+     "vapor compression"
+    ]
+   },
+   {
+    "src": "2415650",
+    "dst": "2230357",
+    "score": 2.523719,
+    "terms": [
+     "multifamily residential"
+    ]
+   },
+   {
+    "src": "2415650",
+    "dst": "2225412",
+    "score": 2.182642,
+    "terms": [
+     "state heat pumps",
+     "solid state heat"
+    ]
+   },
+   {
+    "src": "2415650",
+    "dst": "2334125",
+    "score": 1.841564,
+    "terms": [
+     "solid state heat"
+    ]
+   },
+   {
+    "src": "2301488",
+    "dst": "2335500",
+    "score": 6.460148,
+    "terms": [
+     "liquid desiccant"
+    ]
+   },
+   {
+    "src": "2301488",
+    "dst": "2325126",
+    "score": 3.876089,
+    "terms": [
+     "liquid desiccant"
+    ]
+   },
+   {
+    "src": "2301488",
+    "dst": "1608581",
+    "score": 2.803067,
+    "terms": [
+     "water recycling"
+    ]
+   },
+   {
+    "src": "2301488",
+    "dst": "2128431",
+    "score": 2.803067,
+    "terms": [
+     "water recycling"
+    ]
+   },
+   {
+    "src": "2325126",
+    "dst": "2335500",
+    "score": 9.125706,
+    "terms": [
+     "liquid desiccant",
+     "desiccant regeneration",
+     "drastically reducing energy",
+     "air conditioners"
+    ]
+   },
+   {
+    "src": "2325126",
+    "dst": "2301488",
+    "score": 3.876089,
+    "terms": [
+     "liquid desiccant"
+    ]
+   },
+   {
+    "src": "2325126",
+    "dst": "2151454",
+    "score": 2.584059,
+    "terms": [
+     "liquid desiccant"
+    ]
+   },
+   {
+    "src": "2325126",
+    "dst": "1844015",
+    "score": 1.949046,
+    "terms": [
+     "air conditioner"
+    ]
+   }
+  ],
+  "query_count": 925
+ },
+ {
+  "baseline": false,
+  "seed": "1758627",
+  "revision": "eae892b6fa615e80842f6383742b3920517db4af",
+  "depth": 2,
+  "width": 4,
+  "nodes": {
+   "1758627": {
+    "sha256": "872b0caa34b504c7b27d168036cefe9f337893a7fa8fc39f0adc1c446af6bf4d",
+    "year": "2018",
+    "level": 0
+   },
+   "1621960": {
+    "sha256": "191593d262912f87bcd848a24345e4bd1d43e46e39df4bc3761016edda8366b7",
+    "year": "2016",
+    "level": 1
+   },
+   "2140788": {
+    "sha256": "2137c8c41c4205b6a06e7c038513f9fa8d42655548a9550ab02dc349bf4be21a",
+    "year": "2022",
+    "level": 1
+   },
+   "1745903": {
+    "sha256": "5f9b8b98698028e1dcb23a1babf796192e544c5c24eb45ae23203c644ac38ea6",
+    "year": "2018",
+    "level": 1
+   },
+   "2243477": {
+    "sha256": "6de1d98b373505ba9574825759df530eb0b2703bb6e3b8d041a725f3163a45e9",
+    "year": "2023",
+    "level": 1
+   },
+   "1456411": {
+    "sha256": "7ce464caf9c5832a851fd8bb1c52a94edb1705f2f5f311ff7b3478b9b521bbba",
+    "year": "2015",
+    "level": 2
+   },
+   "2227285": {
+    "sha256": "819e359ecc4d6935fa909b156c2e94932c62dc906f8317ffe9eb8318ececdfc1",
+    "year": "2023",
+    "level": 2
+   },
+   "1807397": {
+    "sha256": "6462e97b1efc0c381c5ff40df819ef17fad0bf156efc972ca25ca3bc9b5e42a7",
+    "year": "2018",
+    "level": 2
+   },
+   "2335283": {
+    "sha256": "6901af4714f15f8ed61e108f63cc5668cf2bd02f83bac097ef2b97925e4c5cd4",
+    "year": "2024",
+    "level": 2
+   },
+   "1926881": {
+    "sha256": "da127e5ee71e209821335b5f707c45666269cb672fcd015a239051f2692bf2ee",
+    "year": "2019",
+    "level": 2
+   },
+   "1632387": {
+    "sha256": "5b0fec271e605cca56c78962aff2974f73a2a97d5b73ea1ab62a5125fc83babb",
+    "year": "2016",
+    "level": 2
+   },
+   "1938442": {
+    "sha256": "080e045b1c0c4783dc1d860a9e8cd71af2640541dd0f20923f4f0a19bce3391a",
+    "year": "2020",
+    "level": 2
+   },
+   "1607273": {
+    "sha256": "cf76855eacdd88639d2c5289519c749db14e9690b1cf09ac0e819cfef3bf2cad",
+    "year": "2016",
+    "level": 2
+   },
+   "1711994": {
+    "sha256": "074cb1d3072aecf81bf6057c66d37db00613435d76827a825bc3bfa775960800",
+    "year": "2017",
+    "level": 2
+   },
+   "2127499": {
+    "sha256": "548fc0ca46268708ace7575ea6ce892dec39969bcd41cf436b1973dfd8d1db3d",
+    "year": "2021",
+    "level": 2
+   }
+  },
+  "edges": [
+   {
+    "src": "1758627",
+    "dst": "1621960",
+    "score": 37.738282,
+    "terms": [
+     "direct view",
+     "led display",
+     "diamagnetically directed self",
+     "view displays",
+     "fabricating large area",
+     "grid array",
+     "view led",
+     "array assembly manufacturing",
+     "diamagnetic directed self",
+     "revolutionize large area",
+     "led array assembly",
+     "area led array",
+     "led size",
+     "large area led",
+     "assembly rates",
+     "manufacturing platform needed",
+     "much higher assembly",
+     "wafer scale stamping",
+     "incumbent pick",
+     "led assembly",
+     "any led",
+     "display industry",
+     "achieving much higher",
+     "dramatically reduced energy",
+     "large area substrates",
+     "while achieving much",
+     "semiconductor die",
+     "display energy",
+     "display quality",
+     "efficiency leds",
+     "pixel pitch",
+     "refresh rates",
+     "considerably simpler",
+     "precision assembly",
+     "contrast ratio",
+     "large reductions"
+    ]
+   },
+   {
+    "src": "1758627",
+    "dst": "2140788",
+    "score": 4.451036,
+    "terms": [
+     "led displays",
+     "led array",
+     "display industry",
+     "resolution displays"
+    ]
+   },
+   {
+    "src": "1758627",
+    "dst": "1745903",
+    "score": 3.184819,
+    "terms": [
+     "led placement",
+     "led display"
+    ]
+   },
+   {
+    "src": "1758627",
+    "dst": "2243477",
+    "score": 3.0,
+    "terms": [
+     "array assembly"
+    ]
+   },
+   {
+    "src": "1621960",
+    "dst": "1758627",
+    "score": 37.738282,
+    "terms": [
+     "direct view",
+     "led display",
+     "diamagnetically directed self",
+     "view displays",
+     "fabricating large area",
+     "grid array",
+     "view led",
+     "array assembly manufacturing",
+     "diamagnetic directed self",
+     "revolutionize large area",
+     "led array assembly",
+     "area led array",
+     "led size",
+     "large area led",
+     "assembly rates",
+     "manufacturing platform needed",
+     "much higher assembly",
+     "wafer scale stamping",
+     "incumbent pick",
+     "led assembly",
+     "any led",
+     "display industry",
+     "achieving much higher",
+     "dramatically reduced energy",
+     "large area substrates",
+     "while achieving much",
+     "semiconductor die",
+     "display energy",
+     "display quality",
+     "efficiency leds",
+     "pixel pitch",
+     "refresh rates",
+     "considerably simpler",
+     "precision assembly",
+     "contrast ratio",
+     "large reductions"
+    ]
+   },
+   {
+    "src": "1621960",
+    "dst": "2140788",
+    "score": 5.268267,
+    "terms": [
+     "led displays",
+     "display industry",
+     "led array",
+     "prototype display"
+    ]
+   },
+   {
+    "src": "1621960",
+    "dst": "1745903",
+    "score": 2.300228,
+    "terms": [
+     "led displays",
+     "placement precision"
+    ]
+   },
+   {
+    "src": "1621960",
+    "dst": "1456411",
+    "score": 2.228214,
+    "terms": [
+     "display industry",
+     "display manufacturing",
+     "prototype display"
+    ]
+   },
+   {
+    "src": "2140788",
+    "dst": "2227285",
+    "score": 14.16805,
+    "terms": [
+     "micro led",
+     "led displays",
+     "present unbounded",
+     "micro patterning",
+     "actively investing",
+     "face many obstacles",
+     "impediment being optical",
+     "notable impediment being",
+     "being optical clarity",
+     "one notable impediment",
+     "prohibitive costs",
+     "production times"
+    ]
+   },
+   {
+    "src": "2140788",
+    "dst": "1807397",
+    "score": 12.727534,
+    "terms": [
+     "color converters",
+     "micro led",
+     "led displays",
+     "actively investing",
+     "dry liftoff",
+     "existing semiconductor manufacturing",
+     "provided mentoring experience",
+     "one notable impediment",
+     "prohibitive costs",
+     "optical clarity",
+     "production times",
+     "outstanding training opportunities",
+     "provided outstanding training",
+     "after optimizing",
+     "resolution displays"
+    ]
+   },
+   {
+    "src": "2140788",
+    "dst": "2335283",
+    "score": 12.307519,
+    "terms": [
+     "color converters",
+     "micro patterning",
+     "micro leds",
+     "micro led displays",
+     "color conversion",
+     "per inch",
+     "manufacturing obstacles",
+     "blue micro",
+     "pixels per"
+    ]
+   },
+   {
+    "src": "2140788",
+    "dst": "1621960",
+    "score": 5.268267,
+    "terms": [
+     "led displays",
+     "display industry",
+     "led array",
+     "prototype display"
+    ]
+   },
+   {
+    "src": "1745903",
+    "dst": "1926881",
+    "score": 17.87217,
+    "terms": [
+     "microled display",
+     "laser enabled massively",
+     "massively parallel die",
+     "parallel die transfer",
+     "enabled massively parallel",
+     "placement rates",
+     "placement solutions",
+     "microled placement",
+     "solutions addressing ultra",
+     "ultra thin chips",
+     "placement precision",
+     "public displays"
+    ]
+   },
+   {
+    "src": "1745903",
+    "dst": "1632387",
+    "score": 6.140167,
+    "terms": [
+     "laser enabled",
+     "placement solutions",
+     "display circuit board",
+     "second thereby",
+     "solutions addressing ultra",
+     "ultra thin chips",
+     "placement precision",
+     "placement rates",
+     "ultra thin silicon",
+     "most significant achievement"
+    ]
+   },
+   {
+    "src": "1745903",
+    "dst": "1758627",
+    "score": 3.184819,
+    "terms": [
+     "led placement",
+     "led display"
+    ]
+   },
+   {
+    "src": "1745903",
+    "dst": "1938442",
+    "score": 3.087919,
+    "terms": [
+     "microled displays"
+    ]
+   },
+   {
+    "src": "2243477",
+    "dst": "1607273",
+    "score": 3.26186,
+    "terms": [
+     "patterned monolayer"
+    ]
+   },
+   {
+    "src": "2243477",
+    "dst": "1758627",
+    "score": 3.0,
+    "terms": [
+     "array assembly"
+    ]
+   },
+   {
+    "src": "2243477",
+    "dst": "1711994",
+    "score": 2.482217,
+    "terms": [
+     "device arrays"
+    ]
+   },
+   {
+    "src": "2243477",
+    "dst": "2127499",
+    "score": 2.0,
+    "terms": [
+     "layered device"
+    ]
+   }
+  ],
+  "query_count": 1231
+ },
+ {
+  "baseline": false,
+  "seed": "2223197",
+  "revision": "eae892b6fa615e80842f6383742b3920517db4af",
+  "depth": 2,
+  "width": 4,
+  "nodes": {
+   "2223197": {
+    "sha256": "fbbbac39cb274a7bb3aeda0c1b6392a895daddbb665130938e93803905a54403",
+    "year": "2023",
+    "level": 0
+   },
+   "1456711": {
+    "sha256": "18cbd354ab5d3122f0bda7636816752470bf82c1b6e6f251b2a3cfa482356dd0",
+    "year": "2015",
+    "level": 1
+   },
+   "1954392": {
+    "sha256": "ea9d9ca8e07a8972fa069cfa24bcf62442aa427a4718849ea089c6508cd68295",
+    "year": "2020",
+    "level": 1
+   },
+   "1913996": {
+    "sha256": "ca5444a738944858e3ffb79a07867579907c135d9dd6999cb50ebed7a3466840",
+    "year": "2019",
+    "level": 1
+   },
+   "2053195": {
+    "sha256": "085d06eff543f116d834a8809a621c39dfcbf015baf69371566f499582bdc925",
+    "year": "2021",
+    "level": 1
+   },
+   "2026076": {
+    "sha256": "ce8b305cfb143ed4c11ca00307214ab4f74efcbcaac16f79cced4aa3ed999dd7",
+    "year": "2020",
+    "level": 2
+   },
+   "1534697": {
+    "sha256": "6ca313c2e839ae50663d87fc212c2ef34b3b03a2452c17231c6835590553b9a0",
+    "year": "2015",
+    "level": 2
+   },
+   "2002742": {
+    "sha256": "f731334c2a06ba3d24a1fb9c12c268d81492df643e127f0310c552e8f4e337ad",
+    "year": "2020",
+    "level": 2
+   },
+   "2319637": {
+    "sha256": "105cb8ad753c3c642896db5b05c4e2bff66e096087b5cf186aff0e0ebb6d7461",
+    "year": "2023",
+    "level": 2
+   },
+   "1954895": {
+    "sha256": "fada9aded7dc5597ba468c9559dbfce4c483a8160f86b934e20370d88a65d226",
+    "year": "2020",
+    "level": 2
+   },
+   "1552461": {
+    "sha256": "3390ef52e499e243fd5039c7f2aaca4bc58b63cfe3e19977bd5458355c7a5dcd",
+    "year": "2016",
+    "level": 2
+   },
+   "1936636": {
+    "sha256": "4d521dd607e4987b6e8b967d4a46803c9acf14667471ad30e456447216989dc1",
+    "year": "2019",
+    "level": 2
+   },
+   "1846685": {
+    "sha256": "5d4bc2b9f3e7c42675b2cee54074bb5ff3ffa909bb43f2d8de1ae02394ae5f5f",
+    "year": "2019",
+    "level": 2
+   },
+   "1505343": {
+    "sha256": "5a46063f53314cdce7a0e91225376d95b467ceffb710a19e6bc7195b21a746ca",
+    "year": "2015",
+    "level": 2
+   },
+   "2025013": {
+    "sha256": "712e25b032da947201885bd9c63b5dfd64bcd68ad4e2fde7ef6a0b4db4520992",
+    "year": "2021",
+    "level": 2
+   }
+  },
+  "edges": [
+   {
+    "src": "2223197",
+    "dst": "1456711",
+    "score": 4.76837,
+    "terms": [
+     "vacuum insulation",
+     "cooling capacity"
+    ]
+   },
+   {
+    "src": "2223197",
+    "dst": "1954392",
+    "score": 4.031126,
+    "terms": [
+     "salt solutions",
+     "concentrated salt"
+    ]
+   },
+   {
+    "src": "2223197",
+    "dst": "1913996",
+    "score": 3.321928,
+    "terms": [
+     "environmental heat"
+    ]
+   },
+   {
+    "src": "2223197",
+    "dst": "2053195",
+    "score": 3.015813,
+    "terms": [
+     "salt solutions"
+    ]
+   },
+   {
+    "src": "1456711",
+    "dst": "2223197",
+    "score": 4.76837,
+    "terms": [
+     "vacuum insulation",
+     "cooling capacity"
+    ]
+   },
+   {
+    "src": "1456711",
+    "dst": "2026076",
+    "score": 2.445291,
+    "terms": [
+     "blood supply chain",
+     "donor blood",
+     "blood banks"
+    ]
+   },
+   {
+    "src": "1456711",
+    "dst": "1534697",
+    "score": 2.377631,
+    "terms": [
+     "scale production parameters",
+     "quality control procedures",
+     "full scale production"
+    ]
+   },
+   {
+    "src": "1456711",
+    "dst": "2002742",
+    "score": 2.321117,
+    "terms": [
+     "long service life"
+    ]
+   },
+   {
+    "src": "1954392",
+    "dst": "2319637",
+    "score": 12.654772,
+    "terms": [
+     "acid solutions",
+     "concentrated salt",
+     "salt solutions",
+     "professor michael fayer",
+     "polarization selective"
+    ]
+   },
+   {
+    "src": "1954392",
+    "dst": "2053195",
+    "score": 4.678921,
+    "terms": [
+     "salt solutions",
+     "hydrogen bond network",
+     "how water molecules"
+    ]
+   },
+   {
+    "src": "1954392",
+    "dst": "2223197",
+    "score": 4.031126,
+    "terms": [
+     "salt solutions",
+     "concentrated salt"
+    ]
+   },
+   {
+    "src": "1954392",
+    "dst": "1954895",
+    "score": 3.672191,
+    "terms": [
+     "concentrated electrolyte",
+     "electrolyte solutions",
+     "water hydrogen bond"
+    ]
+   },
+   {
+    "src": "1913996",
+    "dst": "2223197",
+    "score": 3.321928,
+    "terms": [
+     "environmental heat"
+    ]
+   },
+   {
+    "src": "1913996",
+    "dst": "1552461",
+    "score": 2.584963,
+    "terms": [
+     "mercury cadmium telluride"
+    ]
+   },
+   {
+    "src": "1913996",
+    "dst": "1936636",
+    "score": 2.584059,
+    "terms": [
+     "ambient thermal"
+    ]
+   },
+   {
+    "src": "1913996",
+    "dst": "1846685",
+    "score": 2.543537,
+    "terms": [
+     "cadmium telluride"
+    ]
+   },
+   {
+    "src": "2053195",
+    "dst": "1954392",
+    "score": 4.678921,
+    "terms": [
+     "salt solutions",
+     "hydrogen bond network",
+     "how water molecules"
+    ]
+   },
+   {
+    "src": "2053195",
+    "dst": "1505343",
+    "score": 3.26186,
+    "terms": [
+     "electronic structure simulation",
+     "structure simulation methods"
+    ]
+   },
+   {
+    "src": "2053195",
+    "dst": "2223197",
+    "score": 3.015813,
+    "terms": [
+     "salt solutions"
+    ]
+   },
+   {
+    "src": "2053195",
+    "dst": "2025013",
+    "score": 2.908477,
+    "terms": [
+     "out cutting edge",
+     "carry out cutting",
+     "build theoretical tools"
+    ]
+   }
+  ],
+  "query_count": 1347
+ },
+ {
+  "baseline": false,
+  "seed": "1534668",
+  "revision": "eae892b6fa615e80842f6383742b3920517db4af",
+  "depth": 2,
+  "width": 4,
+  "nodes": {
+   "1534668": {
+    "sha256": "1e3e621665c6c9436bbfc737811c29eddd7be994dabad01362dab001014485c7",
+    "year": "2016",
+    "level": 0
+   },
+   "1805179": {
+    "sha256": "82968ab8a88b2ad9ab77f265939a9da4815f3d4671d1a89c4cbea8c052d9a5c3",
+    "year": "2018",
+    "level": 1
+   },
+   "1722127": {
+    "sha256": "1771e8c7aa22e6913e13bcfac4679ed9cf13721f8ed9a81d12fbf216554b4f85",
+    "year": "2017",
+    "level": 1
+   },
+   "1901740": {
+    "sha256": "2e445d8384de8eb044b26db8a7d491f145c78bfdea6f5b7958d5e9516427cff7",
+    "year": "2019",
+    "level": 1
+   },
+   "1533939": {
+    "sha256": "14d14ddb8b5356397b04a928178a84e86d186a8e66f6b0e3e134e86d6196ad57",
+    "year": "2015",
+    "level": 1
+   },
+   "1856722": {
+    "sha256": "b9b3be9f37af989adc37a1583cbbaf13c672bd590cc804271a285547b4057c04",
+    "year": "2019",
+    "level": 2
+   },
+   "1554249": {
+    "sha256": "06ec1ff21db074c836bfb28690874b6a0d723a890ea506427d97e5b21dd35b90",
+    "year": "2016",
+    "level": 2
+   },
+   "1652578": {
+    "sha256": "6f50649bb359bcb65095075b80d0e1b214e65ac69d6170af207d3d020dffb16a",
+    "year": "2017",
+    "level": 2
+   },
+   "2203357": {
+    "sha256": "5f2aa0b6aaeddc8ed8f4fb7efee5254ce3d50f5d3ec82768bac8fd64ce2c0fe2",
+    "year": "2022",
+    "level": 2
+   },
+   "1711253": {
+    "sha256": "9c72aad599ec7f0a23db0fc9d3576cdb3e617b818554bfaf893a4fcd16fe7b3b",
+    "year": "2017",
+    "level": 2
+   },
+   "2124735": {
+    "sha256": "f675d3b7a567980ab0474081b044cfc17f466b0feeedf78df2f316b8a94c7745",
+    "year": "2022",
+    "level": 2
+   },
+   "1645952": {
+    "sha256": "3b627e40af3515fc9b6c7e5d3e9d475f9b03098e9e0a23508226586c8ab773bf",
+    "year": "2017",
+    "level": 2
+   },
+   "1648071": {
+    "sha256": "57ec651960dc3df1d0ee83ccd614fcf9ceb2626439176700547d46e7d69f4d27",
+    "year": "2017",
+    "level": 2
+   },
+   "2206286": {
+    "sha256": "fc8d72e2e25e9c532838d8b8d1df7ae6663aaaff91d39e3427f8580455509bfd",
+    "year": "2022",
+    "level": 2
+   },
+   "1635347": {
+    "sha256": "76fde217b233dbc313d4a00d986a243c9a5f1981964643d95a6aef5c709cb487",
+    "year": "2016",
+    "level": 2
+   },
+   "1760616": {
+    "sha256": "02db549c6187e6e22877d419a4b32750411c7d254410fb9fd329a50e5be14975",
+    "year": "2018",
+    "level": 2
+   },
+   "1932899": {
+    "sha256": "8e9e3ec7584b16b141c5e738cd182694c97cafbd7e4531ebcd2d2b83785d6b30",
+    "year": "2019",
+    "level": 2
+   }
+  },
+  "edges": [
+   {
+    "src": "1534668",
+    "dst": "1805179",
+    "score": 3.785579,
+    "terms": [
+     "thermal power generation"
+    ]
+   },
+   {
+    "src": "1534668",
+    "dst": "1722127",
+    "score": 3.54506,
+    "terms": [
+     "organic rankine",
+     "rankine cycle",
+     "payback period"
+    ]
+   },
+   {
+    "src": "1534668",
+    "dst": "1901740",
+    "score": 3.212989,
+    "terms": [
+     "distributed solar"
+    ]
+   },
+   {
+    "src": "1534668",
+    "dst": "1533939",
+    "score": 2.938541,
+    "terms": [
+     "without government",
+     "government incentives",
+     "working fluids"
+    ]
+   },
+   {
+    "src": "1805179",
+    "dst": "1856722",
+    "score": 6.86464,
+    "terms": [
+     "dropwise condensation",
+     "condensation heat transfer",
+     "marangoni convection"
+    ]
+   },
+   {
+    "src": "1805179",
+    "dst": "1554249",
+    "score": 4.205142,
+    "terms": [
+     "dropwise condensation",
+     "filmwise condensation",
+     "superhydrophobic surfaces",
+     "condensation heat transfer"
+    ]
+   },
+   {
+    "src": "1805179",
+    "dst": "1652578",
+    "score": 4.044475,
+    "terms": [
+     "dropwise condensation",
+     "condensation heat transfer"
+    ]
+   },
+   {
+    "src": "1805179",
+    "dst": "1534668",
+    "score": 3.785579,
+    "terms": [
+     "thermal power generation"
+    ]
+   },
+   {
+    "src": "1722127",
+    "dst": "1534668",
+    "score": 3.54506,
+    "terms": [
+     "organic rankine",
+     "rankine cycle",
+     "payback period"
+    ]
+   },
+   {
+    "src": "1722127",
+    "dst": "2203357",
+    "score": 2.137243,
+    "terms": [
+     "carbon neutral electricity"
+    ]
+   },
+   {
+    "src": "1722127",
+    "dst": "1711253",
+    "score": 2.136632,
+    "terms": [
+     "thermoelectric generator",
+     "thermoelectric elements",
+     "working temperature"
+    ]
+   },
+   {
+    "src": "1722127",
+    "dst": "2124735",
+    "score": 1.67195,
+    "terms": [
+     "latent energy"
+    ]
+   },
+   {
+    "src": "1901740",
+    "dst": "1534668",
+    "score": 3.212989,
+    "terms": [
+     "distributed solar"
+    ]
+   },
+   {
+    "src": "1901740",
+    "dst": "1645952",
+    "score": 3.087919,
+    "terms": [
+     "distributed solar generation"
+    ]
+   },
+   {
+    "src": "1901740",
+    "dst": "1648071",
+    "score": 2.324766,
+    "terms": [
+     "grid congestion",
+     "electricity rates"
+    ]
+   },
+   {
+    "src": "1901740",
+    "dst": "2206286",
+    "score": 1.863919,
+    "terms": [
+     "customers interact",
+     "how customers"
+    ]
+   },
+   {
+    "src": "1533939",
+    "dst": "1534668",
+    "score": 2.938541,
+    "terms": [
+     "without government",
+     "government incentives",
+     "working fluids"
+    ]
+   },
+   {
+    "src": "1533939",
+    "dst": "1635347",
+    "score": 2.125473,
+    "terms": [
+     "working fluids"
+    ]
+   },
+   {
+    "src": "1533939",
+    "dst": "1760616",
+    "score": 2.125473,
+    "terms": [
+     "working fluids"
+    ]
+   },
+   {
+    "src": "1533939",
+    "dst": "1932899",
+    "score": 1.892789,
+    "terms": [
+     "point suppression"
+    ]
+   }
+  ],
+  "query_count": 1144
+ },
+ {
+  "baseline": false,
+  "seed": "2036470",
+  "revision": "eae892b6fa615e80842f6383742b3920517db4af",
+  "depth": 2,
+  "width": 4,
+  "nodes": {
+   "2036470": {
+    "sha256": "dc6b730fec18f277d32151ac436af7fdaeb31ad47f1bb26831215c0e950751bb",
+    "year": "2021",
+    "level": 0
+   },
+   "2223581": {
+    "sha256": "cbfadad7ec3631aa3622a45881a025ae8374a655b26c3f730493c9f1fb00924d",
+    "year": "2022",
+    "level": 1
+   },
+   "1938476": {
+    "sha256": "95c68eb3fa7ac206062bd0b8d6adab54b0cc50c3d383f368b2e5c052bd22b821",
+    "year": "2019",
+    "level": 1
+   },
+   "1701512": {
+    "sha256": "fa0681713e06a302bc2d9db8ee0bb311c66b1ca5db83c4dfab85b5622e635ec5",
+    "year": "2017",
+    "level": 1
+   },
+   "2120235": {
+    "sha256": "d98c118a4b5ee85a87a01a4b9b1894531f84a45d843b4dceb8ea8722f8762c61",
+    "year": "2021",
+    "level": 1
+   },
+   "1653631": {
+    "sha256": "1fb622f4f8e6b8ea27f4927ff150150fa2b22c966b494ee1fb9b8eac2478d305",
+    "year": "2017",
+    "level": 2
+   },
+   "1706956": {
+    "sha256": "c9ccb412efecbf42e47cae94ae12ab25f5b97bafb0a79f261f90140399d0d677",
+    "year": "2017",
+    "level": 2
+   },
+   "1701658": {
+    "sha256": "c775a40898c65a5a1c7d4c6e67f15030e41393a3aff29eec08434c7c6b1432b3",
+    "year": "2017",
+    "level": 2
+   },
+   "1648700": {
+    "sha256": "aaa93f9b94d2344fca3b1ac853cbc65e48735d0fd10a1f6a421efe13461f35e3",
+    "year": "2016",
+    "level": 2
+   },
+   "1647820": {
+    "sha256": "a20092ffb294dfd41b36af89c86e707386a029c2bff42ccc2cab0fcf2bcb91c2",
+    "year": "2017",
+    "level": 2
+   },
+   "1553802": {
+    "sha256": "f2e9f9f5e29f4487af1ba0917fdb16a29356a932ee8f3143ba3273269127bd37",
+    "year": "2016",
+    "level": 2
+   },
+   "2102244": {
+    "sha256": "ee2aa82c6dad888a42fd678556a4c7dedb408a952376972a603e7945cb7e4e46",
+    "year": "2021",
+    "level": 2
+   },
+   "1631717": {
+    "sha256": "d38601eb9a25264eae54f82f61fb78b3c6a0084b15ec485d8843234aa46356ea",
+    "year": "2016",
+    "level": 2
+   },
+   "1916006": {
+    "sha256": "1de3244ac217e8818da97daab499bfb2aa41d0c5803feabe488d6c214943dc31",
+    "year": "2019",
+    "level": 2
+   },
+   "2120240": {
+    "sha256": "f2da64290ba135528302e9307a718d98dc5705a10f940a68a9813aca69e1cd8a",
+    "year": "2021",
+    "level": 2
+   },
+   "2120268": {
+    "sha256": "f2f08eac17db7a8458d516039d32f19133024c8b2889b6531158d48e14baca1d",
+    "year": "2021",
+    "level": 2
+   },
+   "2007974": {
+    "sha256": "65b0bf1d1a84bcb57cd61a03827c89e65cdbeee6c9cca48e917f4f09e35b2c2b",
+    "year": "2020",
+    "level": 2
+   }
+  },
+  "edges": [
+   {
+    "src": "2036470",
+    "dst": "2223581",
+    "score": 4.842884,
+    "terms": [
+     "solar desalination",
+     "feed water",
+     "deep well injection"
+    ]
+   },
+   {
+    "src": "2036470",
+    "dst": "1938476",
+    "score": 3.796805,
+    "terms": [
+     "multi effect",
+     "mechanical vapor",
+     "mass transfer processes"
+    ]
+   },
+   {
+    "src": "2036470",
+    "dst": "1701512",
+    "score": 1.746058,
+    "terms": [
+     "feed water",
+     "enhance water"
+    ]
+   },
+   {
+    "src": "2036470",
+    "dst": "2120235",
+    "score": 1.722706,
+    "terms": [
+     "one outdoor",
+     "one indoor"
+    ]
+   },
+   {
+    "src": "2223581",
+    "dst": "2036470",
+    "score": 4.842884,
+    "terms": [
+     "solar desalination",
+     "feed water",
+     "deep well injection"
+    ]
+   },
+   {
+    "src": "2223581",
+    "dst": "1653631",
+    "score": 4.819191,
+    "terms": [
+     "solar still",
+     "passive desalination",
+     "solar evaporation"
+    ]
+   },
+   {
+    "src": "2223581",
+    "dst": "1706956",
+    "score": 3.653584,
+    "terms": [
+     "solar thermal desalination",
+     "solar desalination"
+    ]
+   },
+   {
+    "src": "2223581",
+    "dst": "1701658",
+    "score": 3.053497,
+    "terms": [
+     "thermal desalination",
+     "efficient desalination"
+    ]
+   },
+   {
+    "src": "1938476",
+    "dst": "2036470",
+    "score": 3.796805,
+    "terms": [
+     "multi effect",
+     "mechanical vapor",
+     "mass transfer processes"
+    ]
+   },
+   {
+    "src": "1938476",
+    "dst": "1648700",
+    "score": 3.094822,
+    "terms": [
+     "effect distillation"
+    ]
+   },
+   {
+    "src": "1938476",
+    "dst": "1647820",
+    "score": 2.47469,
+    "terms": [
+     "mechanical vapor compression",
+     "zero liquid discharge",
+     "desalination via",
+     "salinity waters"
+    ]
+   },
+   {
+    "src": "1938476",
+    "dst": "2223581",
+    "score": 2.016553,
+    "terms": [
+     "thermal desalination",
+     "zero liquid discharge",
+     "total dissolved solids"
+    ]
+   },
+   {
+    "src": "1701512",
+    "dst": "1553802",
+    "score": 4.77995,
+    "terms": [
+     "crown ether"
+    ]
+   },
+   {
+    "src": "1701512",
+    "dst": "2102244",
+    "score": 4.0,
+    "terms": [
+     "crown ether"
+    ]
+   },
+   {
+    "src": "1701512",
+    "dst": "1631717",
+    "score": 3.446617,
+    "terms": [
+     "crown ether"
+    ]
+   },
+   {
+    "src": "1701512",
+    "dst": "1916006",
+    "score": 3.352641,
+    "terms": [
+     "unconventional oil"
+    ]
+   },
+   {
+    "src": "2120235",
+    "dst": "2120240",
+    "score": 45.381002,
+    "terms": [
+     "environment synthesis",
+     "photorealistic images",
+     "preliminary datasets",
+     "point clouds captured",
+     "laser scanners",
+     "photorealistic virtual environments",
+     "images previously",
+     "one outdoor",
+     "one indoor",
+     "real world locations",
+     "datasets consist",
+     "camera positions",
+     "quality laser",
+     "raytracing computer graphics",
+     "synthesizing photorealistic",
+     "four academic workshops",
+     "remove erroneous points",
+     "corrected point clouds",
+     "refining point clouds",
+     "scanners called",
+     "communities leverage datasets",
+     "outdoor virtual environments",
+     "customizable virtual camera",
+     "indoor virtual environments",
+     "leverage datasets comprised",
+     "laser scanner methodology",
+     "quality terrestrial laser",
+     "yield non photorealistic",
+     "fidelity indoor virtual",
+     "missing outdoor virtual",
+     "lower fidelity indoor",
+     "sharing custom camera",
+     "previously rendered",
+     "datasets limits",
+     "former nsf step",
+     "either images",
+     "excel stem",
+     "four cise",
+     "previously captured",
+     "provided datasets",
+     "pipeline consists",
+     "prior datasets",
+     "relevant cise",
+     "static nature",
+     "numerous computer",
+     "computer graphics rendering",
+     "top academic conferences",
+     "synthetic images",
+     "laser scans",
+     "four steps"
+    ]
+   },
+   {
+    "src": "2120235",
+    "dst": "2120268",
+    "score": 29.796711,
+    "terms": [
+     "environment synthesis",
+     "preliminary datasets",
+     "photorealistic image",
+     "images previously",
+     "datasets consist",
+     "camera positions",
+     "photorealistic virtual environments",
+     "one outdoor",
+     "one indoor",
+     "real world locations",
+     "laser scanners",
+     "communities leverage datasets",
+     "outdoor virtual environments",
+     "customizable virtual camera",
+     "indoor virtual environments",
+     "leverage datasets comprised",
+     "laser scanner methodology",
+     "quality terrestrial laser",
+     "yield non photorealistic",
+     "fidelity indoor virtual",
+     "missing outdoor virtual",
+     "lower fidelity indoor",
+     "sharing custom camera",
+     "previously rendered",
+     "datasets limits",
+     "former nsf step",
+     "either images",
+     "excel stem",
+     "previously captured",
+     "provided datasets",
+     "prior datasets",
+     "relevant cise",
+     "static nature",
+     "numerous computer",
+     "top academic conferences",
+     "synthetic images"
+    ]
+   },
+   {
+    "src": "2120235",
+    "dst": "2007974",
+    "score": 2.0,
+    "terms": [
+     "photorealistic images"
+    ]
+   },
+   {
+    "src": "2120235",
+    "dst": "2036470",
+    "score": 1.722706,
+    "terms": [
+     "one outdoor",
+     "one indoor"
+    ]
+   }
+  ],
+  "query_count": 1224
+ }
+]

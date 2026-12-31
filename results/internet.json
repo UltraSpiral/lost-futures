@@ -1,0 +1,78 @@
+[
+  {
+    "repo": "GITenberg/Hitchhiker-s-Guide-to-the-Internet_39",
+    "id": "39",
+    "branch": "master",
+    "revision": "55b11c4893e0424729d6c40fa9c70487a5b12c09",
+    "path": "39.txt",
+    "blob": "39d243275bf697b53399b2eff1a346e689ecf49d",
+    "sha256": "5ae69c6f29a0873733932672b7cf7fb73b3b67b6e812077240b9aa1ccee36914",
+    "bytes": 71934
+  },
+  {
+    "repo": "GITenberg/Zen-and-the-Art-of-the-Internet_34",
+    "id": "34",
+    "branch": "master",
+    "revision": "2ddf443fa6e3bf5a7df69024ef4e640ed4e0dad9",
+    "path": "34.txt",
+    "blob": "bf6c9f937c91667062d22725b926e8c1eb79ec3c",
+    "sha256": "4aca4650a0ed02dac072f674bfb3f843b57806bf785129597e66544ff742a2a1",
+    "bytes": 184319
+  },
+  {
+    "repo": "GITenberg/Big-Dummy-s-Guide-to-the-Internet_118",
+    "id": "118",
+    "branch": "master",
+    "revision": "b9a776348087461c93a37b32ac497aef844f3233",
+    "path": "118.txt",
+    "blob": "29ca19dcc7cd217cbbc286fca9805e6329c52462",
+    "sha256": "cc2493a50a543b5439074ec9ec884d9bf7fbd2bb0734b2946f32b6c1fa115768",
+    "bytes": 424836
+  },
+  {
+    "repo": "GITenberg/From-the-Print-Media-to-the-Internet_27030",
+    "id": "27030",
+    "branch": "master",
+    "revision": "f8c30cb4435e3a2c5a8b5394c8c0be1f6d714c25",
+    "path": "27030-0.txt",
+    "blob": "f3ac230f4efab46fadde7eb37da441ce86d7e3fd",
+    "sha256": "4a83b692400fb8e4902e097cc5b51db8d918c37fef184a93db338e275c47484b",
+    "bytes": 233814
+  },
+  {
+    "repo": "GITenberg/NorthWestNet-User-Services-Internet-Resource-Guide--NUSIRG-_40",
+    "id": "40",
+    "branch": "master",
+    "error": "['40-readme.txt']"
+  },
+  {
+    "repo": "GITenberg/Surfing-the-Internet--An-Introduction--13-Version-2.0.2_49",
+    "id": "49",
+    "branch": "master",
+    "revision": "9d40276aed62d2639341630dd3c1e4386bcf1deb",
+    "path": "49.txt",
+    "blob": "d195b667a96b807b6860c91ab0aec551e8a13e0b",
+    "sha256": "f958e263296e2ba39bc1da9900b2e948cf027ed1030d0584c5ab1b36cac41e3f",
+    "bytes": 83796
+  },
+  {
+    "repo": "GITenberg/A-Brief-History-of-the-Internet-The-Bright-Side-The-Dark-Side_250",
+    "id": "250",
+    "branch": "master",
+    "revision": "02de96e7920c085a2315988068dfbf85525edc69",
+    "path": "250.txt",
+    "blob": "5fc4bbba24ffac15f6071f5f836d7211f2ffdc39",
+    "sha256": "16bcd248c81d839467bcfef2f43317711c7e27be738f27b4a58dbac6301eafc0",
+    "bytes": 120044
+  },
+  {
+    "repo": "GITenberg/NetWorld-What-People-Are-Really-Doing-on-the-Internet-and-What-It-Means-to-You_55002",
+    "id": "55002",
+    "branch": "master",
+    "revision": "337e11efbb39eceb0ed0f754ddc8c8f5ef492464",
+    "path": "55002-0.txt",
+    "blob": "9aee5f63d947f32e92b45dcd69f6fde45dd43650",
+    "sha256": "839e89b0e1fa8959c2baa7e2a84e2697e6fcd4246467b14782b1b22d1600e15b",
+    "bytes": 720291
+  }
+]
