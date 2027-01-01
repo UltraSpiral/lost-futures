@@ -1,0 +1,107 @@
+{
+  "1489": {
+    "types": 7,
+    "repeated": {}
+  },
+  "1490": {
+    "types": 13,
+    "repeated": {
+      "OFTEN": {
+        "OFTEN": 8,
+        "OF TEN": 2
+      },
+      "THEREIN": {
+        "THERE IN": 4,
+        "THE REIN": 2
+      }
+    }
+  },
+  "14640": {
+    "types": 11,
+    "repeated": {}
+  },
+  "14642": {
+    "types": 2,
+    "repeated": {}
+  },
+  "14668": {
+    "types": 53,
+    "repeated": {
+      "SURPRISED": {
+        "SURPRISED": 2,
+        "SUR PRISED": 2
+      },
+      "UNDER": {
+        "UNDER": 13,
+        "UN DER": 2
+      }
+    }
+  },
+  "14766": {
+    "types": 2,
+    "repeated": {}
+  },
+  "14880": {
+    "types": 20,
+    "repeated": {
+      "GRANDMAMMA": {
+        "GRAND MAMMA": 2,
+        "GRANDMAMMA": 3
+      },
+      "SUBVOCALS": {
+        "SUBVOCALS": 8,
+        "SUB VOCALS": 2
+      },
+      "THEREIN": {
+        "THERE IN": 3,
+        "THE REIN": 2
+      },
+      "TIMESHE": {
+        "TIME SHE": 2,
+        "TIMES HE": 3
+      }
+    }
+  },
+  "15040": {
+    "types": 34,
+    "repeated": {
+      "CANNOT": {
+        "CAN NOT": 34,
+        "CANNOT": 2
+      },
+      "FIRELIGHT": {
+        "FIRELIGHT": 2,
+        "FIRE LIGHT": 2
+      },
+      "NEVERMORE": {
+        "NEVER MORE": 2,
+        "NEVERMORE": 2
+      },
+      "OFTEN": {
+        "OFTEN": 37,
+        "OF TEN": 3
+      },
+      "SATIN": {
+        "SAT IN": 3,
+        "SATIN": 3
+      }
+    }
+  },
+  "16751": {
+    "types": 44,
+    "repeated": {
+      "ANDOVER": {
+        "ANDOVER": 3,
+        "AND OVER": 7
+      },
+      "FORTHWITH": {
+        "FORTHWITH": 4,
+        "FORTH WITH": 2
+      },
+      "THEMAN": {
+        "THE MAN": 22,
+        "THEM AN": 3
+      }
+    }
+  }
+}

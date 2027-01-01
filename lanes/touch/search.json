@@ -1,0 +1,458 @@
+{
+  "abandonment": [
+    [
+      "8408",
+      473,
+      "long since abandoned"
+    ],
+    [
+      "8504",
+      1629,
+      "was abandoned"
+    ],
+    [
+      "8687",
+      2976,
+      "been abandoned"
+    ],
+    [
+      "8718",
+      3133,
+      "was abandoned"
+    ],
+    [
+      "8742",
+      4045,
+      "never carried"
+    ],
+    [
+      "8952",
+      825,
+      "been abandoned"
+    ],
+    [
+      "8952",
+      4410,
+      "never realized"
+    ],
+    [
+      "9666",
+      763,
+      "was abandoned"
+    ],
+    [
+      "9666",
+      794,
+      "never carried"
+    ],
+    [
+      "9666",
+      1262,
+      "was abandoned"
+    ],
+    [
+      "11383",
+      2248,
+      "was abandoned"
+    ],
+    [
+      "11383",
+      2807,
+      "was abandoned"
+    ],
+    [
+      "11385",
+      2422,
+      "was abandoned"
+    ],
+    [
+      "11498",
+      969,
+      "proved a failure"
+    ],
+    [
+      "11761",
+      1804,
+      "been abandoned"
+    ],
+    [
+      "11761",
+      1927,
+      "was abandoned"
+    ],
+    [
+      "11761",
+      2106,
+      "was abandoned"
+    ],
+    [
+      "13358",
+      1579,
+      "was abandoned"
+    ],
+    [
+      "13399",
+      285,
+      "been abandoned"
+    ],
+    [
+      "13640",
+      1423,
+      "proved a failure"
+    ],
+    [
+      "13939",
+      482,
+      "was abandoned"
+    ],
+    [
+      "13962",
+      2076,
+      "was abandoned"
+    ],
+    [
+      "14009",
+      1265,
+      "was abandoned"
+    ],
+    [
+      "14041",
+      362,
+      "was abandoned"
+    ],
+    [
+      "14097",
+      555,
+      "been abandoned"
+    ],
+    [
+      "14097",
+      884,
+      "been abandoned"
+    ],
+    [
+      "15052",
+      1949,
+      "was abandoned"
+    ],
+    [
+      "15052",
+      2089,
+      "been abandoned"
+    ],
+    [
+      "15708",
+      1586,
+      "been abandoned"
+    ],
+    [
+      "15889",
+      867,
+      "never realized"
+    ],
+    [
+      "16270",
+      1158,
+      "was abandoned"
+    ],
+    [
+      "16354",
+      2420,
+      "never carried"
+    ],
+    [
+      "16773",
+      1407,
+      "been abandoned"
+    ],
+    [
+      "18345",
+      3669,
+      "was abandoned"
+    ],
+    [
+      "19406",
+      1668,
+      "been abandoned"
+    ],
+    [
+      "27667",
+      3041,
+      "was abandoned"
+    ],
+    [
+      "27667",
+      3446,
+      "been abandoned"
+    ],
+    [
+      "46684",
+      1203,
+      "been abandoned"
+    ],
+    [
+      "7886",
+      2905,
+      "been abandoned"
+    ],
+    [
+      "72045",
+      2818,
+      "proved a failure"
+    ],
+    [
+      "22657",
+      1327,
+      "was abandoned"
+    ],
+    [
+      "22657",
+      1389,
+      "been abandoned"
+    ],
+    [
+      "22657",
+      5611,
+      "was abandoned"
+    ],
+    [
+      "70176",
+      2581,
+      "proved a failure"
+    ],
+    [
+      "70176",
+      4135,
+      "was abandoned"
+    ],
+    [
+      "70176",
+      4825,
+      "was abandoned"
+    ],
+    [
+      "70176",
+      10039,
+      "was abandoned"
+    ],
+    [
+      "25104",
+      4424,
+      "proved a failure"
+    ],
+    [
+      "25104",
+      4669,
+      "been abandoned"
+    ],
+    [
+      "25104",
+      5355,
+      "was abandoned"
+    ],
+    [
+      "25104",
+      5520,
+      "been abandoned"
+    ],
+    [
+      "35916",
+      1829,
+      "never introduced"
+    ],
+    [
+      "35916",
+      4137,
+      "never realized"
+    ],
+    [
+      "35916",
+      5061,
+      "never came into"
+    ],
+    [
+      "72847",
+      7809,
+      "was abandoned"
+    ],
+    [
+      "72847",
+      8597,
+      "was abandoned"
+    ],
+    [
+      "54136",
+      3946,
+      "was abandoned"
+    ],
+    [
+      "58849",
+      3168,
+      "been abandoned"
+    ],
+    [
+      "58849",
+      4324,
+      "was abandoned"
+    ],
+    [
+      "69084",
+      1517,
+      "proved a failure"
+    ],
+    [
+      "56776",
+      6592,
+      "proved a failure"
+    ]
+  ],
+  "prior_art": {
+    "tefft walker": {
+      "11383": [
+        103,
+        2483
+      ]
+    },
+    "touch transmission": {
+      "11383": [
+        102,
+        2142,
+        2254
+      ]
+    },
+    "dalgarno": {
+      "11383": [
+        2182,
+        2185,
+        2439
+      ],
+      "13399": [
+        3837,
+        3864,
+        3873
+      ],
+      "17451": [
+        1208,
+        1366,
+        1377,
+        4533,
+        4831,
+        14986
+      ],
+      "23320": [
+        4108,
+        9083,
+        10560
+      ]
+    },
+    "touch alphabet": {
+      "11383": [
+        2413,
+        2439
+      ]
+    }
+  },
+  "matches": {
+    "\"deafblind\" OR \"deaf blind\" OR \"tactile communication\"": [
+      "2038042",
+      "1651100",
+      "2104555",
+      "2212930",
+      "1757836",
+      "1954886",
+      "2425713",
+      "1460894",
+      "1909121",
+      "1617403",
+      "1954842",
+      "2336362",
+      "1619291",
+      "1812966",
+      "1830163",
+      "2006152",
+      "1812933",
+      "1519938",
+      "1738252",
+      "1738259",
+      "1659752",
+      "2125672",
+      "1735260",
+      "1830146"
+    ],
+    "(tactile OR haptic) AND (alphabet OR fingerspelling OR \"finger spelling\" OR lipreading OR \"lip reading\")": [
+      "2212930",
+      "1954886",
+      "2239633",
+      "2112296",
+      "1661086",
+      "1618615",
+      "1923696"
+    ],
+    "electrotactile OR \"electro tactile\" OR somatogram*": [
+      "2112296",
+      "1843966",
+      "2112363",
+      "2026574",
+      "1715858",
+      "1717654",
+      "1929748"
+    ],
+    "\"touch transmission\" OR \"Tefft Walker\" OR \"Dalgarno\"": [
+      "1614990",
+      "2029502",
+      "2344534"
+    ],
+    "(\"visual fatigue\" OR \"eye strain\" OR \"ocular strain\" OR lipreading) AND (haptic OR tactile OR touch)": [
+      "1954886",
+      "1909121",
+      "1632530"
+    ]
+  },
+  "evidence": {
+    "2112296": {
+      "year": "2022",
+      "sha256": "cdb9f7de942bf8cdbef9e471c0d18f78597c23a6c2086179399cc60071be22f1",
+      "offsets": {
+        "physical pressure prototypes": 1646,
+        "proved slow": 1811,
+        "skin conductance": 2425,
+        "prototype these devices": 2650
+      }
+    },
+    "1954886": {
+      "year": "2020",
+      "sha256": "0569df61d5afcf8d0b3e561f8811148abdc9c93b1d243d61bbf7030fa2641286",
+      "offsets": {
+        "24-channel": 1163,
+        "83.5%": 2999,
+        "effective communication rate": 736,
+        "37 to 53": 3598,
+        "aid to lipreading": 4245
+      }
+    },
+    "1909121": {
+      "year": "2019",
+      "sha256": "ebcd434d91cea5f2945551dbb4bdc6037b690cf72aee9747925996a9f0f65542",
+      "offsets": {
+        "visual fatigue": 3590,
+        "HapConnect system": 1486
+      }
+    },
+    "2212930": {
+      "year": "2023",
+      "sha256": "dcf55d2c1685925a08c68e8240937048095d28d2db935224973fecacadfe982b",
+      "offsets": {
+        "fingerspelled alphabet": 144,
+        "45 DeafBlind testers": 2307
+      }
+    },
+    "1843966": {
+      "year": "2019",
+      "sha256": "41d7d8a5fbc6c0cb8e4d48e4a64065a1b668d2dd6844fce5d29dd789ea23fb95",
+      "offsets": {
+        "prosthetic socket": 422,
+        "home trial": 560
+      }
+    }
+  }
+}

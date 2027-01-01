@@ -1,0 +1,110 @@
+{
+  "primer": {
+    "total": 9863,
+    "mapped": 9540,
+    "observed_px": 101.6351,
+    "null_px": 119.712,
+    "change_pct": -15.1,
+    "all": {
+      "n": 10000,
+      "at_or_below": 133,
+      "percentiles_px": [
+        103.416,
+        119.613,
+        137.122
+      ]
+    },
+    "by_class": {
+      "n": 10000,
+      "at_or_below": 150,
+      "percentiles_px": [
+        103.299,
+        118.066,
+        133.297
+      ]
+    }
+  },
+  "readers": {
+    "1489": {
+      "total": 19626,
+      "mapped": 18592,
+      "observed_px": 101.0832,
+      "null_px": 119.712,
+      "change_pct": -15.561
+    },
+    "1490": {
+      "total": 164151,
+      "mapped": 158832,
+      "observed_px": 101.7954,
+      "null_px": 119.712,
+      "change_pct": -14.966
+    },
+    "14640": {
+      "total": 19697,
+      "mapped": 19022,
+      "observed_px": 103.4769,
+      "null_px": 119.712,
+      "change_pct": -13.562
+    },
+    "14668": {
+      "total": 48832,
+      "mapped": 47125,
+      "observed_px": 101.3305,
+      "null_px": 119.712,
+      "change_pct": -15.355
+    },
+    "14766": {
+      "total": 76282,
+      "mapped": 73562,
+      "observed_px": 101.3668,
+      "null_px": 119.712,
+      "change_pct": -15.324
+    },
+    "14880": {
+      "total": 192157,
+      "mapped": 186155,
+      "observed_px": 102.0635,
+      "null_px": 119.712,
+      "change_pct": -14.742
+    },
+    "15040": {
+      "total": 314757,
+      "mapped": 305627,
+      "observed_px": 102.7202,
+      "null_px": 119.712,
+      "change_pct": -14.194
+    },
+    "16751": {
+      "total": 458154,
+      "mapped": 445541,
+      "observed_px": 103.5168,
+      "null_px": 119.712,
+      "change_pct": -13.528
+    }
+  },
+  "pooled": {
+    "total": 1293656,
+    "mapped": 1254456,
+    "observed_px": 102.6442,
+    "null_px": 119.712,
+    "change_pct": -14.257,
+    "all": {
+      "n": 10000,
+      "at_or_below": 179,
+      "percentiles_px": [
+        103.611,
+        119.632,
+        136.681
+      ]
+    },
+    "by_class": {
+      "n": 10000,
+      "at_or_below": 190,
+      "percentiles_px": [
+        103.396,
+        117.73,
+        132.923
+      ]
+    }
+  }
+}
