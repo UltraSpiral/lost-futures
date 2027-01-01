@@ -1,0 +1,192 @@
+[
+  {
+    "repo": "GITenberg/The-New-McGuffey-First-Reader_1489",
+    "id": "1489",
+    "branch": "master",
+    "revision": "db4aea983766183e0b7cf67f0b86da51518b2be6",
+    "path": "1489.txt",
+    "blob": "1839b9c47fa09dd968dfdf0e501cff501401986b",
+    "sha256": "b6f39bc4bcefd44d30f0b410a6f8922211c4b90de738cd3ba6a1d84523905c14",
+    "bytes": 55329
+  },
+  {
+    "repo": "GITenberg/The-New-McGuffey-Fourth-Reader_1490",
+    "id": "1490",
+    "branch": "master",
+    "revision": "b787afa4fb97c0531ef59e8b686427f62b106524",
+    "path": "1490.txt",
+    "blob": "89c05b15f175d575ce5a887da5a61ab56efaf830",
+    "sha256": "988a1cef897d919d5d171aa5666f8ae6adedd0f8e2858dc0796b88bdcbbf7ec7",
+    "bytes": 307658
+  },
+  {
+    "repo": "GITenberg/The-Talking-Deaf-Man--13-A-Method-Proposed-Whereby-He-Who-is-Born-Deaf-May-Learn-to-Speak_13014",
+    "id": "13014",
+    "branch": "master",
+    "revision": "8b5ffd0d5808c5f4bd162dea8a6cc15a951dc0f3",
+    "path": "13014-8.txt",
+    "blob": "8bbeb42bd50a0a48d32aa96add40deb12ea83652",
+    "sha256": "28025d24b370be59157115f02e581fcea57c77794c5b9ae7e7e4ec366d5a1bc5",
+    "bytes": 77109
+  },
+  {
+    "repo": "GITenberg/McGuffey-s-First-Eclectic-Reader-Revised-Edition_14640",
+    "id": "14640",
+    "branch": "master",
+    "revision": "ce8ac88f317c75ae3458ea00ef418d063e5919ce",
+    "path": "14640-8.txt",
+    "blob": "355e24147fd6105276a8b534956f14f1950ad754",
+    "sha256": "aac9b423b5ebd07a52ca5fc4946e1adea43c9b0fd0574c8680e57b05fa36aef0",
+    "bytes": 63850
+  },
+  {
+    "repo": "GITenberg/McGuffey-s-Eclectic-Primer-Revised-Edition_14642",
+    "id": "14642",
+    "branch": "master",
+    "revision": "d1cea39d7a6bcb4032ef44396efbe6cb9b65f904",
+    "path": "14642.txt",
+    "blob": "c6ab9b41fc2a9df066fd59d3030219dd8f0936b7",
+    "sha256": "d1010bf81c8b758d61bc149507aa6b9208e1561de2804da546f17241438172e0",
+    "bytes": 42103
+  },
+  {
+    "repo": "GITenberg/McGuffey-s-Second-Eclectic-Reader_14668",
+    "id": "14668",
+    "branch": "master",
+    "revision": "5fe1863ee8e86f27fee6d5c182cbdf1db951f2ab",
+    "path": "14668-8.txt",
+    "blob": "a3ed6a2f6e232f4120b008a6034394cc00c497bb",
+    "sha256": "06dfd733a0253797165ecfb19b61bc6a253df543be892a1d696c17a9ab27b58d",
+    "bytes": 121633
+  },
+  {
+    "repo": "GITenberg/McGuffey-s-Third-Eclectic-Reader_14766",
+    "id": "14766",
+    "branch": "master",
+    "revision": "2bfa92ad9deb2e3a6da855ad1b5ee26ea7677fa0",
+    "path": "14766.txt",
+    "blob": "8ad338379838b8445a0a5869a7dd0e39e12a17fd",
+    "sha256": "1d0ffff965ee9ff63d6210d0c09fe5a899fbc0b1a35ce21270c71ae43ad95208",
+    "bytes": 168180
+  },
+  {
+    "repo": "GITenberg/McGuffey-s-Fourth-Eclectic-Reader_14880",
+    "id": "14880",
+    "branch": "master",
+    "revision": "621e1dd0e45ae4fea2b1cb6d9f7493885fb6d45c",
+    "path": "14880.txt",
+    "blob": "30bd0d5578f94f0855323dbc492ec7e9cd6c910f",
+    "sha256": "c7b897957d78166a010c3a563a9e71ac398e510e0561616b4d7552eba4189528",
+    "bytes": 388629
+  },
+  {
+    "repo": "GITenberg/McGuffey-s-Fifth-Eclectic-Reader_15040",
+    "id": "15040",
+    "branch": "master",
+    "revision": "b052f444ac7c45b0e9f848edf0f66251444a69d2",
+    "path": "15040.txt",
+    "blob": "3a274bb469b498177ca35324588f18f69ac7b871",
+    "sha256": "b3655d0c80db83642a9952e7d39344d543e2dbc7f8dd5402b37ed30b9cd71904",
+    "bytes": 605299
+  },
+  {
+    "repo": "GITenberg/McGuffey-s-Eclectic-Spelling-Book_15456",
+    "id": "15456",
+    "branch": "master",
+    "revision": "e6d781137e8d7f0eb59d933d9c757fb849b2e820",
+    "path": "15456.txt",
+    "blob": "8cef9e24e166734e3f3451ae9e571efedef616f5",
+    "sha256": "dd245b2abfb44c79ce5e8891046841ee2b66910d99ec4b56eb4871db3e51afd5",
+    "bytes": 170427
+  },
+  {
+    "repo": "GITenberg/A-History-of-the-McGuffey-Readers_15577",
+    "id": "15577",
+    "branch": "master",
+    "revision": "ff7ca6a2bf29976f424597b8b38afd914a782bd5",
+    "path": "15577.txt",
+    "blob": "97f4051c40a2bffbc7c57c35c3870cdbdeb63dce",
+    "sha256": "6d5d69332ae45072eb2c88211814a5d3d86dc620c63cb35752bfa71b315aef0b",
+    "bytes": 126454
+  },
+  {
+    "repo": "GITenberg/McGuffey-s-Sixth-Eclectic-Reader_16751",
+    "id": "16751",
+    "branch": "master",
+    "revision": "70b362cb8c678682119dc1ddd4cadbb01f1c42c2",
+    "path": "16751.txt",
+    "blob": "7ad23e7b1564a4be895fc77d599fc6fbc0619ecd",
+    "sha256": "6101e9dfc070b56ab192800fff5296ceac0bf80eaf13793b1af37ddad0ad1ad3",
+    "bytes": 841543
+  },
+  {
+    "repo": "GITenberg/Sign-Language-Among-North-American-Indians-Compared-With-That-Among-Other-Peoples-And-Deaf-Mu__17451",
+    "id": "17451",
+    "branch": "master",
+    "revision": "1d16d98c5797c7edd3cb980cb076459ff81a1694",
+    "path": "17451-0.txt",
+    "blob": "f4007145f037945f0dbc2f86c557fb19ca15c1f6",
+    "sha256": "4742268bf9a5677b31be0c811297377f16682735321bc4df423d1342b528af09",
+    "bytes": 777833
+  },
+  {
+    "repo": "GITenberg/What-the-Mother-of-a-Deaf-Child-Ought-to-Know_18439",
+    "id": "18439",
+    "branch": "master",
+    "revision": "3891351ead77e7685724ef1e651d35f055ca01fe",
+    "path": "18439-8.txt",
+    "blob": "e4aeb819c3bae17f1ae814eeb96cd32758672e8a",
+    "sha256": "345efe8d253de5d79370974773cf9f5e7ec9cb729b755837a8c4d4d934fa53c0",
+    "bytes": 125877
+  },
+  {
+    "repo": "GITenberg/The-DeafEducation-in-the-United-States_23320",
+    "id": "23320",
+    "branch": "master",
+    "revision": "78966428d8809858c6dd48460c9e34220f26ea50",
+    "path": "23320-8.txt",
+    "blob": "4f86275c9eff5e70e781b62ba9d2754d6176d72f",
+    "sha256": "e21fb0adb972a6855619d24942585d89f604fc9d2e5a6e2bfb194052cb55a65e",
+    "bytes": 607721
+  },
+  {
+    "repo": "GITenberg/Anecdotes--amp--Incidents-of-the-Deaf-and-Dumb_29841",
+    "id": "29841",
+    "branch": "master",
+    "revision": "1750c35b130bada63da41edb4f9af126a26379b6",
+    "path": "29841-8.txt",
+    "blob": "755ec050d767370b6be753dfbbf715e1cd7bd24f",
+    "sha256": "589a66832dd94403a1676750df6087b2ff1bda8527a4d08237d35668281c22fe",
+    "bytes": 193244
+  },
+  {
+    "repo": "GITenberg/Deaf-and-Dumb-Third-Edition_42353",
+    "id": "42353",
+    "branch": "master",
+    "revision": "b28bea05482e5c6e7d13b838bce840ce17800bf2",
+    "path": "42353.txt",
+    "blob": "42058d19d46f56f61c0cfcdfd50c522c6cce0b21",
+    "sha256": "c317362d44bfda5135b0224cfbe85ef9db13bd1c84029c7b4a50f11d55fe3c87",
+    "bytes": 90950
+  },
+  {
+    "repo": "GITenberg/None-so-Deaf-as-Those-Who-Won-t-HearA-Comedietta-in-one-Act_43536",
+    "id": "43536",
+    "branch": "master",
+    "revision": "67dbc779c28668bbae8876005707c135fcb228f8",
+    "path": "43536-8.txt",
+    "blob": "891da29f68049b6a03f838dae7e92e0205ef4160",
+    "sha256": "a986c9abaf7c7e75227e735bf055a648776b81953de4f8cdf594d1de3ec09b40",
+    "bytes": 75300
+  },
+  {
+    "repo": "GITenberg/The-Deaf-Shoemaker-To-Which-Are-Added-Other-Stories-for-the-Young_52296",
+    "id": "52296",
+    "branch": "master",
+    "revision": "218dccfbdcc21748fe5d8f996441812d23525a6b",
+    "path": "52296-0.txt",
+    "blob": "c030cba4010d01ce095eaf0dadb3646604cbe07a",
+    "sha256": "f737673aec20a4fac09a987b789c82a7b47e3756cdfe542407182d8303aafe15",
+    "bytes": 233704
+  }
+]
