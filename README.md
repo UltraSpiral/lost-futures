@@ -8,6 +8,10 @@ Read [the investigation and its limits](FINDINGS.md). The two systems are analog
 
 ## New investigations
 
+**[The classroom wired for touch](lanes/touch/report.md)** An 1886 article proposed sending the same letter to every pupil’s palm. We recovered the diagram and tested its arrangement on eight school readers. What separates “time she” from “times he” when all you feel is seven letters?
+
+**[What survived the grant?](lanes/road/report.md)** A federal maintenance description offers a clue that a package imager reached customers. A [cancellation in a display equipment filing](lanes/displays/report.md) shows why a product name matters.
+
 **[Could broadband be painted onto a road?](lanes/fiber/report.md)** A raised strip of fiber, a shallow cut and a replaceable cable all appear in the history of the same grant program. The distinction matters when a road is resurfaced.
 
 **[A one-minute display](lanes/led/report.md)** One team switched from magnets to an elastic stamp. Another had its laser-transfer grant terminated after a sale. Follow the [search that connected them](lanes/turns/report.md).

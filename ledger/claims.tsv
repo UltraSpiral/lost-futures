@@ -62,3 +62,21 @@ LED8	probable	Buyer described a LUMINEX collaboration with Taiwan Surface Mounti
 T1	verified	Seven of 22 change-cue cases received affirmative review labels	paired-labels	lanes/turns/evaluate.py evaluate	-	Count of labels only
 T2	verified	The near-title scan recovered the Uniqarta pair at 0.05 but missed it at 0.10	paired-index	lanes/turns/near.py search	-	Threshold tuned after discovery
 T3	verified	Revised search returns three desiccant controls in Zephyr's first four neighbors	paired-index	tools/trace_check.py	-	In-sample retrieval only
+TW1	probable	Walker proposed simultaneous spelling to a class over 26 primary wires	Walker-Annals	lanes/touch/report.md TW1	-	1886 reprint through transcription
+TW2	probable	Walker described rejecting direct electrical sensation out of concern for pupils	Walker-Annals	lanes/touch/report.md TW2	TW1	No evidence that the feared effects occurred
+TW3	unresolved	An Olathe classroom used the wired desks	Walker-Annals	lanes/touch/report.md TW3	TW1	Need school records
+TW4	probable	Gordon described Bell using touch to free sight for speechreading before the Walker reprint	Gordon-Supplement	lanes/touch/report.md TW4	-	Shared prior literature and no evidence of influence
+TW5	verified	Mean drawn distance for the retained transitions in eight readers is 14.257 percent below uniform reassignment	Walker-map+McGuffey	lanes/touch/measure.py score	-	Fixed A through X centers and specified texts only
+TW6	verified	1306 of 4096 frequency-paired layouts match or beat the pooled drawn distance	Walker-map+McGuffey	lanes/touch_review/check.py review	TW5	Post hoc comparison includes original map
+TW7	unresolved	The arrangement increased actual classroom reading speed	Walker-Annals+Walker-map+McGuffey	lanes/touch/report.md TW7	TW1,TW5,TW6	No observed performance or key layout
+TW8	verified	Under letter-only encoding the Fourth Reader contains two different segmentations of TIMESHE	McGuffey	lanes/touch/boundaries.py run	-	No timing or context supplied in the model
+TW9	probable	A glove project reported returning to electrical stimulation after pressure prototypes proved troublesome	Glove-2112296	lanes/touch/report.md TW9	-	Single team report and no direct lineage
+TW10	probable	The sleeve project reported individual interword intervals from 250 to 500 milliseconds	TAPS-1954886	lanes/touch/report.md TW10	-	Forearm phoneme coding
+TW11	contradicted	The sleeve report measured sustained classroom dictation at 53 words per minute	TAPS-1954886	lanes/touch/report.md TW11	TW10	Derived two-word phrase rate
+TW12	possible	Locally paced receivers could accommodate differences in timing within a shared text stream	TAPS-1954886+design	lanes/touch/report.md TW12	TW10	Synchronization and reader preferences untested
+RD1	probable	TRAXyL in the NSF award matches the procurement vendor	TRAXyL+federal-exports	lanes/road/report.md RD1	-	No shared identifier in daily actions
+RD2	unresolved	The CBP modification establishes installation of a particular pavement fiber variant	TRAXyL+federal-exports	lanes/road/report.md RD2	RD1	Modification mentions service locations only
+RD3	probable	ThruWave benchtop imaging equipment family appears in subsequent maintenance procurement	ThruWave+federal-exports	lanes/road/report.md RD3	-	Model and operating frequency unresolved
+DS1	contradicted	The buyer grouped all advanced display systems into one reporting category in FY2023	KS-filings	lanes/displays/report.md DS1	-	Note 16 includes two categories
+DS2	possible	The buyer received reimbursement connected to cancellation of Project W	KS-filings	lanes/displays/report.md DS2	-	Quarterly filing excerpt only
+DS3	unresolved	Project W involved LUMINEX	KS-filings	lanes/displays/report.md DS3	DS2,LED8	No machine named in excerpt

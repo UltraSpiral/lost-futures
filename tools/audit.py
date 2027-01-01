@@ -55,6 +55,7 @@ def latest():
 
 
 def audit():
+    subprocess.run([sys.executable,"lanes/touch/replay.py"],check=True)
     latest()
     rows=tab('ledger/claims.tsv','\t')
     rank={'verified':3,'probable':2,'possible':1,'speculative':0,'contradicted':0,'unresolved':0}

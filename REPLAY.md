@@ -107,3 +107,26 @@ python lanes/fax_move/check.py
 python tools/test_skill.py
 python tools/audit.py
 ```
+
+## Fourth cycle
+
+Run from the repository root on Python 3.12. The first check is offline. It reconstructs geometric means and exhaustive frequency swaps from derived pair counts. The full replay requires the 104 engineering texts, award index, network or populated caches. Skip completed prerequisites when reusing the original workspace.
+
+```sh
+python lanes/touch/replay.py
+# Prerequisites on a fresh checkout
+python tools/collect.py
+python tools/follow.py
+python tools/awards.py index
+python lanes/turns/match.py
+# Fourth cycle source checks
+python lanes/touch/replay.py --full
+python lanes/road/check.py
+python lanes/displays/check.py
+python tools/audit.py
+python tools/test_skill.py
+```
+
+The full touch check fetches the pinned illustrated edition and 19 additional texts through gather.py. It checks the fixed A–X transcription against the recorded results, recomputes all samples and controls, and compares five award outcomes byte-for-byte with the pinned index via record hashes. Inspect raw/touch/10a.png yourself to challenge the manual reading. The early texts 1489 and 1490 have older end markers. The latter's footer calls it a First Reader even though its title page says Fourth Reader. Both are included as files and never treated as independent samples of readers.
+
+[Search outputs](lanes/touch/search.json) store one-based line positions, zero-based offsets in cleaned grant reports, case IDs and all five query strings. The targeted grant queries use title, proposal and outcome fields. The geometric sample excludes identical adjacent letters and omits transitions touching Y or Z. Stored pair counts preserve no literary passages. The [procurement check](lanes/road/check.py) requires raw/phase-meta.json from match.py. The [filing check](lanes/displays/check.py) reads the cached or pinned extracts as text. It does not execute the downloaded extractor. The offline audit confirms snapshot consistency, not field installation, educational outcomes or corporate product identity.

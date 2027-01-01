@@ -55,3 +55,16 @@ A title can outlast the design it describes. We followed 316 same-title, same-or
 ### Source follow-up and remaining gaps
 
 On December 31, 2026 UTC, two further GitHub code searches found weak matches to earlier projects. “Zephyr Innovations” with “cooling” or “Miller” surfaced a company listing and geocoding export. They do not resolve what crossed the membrane. “Air Squared” with “scroll expander” led to a [thesis bibliography, lines 83–89](https://github.com/nicola-zanardi/thesis/blob/cefeed812e178d93545a633cfc54de024a580a81/WHR.bib#L83-L89). It refers to a supercritical Brayton project. Do not merge it into the organic Rankine prototype. The original engineering paper cited by Liebold, independent road acceptance records and the laser equipment qualification data remain unexamined. See the [next experiments](HANDOFF.md).
+
+## Fourth cycle • one keyboard for a roomful of hands
+
+[Walker’s wired classroom](lanes/touch/report.md) would have let a teacher broadcast letters to pupils’ palms as they watched the teacher’s face. The March 1886 proposal discarded direct electrical sensations. A 2023 glove project reported returning to electrical stimulation after trying pressure mechanisms. These are separate histories. Whether anyone built the classroom remains unresolved.
+
+The most revealing comparison concerns timing. In a Fourth Reader, “time she” and “times he” spell the same sequence of touches unless word breaks are communicated. Modern researchers reported allowing different readers different interword gaps on a vibrating sleeve. Their 53 words per minute was a calculated rate for two-word phrases. How would a teacher keep everyone synchronized if each person needed a different pace?
+
+Recovering the drawing let us test Walker's interest in grouping frequent letters. The measured transitions were 14.26% shorter than random relabeling across eight readers. [An independent recalculation](lanes/touch_review/report.md) found that roughly a third of layouts swapping similarly frequent letters did as well or better. The geometry alone gives little reason to expect a faster class.
+
+Two attempts to follow inventions after funding also changed the evidence:
+
+- [Maintenance as evidence of survival](lanes/road/report.md). A 2025 service modification named TRAXyL without identifying the road technique. The same search revealed a clearer clue for ThruWave. An option for support of existing benchtop systems suggests survival of a product family. Identifying the model still requires an equipment schedule.
+- [A cancellation without a machine name](lanes/displays/report.md). A filing excerpt mentions Project W. The buyer reported display systems in two categories, and assigning the cancellation to LUMINEX would be premature.
